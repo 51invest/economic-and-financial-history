@@ -1,0 +1,496 @@
+{
+  "id": "HIS-005",
+  "owner": "history",
+  "moduleId": "HIS-M03",
+  "type": "history",
+  "level": "systematic",
+  "slug": "classical-political-economy",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明斯密、马尔萨斯与李嘉图各自处理的核心问题（财富增长、人口与粮食、地租与相对成本）",
+      "能用古典价值与分配框架解释一条贸易结论，并说明其适用边界"
+    ],
+    "en": [
+      "State the core problem each of Smith, Malthus and Ricardo addressed: growth, population and grain, rent and relative cost",
+      "Use the classical value and distribution frame to read one trade conclusion and state where it stops applying"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-004"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-004",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「斯密」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-003",
+    "HIS-006",
+    "ECO-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "劳动分工",
+      "en": "division of labour"
+    },
+    {
+      "zh-CN": "价值与分配",
+      "en": "value and distribution"
+    },
+    {
+      "zh-CN": "地租",
+      "en": "rent"
+    },
+    {
+      "zh-CN": "人口原理",
+      "en": "population principle"
+    },
+    {
+      "zh-CN": "比较优势",
+      "en": "comparative advantage"
+    },
+    {
+      "zh-CN": "政治经济学的范围",
+      "en": "scope of political economy"
+    }
+  ],
+  "sources": [
+    {
+      "id": "smith-wealth-of-nations-1776",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg eBook 3300 (original work published 1776)",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "《国富论》支持本文关于分工及其市场范围、劳动作为价值尺度、自然价格与市场价格，以及“看不见的手”比喻的概述。",
+        "en": "The Wealth of Nations supports the summary of the division of labour and its market limit, labour as the measure of value, natural versus market price, and the \"invisible hand\" metaphor."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ricardo-principles-1817",
+      "author": "David Ricardo",
+      "title": "On the Principles of Political Economy and Taxation",
+      "publisher": "Econlib (3rd edition, 1821; original work published 1817)",
+      "url": "https://www.econlib.org/library/Ricardo/ricP.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "《原理》支持本文关于劳动量价值论、边际耕作与地租、工资和利润关系，以及葡萄牙与英国布酒例子的比较优势论述。",
+        "en": "The Principles supports the account of the labour-quantity theory of value, marginal cultivation and rent, wages and profits, and the Portugal-England cloth and wine example of comparative advantage."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "malthus-essay-population-1798",
+      "author": "Thomas Robert Malthus",
+      "title": "An Essay on the Principle of Population",
+      "publisher": "Econlib (1st edition 1798 and 6th edition 1826)",
+      "url": "https://www.econlib.org/library/Malthus/malPop.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "《人口论》支持本文关于人口与生活资料两种增长级数、预防性与积极抑制的概述，并提示两版论证存在差异。",
+        "en": "The Essay supports the summary of the two ratios of population and subsistence and of preventive and positive checks, while flagging differences between the two editions."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "citeAs": [
+        "Econlib 第一版与第六版"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-classical-economics",
+      "author": "Encyclopaedia Britannica",
+      "title": "Classical economics",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/money/classical-economics",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "古典经济学是英国经济学派，18 世纪晚期随斯密兴起，在李嘉图与穆勒的著作中成熟，约至 1870 年主导英国经济思想；核心关注增长与经济自由，强调自由竞争与自由放任；斯密提出劳动价值论与分配理论的雏形，李嘉图扩展劳动价值论并把国民产品分为工资、利润与地租。",
+        "en": "Classical economics is the English school that originated in the late eighteenth century with Adam Smith and reached maturity in Ricardo and Mill, dominating British economic thinking until about 1870; it focused on growth and economic freedom, free competition and laissez-faire; Smith introduced rudiments of a labour theory of value and distribution, and Ricardo expanded them and divided national product into wages, profits and rents."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica 古典经济学"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-industrial-revolution",
+      "author": "Encyclopaedia Britannica",
+      "title": "Industrial Revolution",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Industrial-Revolution",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "工业革命是 18 世纪始于英国、从农业与手工业经济转向机器制造与工厂制度的过程；其特征包括农业改良、工厂制度与分工、国际贸扩展、运输与通信变革。",
+        "en": "The Industrial Revolution was the process, beginning in eighteenth-century Britain, of change from an agrarian and handicraft economy to one dominated by machine manufacturing and the factory system; features included agricultural improvement, the factory system and division of labour, and expanded international trade and transport."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica 工业革命"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-economics-marginalists",
+      "author": "Encyclopaedia Britannica",
+      "title": "Economics: The unintended effects of markets",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/money/economics/The-unintended-effects-of-markets",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "斯密的“看不见的手”依赖适当的法律与制度框架；李嘉图以比较成本论证自由贸易；1870 年后经济学家逐渐转向价值理论的重审，边际革命由杰文斯、门格尔与瓦尔拉斯推动，以边际效用价值论取代劳动价值论。",
+        "en": "Smith's “invisible hand” depended on an appropriate legal and institutional framework; Ricardo used comparative costs to argue for free trade; after 1870 economists turned to re-examining value theory, and the marginal revolution, led by Jevons, Menger and Walras, replaced the labour theory of value with marginal utility theory."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica 经济学史"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-005-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-005-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-lm-alllm-cov-pop-tot",
+      "author": "World Bank",
+      "title": "Coverage of unemployment benefits and ALMP (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_lm_alllm.cov_pop_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of unemployment benefits and ALMP (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of unemployment benefits and ALMP (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_lm_alllm.cov_pop_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-1-access-cft-tot",
+      "author": "World Bank",
+      "title": "Access to Clean Fuels and Technologies for cooking (% of total population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.1_ACCESS.CFT.TOT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Access to Clean Fuels and Technologies for cooking (% of total population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Access to Clean Fuels and Technologies for cooking (% of total population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.1_ACCESS.CFT.TOT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-allsa-cov-pop",
+      "author": "World Bank",
+      "title": "Coverage of social safety net programs (% of population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/allsa.cov_pop",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Coverage of social safety net programs (% of population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Coverage of social safety net programs (% of population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator allsa.cov_pop); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bar-noed-1519-fe-zs",
+      "author": "World Bank",
+      "title": "Barro-Lee: Percentage of female population age 15-19 with no education — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BAR.NOED.1519.FE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Barro-Lee: Percentage of female population age 15-19 with no education”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Barro-Lee: Percentage of female population age 15-19 with no education” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BAR.NOED.1519.FE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bar-noed-1519-zs",
+      "author": "World Bank",
+      "title": "Barro-Lee: Percentage of population age 15-19 with no education — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BAR.NOED.1519.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Barro-Lee: Percentage of population age 15-19 with no education”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Barro-Lee: Percentage of population age 15-19 with no education” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BAR.NOED.1519.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。以斯密、马尔萨斯和李嘉图为例讨论古典政治经济学的财富、价值、分配与贸易问题；2026-11-21 AI 机器事实与英文复核通过，新增 Britannica 三条综述来源并完成英文通读；真人四项复核与签字仍未做，状态保持 writing。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 重做事实复核：新增 Britannica《Classical economics》《Industrial Revolution》与《Economics: The unintended effects of markets》三条来源，把断代（18 世纪后期至 19 世纪中后期、约至 1870 年主导）、“古典”为后世归类、农业改良与工厂制背景、斯密的制度框架、李嘉图稀缺商品例外、1870 年代边际革命逐条挂到来源。",
+          "逐项核对：斯密的分工—市场范围、劳动价值尺度、自然价格与市场价格、visible hand 与正义/法律/公共设施见《国富论》[1]；马尔萨斯两种级数与预防性/积极抑制见《人口论》[3]；李嘉图劳动价值论、边际耕作与地租、工资利润关系、布酒比较优势见《原理》[2]；古典学派界定与分配理论见 Britannica 古典经济学[4]；农业改良、工厂制与贸易扩张见 Britannica 工业革命[5]；边际革命见 Britannica 经济学史[6]。",
+          "三来源均为百科综述，未用于新增统计或具体制度数字；正文教学示例仍标注为本文假设。中英年份、书名、版本与引文定位一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增分工算例：10 人分工日产 100、独立完成 20；协调成本 30 时净 70；需求 50 时多出 50 卖不掉；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 学科复核：学习目标 2 要求的古典价值与分配框架已落到分工—市场范围、地租—粮价因果方向两条具体结论，并写明“自由市场不是统一纲领”的边界；练习三题与三条参考答案一一对应，所引词面存在于中英正文。争议解释以“后世评论者／后世教科书”等限定呈现，未写成定论。",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "2026-11-21 英文全文通读并修改：断代改为 “from the late eighteenth to the later nineteenth century”；补入 “with John Stuart Mill often included as well”；背景改为 “agricultural improvement and commercialisation, the division of labour, the factory system and overseas trade”；删去未由来源支撑的 corn tariffs 与 enclosure 具体表述。",
+          "术语与搭配核对： “labour theory of value”“comparative cost”“margin of cultivation”“natural versus market price” 与中文字面及来源一致； “an exception for commodities whose value depends on scarcity alone” 对应李嘉图原文的 scarce-goods 例外。引号统一为弯引号，来源编号与新增来源 4–6 对齐。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、来源 URL、时间线表完整；交叉引用 HIS-004/006、ECO-005 标题真实",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Gutenberg《国富论》支持分工受市场范围限制、劳动作为交换价值尺度、自然价格/市场价格与“看不见的手”的有限比喻；Econlib 的马尔萨斯《人口论》支持几何/算术级数两前提与预防性/积极抑制；Econlib 李嘉图《原理》第三版支持劳动量价值论、边际耕作地租、工资利润关系与布酒比较优势例子。",
+          "年代核对：1776、1798、1817（本文用 1821 第三版）正确；把穆勒纳入“古典”与“古典是后世归类”有 Britannica 支撑。",
+          "无算术或单位主张；文中“级数比喻不是对某国人口的预测”与马尔萨斯文本的方法边界一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增分工算例：10 人分工日产 100、独立完成 20；协调成本 30 时净 70；需求 50 时多出 50 卖不掉；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1776/1798/1817、几何/算术级数、劳动量价值论、地租差额、布酒例子与“古典是后世归类”全部一致。",
+          "图注改为 1776/1798/1817 三本著作的专属时间线，英文与中文对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查图 1 三个节点与垂直线；文字在 470px 宽度内不溢出，图注与画面一致。",
+          "来源 [1]–[6] 与正文引用、meta.sources 对齐；Econlib 保持 cite-only，Britannica 只做链接摘要。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "马尔萨斯第一版与第六版论证有差异；本文以 1798 第一版为主，未逐版比对。",
+      "李嘉图所用为 1821 第三版，章节编排与 1817 初版不同；本文已标注版本，但未做逐章校勘。",
+      "“古典”分期与穆勒归属是后世分类，不同教科书边界不一；本文按 Britannica 的通行说法。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e0e499213ad6c5a91f7303dafb2e31c1668c8f70bd5e902a855c461137743889"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-005-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:St._Giles_Adam_Smith,_Edingburgh.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/St._Giles_Adam_Smith%2C_Edingburgh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:St. Giles Adam Smith, Edingburgh.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Andraszy",
+  "credit": "Own work",
+  "dateCreated": "2018-11-23 10:03:15",
+  "description": "St. Giles Adam Smith, Edingburgh",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "12f4f707a85a96b1213292fb18bbb8b17500969010a9633a50e48ea5f739c5b0"
+}

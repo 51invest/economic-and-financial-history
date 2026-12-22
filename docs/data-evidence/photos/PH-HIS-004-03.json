@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-004-03",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:William_Smith_O%27Brien_statue_from_bus.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/William_Smith_O%27Brien_statue_from_bus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:William Smith O'Brien statue from bus.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Adam Jones",
+  "credit": "Own work",
+  "dateCreated": "2015-07-11 14:22:16",
+  "description": "Uncropped image of statue from top of double-decker bus. Faces blurred.",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "8b87e89ee670903fbb43c3008f7930fd1f6d665ddbb29cacce55f8890307db73"
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-035-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:New_York_-_New_York_City_-_NARA_-_68146033_ed2.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/New_York_-_New_York_City_-_NARA_-_68146033_ed2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:New York - New York City - NARA - 68146033 ed2.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "U.S. National Archives and Records Administration",
+  "dateCreated": "between circa 1920 and circa 1921 date QS:P571,+1920-00-00T00:00:00Z/8,P1319,+1920-00-00T00:00:00Z/9,P1326,+1921-00-00T00:00:00Z/9,P1480,Q5727902",
+  "description": "This image has been extracted from another file",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "7fcdb70ad6972b7c0dcc90b331bf637aadb4c59629b8800b929d9a4de2837cb6"
+}

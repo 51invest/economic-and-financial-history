@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-039-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Coach_house,_Devonshire_Hall_17_Sep_2022.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Coach_house%2C_Devonshire_Hall_17_Sep_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Coach house, Devonshire Hall 17 Sep 2022.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Chemical Engineer",
+  "credit": "Own work",
+  "dateCreated": "2022-09-17 10:31:03",
+  "description": "Part of Devonshire Hall residence of the University of Leeds, Cumberland Road, Headingley.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "43efcfca182fc8a340d86ac95b3077434c08fc80ecbb4e8d0b2f7f48931043af"
+}

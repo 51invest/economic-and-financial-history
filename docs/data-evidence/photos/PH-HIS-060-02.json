@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-060-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Washington_Hotel,_Bretton_Woods,_NH_-_54305964898.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mount_Washington_Hotel%2C_Bretton_Woods%2C_NH_-_54305964898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Mount Washington Hotel, Bretton Woods, NH - 54305964898.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "w_lemay",
+  "credit": "https://www.flickr.com/photos/59081381@N03/54305964898/",
+  "dateCreated": "2024-07-16 18:02:59",
+  "description": "Built in 1900-1902, this Renaissance Revival-style building was designed by Charles Alling Gifford for Joseph Stickney, a coal broker, to serve as a resort hotel in the White Mountains, within sight of Mount Washington, the tallest mountain in the Northeastern United States, for which the hotel is named. The building is a long, sprawling structure with a Y-shaped footprint, and is clad in white-pa",
+  "licenseName": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "87d202ec63267d9d0fe9bae58e4a8dec09479515384e4b73b76ccaf0e2aa020d"
+}

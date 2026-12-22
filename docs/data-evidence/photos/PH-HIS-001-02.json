@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-001-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:National_Archives_Building_4.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Archives_Building_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:National Archives Building 4.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Kurt Kaiser",
+  "credit": "Own work",
+  "dateCreated": "31 May 2021 (according to Exif data)",
+  "description": "archives",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "548755242d025d91e73011e2cdda79576978760cb88a67e3d094c9900e036d9c"
+}

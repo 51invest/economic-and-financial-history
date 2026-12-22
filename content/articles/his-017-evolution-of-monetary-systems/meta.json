@@ -1,0 +1,471 @@
+{
+  "id": "HIS-017",
+  "owner": "history",
+  "moduleId": "HIS-M11",
+  "type": "history",
+  "level": "systematic",
+  "slug": "evolution-of-monetary-systems",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按商品货币、铸币、可兑换纸币到法定货币的顺序，说明发行主体与兑付承诺如何变化",
+      "能用货币可信度依赖什么来解释其中一次制度更替"
+    ],
+    "en": [
+      "Order commodity money, coinage, convertible notes and fiat by issuer and redemption promise, and show what changed",
+      "Use the question of what a currency's credibility rests on to explain one of those institutional switches"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「事后偏差」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-001",
+    "FIN-001",
+    "FIN-004",
+    "HIS-020",
+    "FIN-005",
+    "HIS-018"
+  ],
+  "topics": [
+    {
+      "zh-CN": "商品货币",
+      "en": "commodity money"
+    },
+    {
+      "zh-CN": "铸币",
+      "en": "coinage"
+    },
+    {
+      "zh-CN": "纸币",
+      "en": "paper money"
+    },
+    {
+      "zh-CN": "可兑换性",
+      "en": "convertibility"
+    },
+    {
+      "zh-CN": "法定货币",
+      "en": "fiat money"
+    },
+    {
+      "zh-CN": "中央银行货币",
+      "en": "central bank money"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pboc-guiyang-paper-money",
+      "author": "中国人民银行贵州省分行",
+      "title": "小帖士：货币的价值符号：纸币",
+      "publisher": "中国人民银行",
+      "url": "https://guiyang.pbc.gov.cn/guiyang/113337/114084/2303464/index.html",
+      "accessed": "2026-10-30",
+      "license": "中国人民银行网站法律声明（站点级，适用于 guiyang.pbc.gov.cn 子域名）",
+      "supports": {
+        "zh-CN": "该央行金融知识页面说明北宋四川因铁钱笨重而出现商户发行的交子，称交子为中国和世界上最早的纸币，并记载政府后来禁止私人发行、改由政府发行官方交子（钱引）。",
+        "en": "The central bank's financial-literacy page explains that jiaozi appeared in Northern Song Sichuan because iron coins were cumbersome, calls jiaozi China's and the world's earliest paper money, and records that the government later banned private issuance and issued official notes called qianyin."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 以 curl 抓取人民银行及其分行具体页面，页脚仅见“网站主办单位：中国人民银行办公厅”与备案号，未见版权许可或转载条款。许可保持 unknown；本站仅引用公开文献并链接原页。 2026-11-03 读取站点级\"法律声明\" https://www.pbc.gov.cn/rmyh/109345/index.html，原文：\"本网所有资料，凡未经特殊注明的，版权均属中国人民银行所有。……本网属于政府机构网站，未经中国人民银行许可，其它商业性网站不得链接本网……本网内容以中文版为准，英文版仅供参考。\" 被引页在 guiyang.pbc.gov.cn 子域名，页脚\"法律声明\"锚点为\"#\"，正文未载条款，因此记录为站点级依据。本站仅外链并标注出处，未复制图文；该篇文献自身的再使用许可未表述，转载仍需按声明取得许可并注明\"稿件来源：中国人民银行网站\"。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "boe-early-banknotes",
+      "author": "Bank of England",
+      "title": "Early banknotes",
+      "publisher": "Bank of England Museum",
+      "url": "https://www.bankofengland.co.uk/museum/online-collections/banknotes/early-banknotes",
+      "accessed": "2026-11-03",
+      "license": "Open Government Licence v3.0 (Bank of England Database)",
+      "supports": {
+        "zh-CN": "该藏品页逐字：\"Running cash notes were the Bank of England’s first ‘promises to pay’.\"、\"They were the forerunner of modern banknotes.\"，1697 年残片句 \"It promises to pay the bearer £22, which means it could be exchanged for that value of gold.\"。页面给的是这笔 22 英镑可兑等值黄金的具体事实；把可兑换性讲成制度、以及\"面额大、流通有限\"是本文概括。",
+        "en": "The collection page states verbatim \"Running cash notes were the Bank of England’s first ‘promises to pay’.\", \"They were the forerunner of modern banknotes.\" and, for the 1697 fragment, \"It promises to pay the bearer £22, which means it could be exchanged for that value of gold.\". Treating convertibility as an institution and the phrase \"large denominations, limited circulation\" are this article's generalisation."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Bank of England legal page: “The information made available via the Database is the copyright of the Governor and Company of the Bank, unless otherwise stated. Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse”; evidence https://www.bankofengland.co.uk/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "riksbank-1668-founded",
+      "author": "Sveriges Riksbank",
+      "title": "1668 – Sveriges Riksbank is founded",
+      "publisher": "Sveriges Riksbank",
+      "url": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/sveriges-riksbank-is-founded/",
+      "accessed": "2026-11-03",
+      "license": "Sveriges Riksbank: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "逐字：\"Riksens Ständers Bank, today Sveriges Riksbank, was founded from the ruins of Stockholms Banco . The world's oldest central bank was born.\" 与 \"We usually say that the whole story started with Johan Palmstruch, founder of Sweden's first bank, Stockholms Banco (1656).\"。发行过多导致失败这一段是本文对该页 Palmstruch 叙述的概括。",
+        "en": "Verbatim: \"Riksens Ständers Bank, today Sveriges Riksbank, was founded from the ruins of Stockholms Banco . The world's oldest central bank was born.\" and \"We usually say that the whole story started with Johan Palmstruch, founder of Sweden's first bank, Stockholms Banco (1656).\". The over-issue-and-collapse wording is this article's summary of that page's Palmstruch narrative."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "No explicit reuse licence was located in this environment; the article quotes briefly and links to the page, and reproducing material would need confirmation from Riksbank. Checked 2026-11-02.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "boe-our-history",
+      "author": "Bank of England",
+      "title": "Our History",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "accessed": "2026-11-03",
+      "license": "Bank of England website; cite and link only, reproduction not asserted",
+      "reuse": "cite-only",
+      "supports": {
+        "zh-CN": "该行历史页逐字：成立句 \"The Bank of England was founded as a private bank in 1694 to act as banker to the Government.\"；金本位句 \"The gold standard linked the value of the UK currency directly to gold, and effectively enabled people to exchange Bank of England banknotes for the equivalent value of gold.\"；暂停句 \"In September 1931, the UK suspended the gold standard.\"。三页合并文本中 fiat／specie／price-specie／convertib 词面命中为 0，故\"20 世纪后期转法定货币\"\"价格—铸币流动机制\"与可兑换性的一般论述不能记在该页名下。",
+        "en": "Verbatim from the history page: founding - \"The Bank of England was founded as a private bank in 1694 to act as banker to the Government.\"; gold standard - \"The gold standard linked the value of the UK currency directly to gold, and effectively enabled people to exchange Bank of England banknotes for the equivalent value of gold.\"; suspension - \"In September 1931, the UK suspended the gold standard.\". Across the three pages read the word faces fiat, specie, price-specie and convertib return 0, so the late-twentieth-century fiat transition and the price-specie-flow mechanism are not these pages' statements."
+      },
+      "licenseNote": "2026-11-03 取证：curl HTTP 200，125,494 字节；本站仅引用短句与外链，未复制图文。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-017-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Encyclopaedia Britannica",
+      "title": "Britannica",
+      "publisher": "Britannica",
+      "url": "https://www.britannica.com/",
+      "license": "Britannica terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-017-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Britannica"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fm-ast-cgov-zg-m3",
+      "author": "World Bank",
+      "title": "Claims on central government (annual growth as % of broad money) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FM.AST.CGOV.ZG.M3",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Claims on central government (annual growth as % of broad money)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Claims on central government (annual growth as % of broad money)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FM.AST.CGOV.ZG.M3); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-read-pl-2-all",
+      "author": "World Bank",
+      "title": "HOI: Reading Proficiency Level 2 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Read.pl_2.all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Reading Proficiency Level 2”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Reading Proficiency Level 2” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Read.pl_2.all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-read-pl-2-prv",
+      "author": "World Bank",
+      "title": "HOI: Reading Proficiency Level 2, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Read.pl_2.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Reading Proficiency Level 2, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Reading Proficiency Level 2, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Read.pl_2.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-read-pl-3-all",
+      "author": "World Bank",
+      "title": "HOI: Reading Proficiency Level 3 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Read.pl_3.all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Reading Proficiency Level 3”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Reading Proficiency Level 3” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Read.pl_3.all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-read-pl-3-prv",
+      "author": "World Bank",
+      "title": "HOI: Reading Proficiency Level 3, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Read.pl_3.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Reading Proficiency Level 3, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Reading Proficiency Level 3, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Read.pl_3.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-017-cpi-index-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator FP.CPI.TOTL: Consumer price index (2010 = 100)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国货币购买力的长期变化；指数水平取决于基期选择，只能在同一序列内比较相对变化，不能跨序列直接比较绝对价格。",
+        "en": "Used to show the long-run erosion of purchasing power; index levels depend on the base year and support relative comparisons within a series, not absolute price levels across series."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator FP.CPI.TOTL, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据中国人民银行贵州省分行、英格兰银行博物馆/历史页与瑞典央行历史页，讨论商品货币、铸币、纸币与法定货币的演变；已区分引文与本文概括。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "三条 supports 与货币制度年代序列对照；正文未引用政策利率水平，与本站快照无冲突",
+          "[待办已由 2026-11-03 回原文二分结案] ①1694 年成立句现已可引：新增来源 4（该行 Our History 页）逐字 \"The Bank of England was founded as a private bank in 1694 to act as banker to the Government.\"；②金本位由该页原话承担：\"The gold standard linked the value of the UK currency directly to gold, and effectively enabled people to exchange Bank of England banknotes for the equivalent value of gold.\" 与 \"In September 1931, the UK suspended the gold standard.\"（1931 年 9 月暂停），正文已挂 [4]；③\"两次世界大战削弱兑换\"与\"20 世纪后期转法币\"仍无原话——三页合并文本 fiat／specie／price-specie／convertib 命中为 0，正文两句明写为本文概括；练习答案的价格—铸币流动机制同判；④表中\"面额大、流通有限\"改标为本文概括，藏品页只给出 1697 残片可兑 22 英镑等值黄金等具体事实；⑤瑞典段补逐字 \"Riksens Ständers Bank, today Sveriges Riksbank, was founded from the ruins of Stockholms Banco . The world's oldest central bank was born.\" 与 Stockholms Banco (1656) 句。四川缺铜仍按来源 1 的铁钱叙述处理，该页不出现 Sichuan 以外的英文词面。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（FP.CPI.TOTL，1960—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"a promise to pay\"→\"a claim to payment\" 对齐\"债权\"；删无来源且中文没有的 \"the two coexisted\"；\"overissuing relative to its deposits\"→\"issuing too many notes\"；1668 句补 Sveriges Riksbank 标注",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (FP.CPI.TOTL, 1960–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "已修：补\"该行自称历史最悠久的央行\"（en 原有 zh 缺）、\"近代钞票前身\"→\"现代钞票的前身\"并补\"向持有人\"、钱引重复括号改写、关联改为真实标题",
+          "交叉引用行的六个实名逐条与 docs/first-release-register.json 的 titleZh／titleEn 比对通过（HIS-001、FIN-001、FIN-004、HIS-020、FIN-005、HIS-018）；2026-11-03 起 check:content 另断言\"关联/Related\"节的 ID 集合等于登记关系，标题与登记不一致时 register 对照处会发警告",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（FP.CPI.TOTL，1960—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：人民银行贵州省分行页面支持北宋四川缺铜、铁钱笨重、商人设交子铺、交子可兑铁钱、后政府禁私发改发官交子（称钱引）、交子为中国与世界上最早纸币；瑞典央行历史页支持 1656 斯德哥尔摩银行、1661 欧洲最早银行券、因发行过多倒闭、1668 议会另设银行即今瑞典央行；英格兰银行历史页支持 1694 私人银行成立、1697 running cash note、金本位与 1931 年暂停；博物馆页支持早期钞票。",
+          "年代核对：11 世纪、1656/1661、1668、1694/1697 与正文、表、图一致；“最早央行”标为瑞典央行自称/追溯称号。",
+          "文字边界：金本位两段引文逐字来自英格兰银行历史页；“20 世纪后期主要货币转为法定货币”是本文概括，正文已说明登记页面不出现 fiat/specie/convertib 词面。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 铸币纸币、金银制度、金本位、布雷顿森林、浮动汇率与数字货币演变 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (FP.CPI.TOTL, 1960–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：11 世纪、1656/1661、1668、1694/1697、1931、金本位引文与钱引全部一致。",
+          "图注改为从北宋交子到英格兰银行早期钞票；英文与中文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 铸币纸币、金银制度、金本位、布雷顿森林、浮动汇率与数字货币演变 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (FP.CPI.TOTL, 1960–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (FP.CPI.TOTL, 1960–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "交子始发年份与官办年份有不同说法；本文用人民银行页面的 11 世纪与“后改官交子”，未给单一年份。",
+      "“欧洲最早银行券”与“历史最悠久央行”都是特定口径的称号；不同机构与文献可能给出不同候选。",
+      "金本位与法币转换由战争、危机与政治选择推动，本文只给一般线索，未覆盖各国差异。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "dfdfb6143eca2ce089f33dd9f57e079f93d66adf7068b5e9afb59224ba2ad15b"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

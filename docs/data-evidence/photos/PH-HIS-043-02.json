@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-043-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Old_Treasury_Building_Gnangarra_(26_of_71).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Old_Treasury_Building_Gnangarra_%2826_of_71%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Old Treasury Building Gnangarra (26 of 71).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "User:Gnangarra",
+  "credit": "Own work",
+  "dateCreated": "2012-03-21",
+  "description": "rear of the Old Treasury Building",
+  "licenseName": "CC BY 2.5 au",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5/au/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 2.5 au\"; UsageTerms = \"Creative Commons Attribution 2.5 au\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "869b8554f07236fd4968cfc79acff389a6d10da677398335343549ce96936448"
+}

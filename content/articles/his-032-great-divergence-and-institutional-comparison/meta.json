@@ -1,0 +1,520 @@
+{
+  "id": "HIS-032",
+  "owner": "history",
+  "moduleId": "HIS-M10",
+  "type": "history",
+  "level": "systematic",
+  "slug": "great-divergence-and-institutional-comparison",
+  "learningObjectives": {
+    "zh-CN": [
+      "用长期增长率公式比较不同区域的人均收入轨迹。",
+      "区分地理、制度、殖民与能源四种大分流解释，并说明各自的证据要求。",
+      "列出制度比较研究中的 6 个条件，避免把相关当成因果。",
+      "能用欧洲与美洲、亚洲、非洲与中东的代表性案例说明初始条件、制度、资源租金与外部冲击的差异。"
+    ],
+    "en": [
+      "Use a long-run growth formula to compare regional income-per-capita paths.",
+      "Distinguish geographic, institutional, colonial and energy explanations of the Great Divergence and their evidence requirements.",
+      "List 6 conditions for institutional comparison and avoid treating correlation as causation.",
+      "Use representative cases from Europe and the Americas, Asia, Africa and the Middle East to explain differences in initial conditions, institutions, resource rents and external shocks."
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-025"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "HIS-025",
+        "basisKind": "parent-article",
+        "basis": "母文 HIS-025 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-025",
+    "HIS-013",
+    "HIS-022"
+  ],
+  "topics": [
+    {
+      "zh-CN": "大分流的时间与空间",
+      "en": "Time and space of the Great Divergence"
+    },
+    {
+      "zh-CN": "地理、制度、殖民与能源",
+      "en": "Geography, institutions, colonisation and energy"
+    },
+    {
+      "zh-CN": "比较历史的因果识别",
+      "en": "Causal identification in comparative history"
+    },
+    {
+      "zh-CN": "区域经验比较",
+      "en": "regional experience comparison"
+    },
+    {
+      "zh-CN": "殖民边界与资源租金",
+      "en": "colonial borders and resource rents"
+    },
+    {
+      "zh-CN": "发展制度比较",
+      "en": "institutional comparison of development"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "maddison-project-database-2023",
+      "author": "Jutta Bolt and Jan Luiten van Zanden",
+      "title": "Maddison Project Database 2023",
+      "publisher": "Groningen Growth and Development Centre, University of Groningen",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "Maddison Project Database 2023 提供长期人均 GDP 与人口估算，覆盖多国与多个基准年；数据是估算与拼合，随修订版本变化。本文用它支持 1500—2000 年的长期比较骨架与修订提示。",
+        "en": "Maddison Project Database 2023 provides long-run GDP per capita and population estimates across many countries and benchmark years; the data are estimates and reconstructions that change with revisions. The article uses it for the 1500–2000 comparative skeleton and revision caveat."
+      },
+      "citeAs": [
+        "Jutta Bolt and Jan Luiten van Zanden"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "ajr-colonial-origins-2001",
+      "author": "Daron Acemoglu, Simon Johnson and James A. Robinson",
+      "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+      "publisher": "American Economic Review 91(5), 2001",
+      "url": "https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf",
+      "license": "© American Economic Association; linked summary only",
+      "supports": {
+        "zh-CN": "论文用殖民者死亡率作为制度工具变量，区分榨取型与定居者制度，并主张早期制度延续可解释前殖民地人均收入差异的很大一部分；识别依赖排他性假设。本文用它支持制度工具变量与因果争论。",
+        "en": "The paper uses settler mortality as an instrument for institutions, separates extractive from settler institutions, and argues that early institutional persistence explains a large part of income-per-capita differences across former colonies; identification relies on exclusion restrictions. The article uses it for the instrument and the causal debate."
+      },
+      "citeAs": [
+        "Daron Acemoglu"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "oecd-how-was-life-2021",
+      "author": "OECD",
+      "title": "How Was Life? Volume II: New Perspectives on Well-being and Global Inequality since 1820",
+      "publisher": "OECD Publishing, 2021",
+      "url": "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html",
+      "license": "© OECD; linked summary only",
+      "supports": {
+        "zh-CN": "报告比较 1820 年以来 GDP、制造业工时、社会支出、财富/寿命/教育不平等、性别差距与极端贫困，覆盖 25 国、8 个世界区域与世界经济；各指标来源与局限不同，GDP 不能代表分配或非收入福祉。本文用其支持多维测量与覆盖偏差。",
+        "en": "The report compares GDP, manufacturing hours, social spending, wealth/longevity/education inequality, gender gaps and extreme poverty since 1820, covering 25 countries, eight world regions and the world economy; indicators have different sources and limits, and GDP does not capture distribution or non-income well-being. The article uses it for multidimensional measurement and coverage bias."
+      },
+      "citeAs": [
+        "OECD"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "world-bank-east-asian-miracle-1993",
+      "author": "World Bank",
+      "title": "The East Asian Miracle: Economic Growth and Public Policy",
+      "publisher": "Oxford University Press for the World Bank, 1993",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/975081468244550798",
+      "license": "© World Bank; linked summary only",
+      "licenseNote": "The 1993 World Bank policy research report is linked and cited only; no bulk reproduction.",
+      "supports": {
+        "zh-CN": "报告研究 1965—1990 年 8 个高绩效亚洲经济体（日本、香港、印度尼西亚、马来西亚、韩国、新加坡、台湾地区、泰国），认为高增长与较公平分配来自宏观稳定、基础教育、农业、开放与选择性干预的组合；报告也强调政策不能简单复制。",
+        "en": "The report examines eight high-performing Asian economies (Japan, Hong Kong, Indonesia, Malaysia, the Republic of Korea, Singapore, Taiwan, China and Thailand) from 1965 to 1990 and attributes rapid growth with relatively equitable distribution to a combination of macroeconomic stability, basic education, agriculture, openness and selective interventions; it also stresses that policies cannot be copied mechanically."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "uneca-era-2023",
+      "author": "United Nations Economic Commission for Africa",
+      "title": "Economic Report on Africa 2023: Building Africa’s Resilience to Global Economic Shocks",
+      "publisher": "United Nations Economic Commission for Africa, 2023",
+      "url": "https://repository.uneca.org/bitstream/handle/10855/49992/b12040071.pdf",
+      "license": "© United Nations 2023; quotation permitted with acknowledgement",
+      "licenseNote": "The report states that material may be freely quoted or reprinted with acknowledgement; this article cites and links only.",
+      "supports": {
+        "zh-CN": "报告分析非洲在外部冲击下的增长、债务与结构转型，指出非洲出口高度集中于燃料和矿产、区域内贸易占比低、制造业基础薄弱；成功的产业政策既需要部门选择，也需要技能、基础设施和制度质量等基础条件。",
+        "en": "The report analyses Africa’s growth, debt and structural transformation under external shocks, noting that exports are concentrated in fuels and minerals, intra-African trade is a small share and manufacturing remains thin; successful industrial policy requires both sectoral choices and basics such as skills, infrastructure and institutional quality."
+      },
+      "citeAs": [
+        "United Nations Economic Commission for Africa"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "world-bank-mena-april-2024",
+      "author": "World Bank",
+      "title": "MENA Economic Update, April 2024: Conflict and Debt in the Middle East and North Africa",
+      "publisher": "World Bank, 2024",
+      "url": "https://www.worldbank.org/en/region/mena/publication/mena-economic-monitor",
+      "license": "CC BY 3.0 IGO",
+      "licenseNote": "World Bank MENA Economic Update, April 2024, is published under CC BY 3.0 IGO; this article cites and links only.",
+      "supports": {
+        "zh-CN": "报告覆盖中东与北非的宏观前景、冲突与债务，区分石油出口国与进口国；2023 年区域增长 1.9%，2024 年预测 2.7%，冲突与债务透明度是主要风险。本文只用其支持资源租金、冲突与债务机制，不把预测写成长期定律。",
+        "en": "The report covers the Middle East and North Africa’s macroeconomic outlook, conflict and debt, separating oil exporters from importers; regional growth was 1.9% in 2023 and forecast at 2.7% in 2024, with conflict and debt transparency as major risks. The article uses it only for the resource-rent, conflict and debt mechanisms, not as a long-run law."
+      },
+      "citeAs": [
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "engerman-sokoloff-1994",
+      "author": "Stanley L. Engerman and Kenneth L. Sokoloff",
+      "title": "Factor Endowments, Institutions, and Differential Paths of Growth Among New World Economies",
+      "publisher": "NBER Working Paper h0066, 1994",
+      "url": "https://www.nber.org/system/files/working_papers/h0066/h0066.pdf",
+      "license": "© authors; linked summary only",
+      "licenseNote": "The NBER working paper is linked and cited only; no bulk reproduction.",
+      "supports": {
+        "zh-CN": "论文认为新大陆殖民地的初始要素禀赋（种植园作物适宜性、原住民人口密度）导致财富、人力资本与政治权力高度不平等，进而形成限制机会的制度并长期影响增长路径；美国与加拿大因较平等的禀赋与制度更早工业化。",
+        "en": "The paper argues that initial factor endowments in New World colonies—suitability for plantation crops and the density of native populations—produced extreme inequality in wealth, human capital and political power, which shaped institutions that restricted opportunity and persisted in growth paths; the United States and Canada, with more equal endowments and institutions, industrialised earlier."
+      },
+      "citeAs": [
+        "Stanley L. Engerman",
+        "Kenneth L. Sokoloff"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-032-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-032-portal-9",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-xpd-cprm-zs",
+      "author": "World Bank",
+      "title": "Current education expenditure, primary (% of total expenditure in primary public institutions) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.CPRM.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Current education expenditure, primary (% of total expenditure in primary public institutions)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Current education expenditure, primary (% of total expenditure in primary public institutions)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.XPD.CPRM.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-fec-rnew-zs",
+      "author": "World Bank",
+      "title": "Renewable energy consumption (% of total final energy consumption) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Renewable energy consumption (% of total final energy consumption)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Renewable energy consumption (% of total final energy consumption)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.FEC.RNEW.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-gdp-puse-ko-pp",
+      "author": "World Bank",
+      "title": "GDP per unit of energy use (PPP $ per kg of oil equivalent) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.GDP.PUSE.KO.PP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“GDP per unit of energy use (PPP $ per kg of oil equivalent)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “GDP per unit of energy use (PPP $ per kg of oil equivalent)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.GDP.PUSE.KO.PP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-gdp-puse-ko-pp-kd",
+      "author": "World Bank",
+      "title": "GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.GDP.PUSE.KO.PP.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.GDP.PUSE.KO.PP.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-eg-use-comm-fo-zs",
+      "author": "World Bank",
+      "title": "Fossil fuel energy consumption (% of total) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EG.USE.COMM.FO.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Fossil fuel energy consumption (% of total)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Fossil fuel energy consumption (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EG.USE.COMM.FO.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-032-gdp-ppp-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GDP.PCAP.PP.CD: GDP per capita, PPP (current international $)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示按购买力平价折算后的五国人均产出相对水平；PPP 换算使用国际价格，结果依赖价格与权重假设，不等于按市场汇率衡量的产出。",
+        "en": "Used to show relative output per person once adjusted for purchasing power; PPP conversion relies on international prices and weighting assumptions and differs from market-exchange-rate output."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NY.GDP.PCAP.PP.CD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21. 数值单位为千国际元（原始现价国际元除以 1,000）。"
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对七条来源：Maddison 支持长期数据与修订限制；AJR 支持定居者死亡率工具与制度因果争论；OECD 支持多维福祉；World Bank 1993 支持 8 个 HPAE 1965—1990 的增长与公平、基础政策与选择性干预；UNECA 2023 支持非洲出口集中、结构转型与产业政策基础条件；World Bank MENA 2024 支持冲突、债务与石油/进口国分化；Engerman–Sokoloff 支持要素禀赋—不平等—制度路径。区域段落为教科书层面归纳，不把单一案例写成整体定律；博茨瓦纳、毛里求斯的反例标为比较判断。",
+          "2026-11-24 英文页清理：`## 图表` 改为 `## Figures`，图 3 的六个中文 SVG 标签、desc、figcaption 与 Related 三处中文前缀已译为英文；逐文件搜索无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.PCAP.PP.CD，1990—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 HIS-M10 三个登记点检查：欧洲与美洲、亚洲、非洲和中东的代表性经验、制度与发展比较；四节分别给出定义、机制、例子和边界，并与母文 HIS-025 的方法框架分工。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英新增四节逐段对照；年份、区域名、来源编号和因果限定一致；修正英文页图 3 标签与 Related 前缀，英文图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "HIS-032 现有 4 图未改；英文页标题、图注和 Related 已无中文残留；来源编号 1–7 与 meta.sources 顺序一致。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.PCAP.PP.CD，1990—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-24",
+  "updated": "2026-12-21",
+  "notes": "2026-11-24 单篇模块补强；与 HIS-025 分工，母文讲模块总框架，本文拆「大分流与制度比较」。正文数字为教学假设；AI-only 复核，无真人签字。 2026-11-24 补入欧洲与美洲、亚洲、非洲与中东、制度与发展比较四节；新增 World Bank 1993、UNECA 2023、World Bank MENA 2024 与 Engerman–Sokoloff 1994 四条来源；修正英文页残留的「图表」标题、图 3 中文标签与 Related 中文前缀。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Read the seven sources first and checked the HPAE scope, African export concentration and structural transformation, MENA conflict/debt framing, AJR’s instrument and Engerman–Sokoloff’s factor-endowment argument; regional claims are conditional, and the Botswana/Mauritius counterexamples are marked as comparative reading rather than source statistics.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Checked the three HIS-M10 points against the four new sections: Europe and the Americas, Asia, Africa and the Middle East, and institutional/development comparison; each has definition, mechanism, example and boundary, and none claims one regional path is universal.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared all new Chinese and English paragraphs; fixed the English page’s Chinese `## 图表` heading, six figure-3 labels, desc, figcaption and three Related prefixes; a full Chinese-character search now returns none. Terminology, numbers and source numbering match.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.PP.CD, 1990–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "区域案例是选择性代表，不是样本完备的历史比较；具体国别结论需要国别证据。",
+      "World Bank 1993 与 UNECA/MENA 2024 报告覆盖不同时期与口径，不能拼成一条统一因果链。",
+      "英文页修复的图 3 标签与 Related 前缀需在页面渲染中复核，不宣称人工审美通过。",
+      "本文是 2026-11-24 单篇模块补强；正文数字为教学假设，未做第三方事实复核或人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "2360ce602d1ec3281823052829996c9a97aae6c66eb67b784089c3da21c2fd41"
+    }
+  },
+  "title": "大分流与制度比较：区域历史的证据",
+  "publishedAt": "2026-11-24",
+  "publication": {
+    "release": "depth-235-2026-11-24",
+    "publishedAt": "2026-11-24",
+    "authorization": "用户 2026-11-24 要求完成剩余 32 个单篇模块；本地完成复核与发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

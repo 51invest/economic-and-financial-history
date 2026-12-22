@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-037-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Marburg_lecture_hall_topping-out_1878.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marburg_lecture_hall_topping-out_1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Marburg lecture hall topping-out 1878.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "Public and private collections / Müller: Alte Photographien aus der Stadt Marburg",
+  "dateCreated": "1878-06-29",
+  "description": "Marburg, Germany: Topping-out ceremony at the construction site of the old lecture hall of the Old University during the first construction phase of the university (1873-79).",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "107c60ecc474d1cebc10e4c1ecffc8e8a698286cd70e934102cc7e4d15db45f8"
+}

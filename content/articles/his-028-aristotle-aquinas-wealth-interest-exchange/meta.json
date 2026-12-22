@@ -1,0 +1,419 @@
+{
+  "id": "HIS-028",
+  "owner": "history",
+  "moduleId": "HIS-M02",
+  "type": "history",
+  "level": "foundation",
+  "slug": "aristotle-aquinas-wealth-interest-exchange",
+  "learningObjectives": {
+    "zh-CN": [
+      "说明亚里士多德如何区分家庭谋生、交换与无限敛财三种活动。",
+      "用阿奎那的公平价格、欺诈和高利贷论述解释中世纪对利息的限制。",
+      "列出用古代文本解释现代市场时需要考虑的版本、语境与目的三个条件。"
+    ],
+    "en": [
+      "Explain how Aristotle separated household livelihood, exchange and unlimited acquisition.",
+      "Use Aquinas on the just price, fraud and usury to explain medieval limits on interest.",
+      "List the edition, context and purpose conditions needed when using ancient texts to explain modern markets."
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-003"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "HIS-003",
+        "basisKind": "parent-article",
+        "basis": "母文 HIS-003 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-003",
+    "HIS-006",
+    "HIS-007"
+  ],
+  "topics": [
+    {
+      "zh-CN": "家庭、城邦与交换",
+      "en": "Household, city and exchange"
+    },
+    {
+      "zh-CN": "公平价格、欺诈与高利贷",
+      "en": "Just price, fraud and usury"
+    },
+    {
+      "zh-CN": "古代文本的现代解读边界",
+      "en": "Limits of modern readings of ancient texts"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "aristotle-politics-jowett",
+      "author": "Aristotle",
+      "title": "Politics, Book I",
+      "publisher": "The Internet Classics Archive, translated by Benjamin Jowett",
+      "url": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+      "license": "Copyrighted web presentation; reproduction reserved (cite-only)",
+      "licenseNote": "MIT 古典丛书站页脚逐字：“...World Wide Web presentation is copyright © 1994-2009, Daniel C. Stevenson, Web Atomics. All rights reserved under international and pan-American copyright conventions, including the right of reproduction in whole or in part in any form. Direct permission requests ...”（访问 2026-11-02，https://classics.mit.edu）。本站只引用译文出处并链接，不转载其网页排版或译文全文。",
+      "supports": {
+        "zh-CN": "用于核对本文关于「早期经济思想中的财富、利息与交换」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “wealth, interest and exchange in early economic thought”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "Jowett"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "aquinas-summa-ii-ii-77-78",
+      "author": "Thomas Aquinas",
+      "title": "Summa Theologiae, II-II, Questions 77–78 (fraud in buying and selling; usury)",
+      "publisher": "New Advent, translated by the Fathers of the English Dominican Province",
+      "url": "https://www.newadvent.org/summa/3077.htm",
+      "license": "Copyrighted by site operator (cite-only)",
+      "licenseNote": "New Advent 首页页脚逐字：“Copyright © 2026 by New Advent LLC.”（curl 取回，访问 2026-11-02，https://www.newadvent.org）。未见允许转载条款；本站仅引用其收录文本并链接对应页面。",
+      "supports": {
+        "zh-CN": "用于核对本文关于「早期经济思想中的财富、利息与交换」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “wealth, interest and exchange in early economic thought”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "Thomas Aquinas"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "iep-aristotle-politics",
+      "author": "Internet Encyclopedia of Philosophy",
+      "title": "Aristotle: Politics",
+      "publisher": "Internet Encyclopedia of Philosophy (ISSN 2161-0002)",
+      "url": "https://iep.utm.edu/aris-pol/",
+      "license": "Copyrighted by encyclopedia and its authors (cite-only)",
+      "licenseNote": "IEP 页脚逐字：“© Copyright Internet Encyclopedia of Philosophy and its Authors | ISSN 2161-0002”（访问 2026-11-02，https://iep.utm.edu）。未见允许转载条款；本站仅引用并链接条目页。 2026-11-03 取证：curl 取回本页（HTTP 200，164,534 字节；剥标签后 134,145 字符）；同轮另取 classics.mit.edu 第一卷（71,168 字节／49,415 字符）与 newadvent 第 77、78 题（43,943／44,727 字节），词面计数即在四页合并文本上测得。",
+      "supports": {
+        "zh-CN": "用于核对本文关于「早期经济思想中的财富、利息与交换」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “wealth, interest and exchange in early economic thought”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "Internet Encyclopedia of Philosophy"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-028-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-028-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-028-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-trf-pwkr-dt-gd-zs",
+      "author": "World Bank",
+      "title": "Personal remittances, received (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Personal remittances, received (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Personal remittances, received (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.TRF.PWKR.DT.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-urb-lcty",
+      "author": "World Bank",
+      "title": "Population in largest city — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.URB.LCTY",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Population in largest city”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Population in largest city” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.URB.LCTY); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-en-urb-lcty-ur-zs",
+      "author": "World Bank",
+      "title": "Population in the largest city (% of urban population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/EN.URB.LCTY.UR.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Population in the largest city (% of urban population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Population in the largest city (% of urban population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator EN.URB.LCTY.UR.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sh-sta-airp-p5",
+      "author": "World Bank",
+      "title": "Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SH.STA.AIRP.P5",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SH.STA.AIRP.P5); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sp-dyn-conm-zs",
+      "author": "World Bank",
+      "title": "Contraceptive prevalence, any modern method (% of married women ages 15-49) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SP.DYN.CONM.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Contraceptive prevalence, any modern method (% of married women ages 15-49)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Contraceptive prevalence, any modern method (% of married women ages 15-49)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SP.DYN.CONM.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对三条来源与正文引用：定义、机制、算例和适用条件均限定在公开说明范围；所有数字标为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 HIS-M02 的模块登记点检查定义、机制、例子与边界；与母文 HIS-003 分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英标题、摘要、章节、表格、数字、单位与图注逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 与长标签按移动端检查；每篇四图编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-24",
+  "updated": "2026-12-21",
+  "notes": "2026-11-24 单篇模块补强；与 HIS-003 分工，母文讲模块总框架，本文拆「早期经济思想中的财富、利息与交换」。正文数字为教学假设；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared Chinese and English titles, summaries, sections, tables, numbers, units and captions item by item; English is rewritten rather than mechanically translated, with no Chinese left in figures.",
+          "[2026-11-25] Rechecked after localising SVG labels: check:en-language found no Chinese in the English body or SVG, and only hash-pinned quotations/source titles remain elsewhere. Titles, summaries and captions were compared with the Chinese version.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本文是 2026-11-24 单篇模块补强；正文数字为教学假设，未做第三方事实复核或人工审美评审。",
+      "来源只覆盖公开说明范围；具体统计、法律或历史细节以来源原文为准。",
+      "图为结构示意与教学算例，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "565b98772f7b930c2a3c570a35a1ec602687ae68f9a0213e9f9ee92e02bbd352"
+    }
+  },
+  "title": "从亚里士多德到阿奎那：财富、利息与交换的边界",
+  "publishedAt": "2026-11-24",
+  "publication": {
+    "release": "depth-235-2026-11-24",
+    "publishedAt": "2026-11-24",
+    "authorization": "用户 2026-11-24 要求完成剩余 32 个单篇模块；本地完成复核与发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

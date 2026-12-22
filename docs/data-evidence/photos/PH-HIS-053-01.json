@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-053-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:National_Archives_Building_3.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/National_Archives_Building_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:National Archives Building 3.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Kurt Kaiser",
+  "credit": "Own work",
+  "dateCreated": "31 May 2021 (according to Exif data)",
+  "description": "archives",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "1f99572b9228b79841322cc31010a348751ffaf4d39e1b66b6f120f356e84018"
+}

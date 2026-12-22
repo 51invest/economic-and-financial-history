@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-007-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Kitchen_cabinets_and_work_area_LCCN2006682532.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Kitchen_cabinets_and_work_area_LCCN2006682532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Kitchen cabinets and work area LCCN2006682532.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2006682532 Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b00000/3b00800/3b00872r.jpg Original url: https://www.loc.gov/pictures/item/2006682532/",
+  "dateCreated": "1873",
+  "description": "Title: Kitchen cabinets and work area Abstract/medium: 1 print.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "63dae71fbdeb7daaee4a2707c34b9dfaf92db80ff888d638f5734543c5b4dd71"
+}

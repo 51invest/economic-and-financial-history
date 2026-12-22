@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-050-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Berlage_%26_Sanders_Design_for_a_Stock_Exchange_2.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Berlage_%26_Sanders_Design_for_a_Stock_Exchange_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Berlage & Sanders Design for a Stock Exchange 2.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Johannes Ludovicus Springer (1850-1915) after Hendrik Petrus Berlage and Theodorus Sanders",
+  "credit": "http://libserv.tudelft.nl/tresor/books/Architectuur/De_Opmerker/dvd1/jrg20/mm0_0086.jpg",
+  "dateCreated": "13 Juni 1885 (publication)",
+  "description": "Design for a Stock Exchange, Amsterdam, perspective.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "e7151f41cda2a9cb6348137685390667b1aea1805e41a8842c17e87b60601ba5"
+}

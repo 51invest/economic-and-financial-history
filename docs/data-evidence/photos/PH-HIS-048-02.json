@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-048-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:New_York_-_panoramio_(192).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/New_York_-_panoramio_%28192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:New York - panoramio (192).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Emanuela Meme Giudic…",
+  "credit": "https://web.archive.org/web/20161101234743/http://www.panoramio.com/photo/112369756",
+  "dateCreated": "Taken on 12 September 2014",
+  "description": "New York",
+  "licenseName": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 3.0\"; UsageTerms = \"Creative Commons Attribution 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "7774331d3512b7693de64e098557749be4b055826cff5f1a6a279b67aa157ac8"
+}

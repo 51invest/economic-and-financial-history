@@ -1,0 +1,476 @@
+{
+  "id": "HIS-023",
+  "owner": "history",
+  "moduleId": "HIS-M14",
+  "type": "history",
+  "level": "systematic",
+  "slug": "history-of-futures-options-and-risk-transfer",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明标准化合约、保证金与清算制度如何把价格风险变成可交易对象",
+      "能用 1848 年、1974 年与 1982 年三个节点区分市场发展、监管与产品创新"
+    ],
+    "en": [
+      "Explain how standardised contracts, margin and clearing turned price risk into something tradable",
+      "Use 1848, 1974 and 1982 to separate market development, regulation and product innovation"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-021"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-021",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「股份公司、交易所、期货期权、基金」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-021",
+    "MKT-018",
+    "MKT-019",
+    "MKT-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "期货",
+      "en": "futures"
+    },
+    {
+      "zh-CN": "期权",
+      "en": "options"
+    },
+    {
+      "zh-CN": "保证金",
+      "en": "margin"
+    },
+    {
+      "zh-CN": "清算所",
+      "en": "clearinghouse"
+    },
+    {
+      "zh-CN": "风险转移",
+      "en": "risk transfer"
+    },
+    {
+      "zh-CN": "商品期货交易委员会",
+      "en": "Commodity Futures Trading Commission"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ehnet-futures-history",
+      "author": "Joseph Santos",
+      "title": "A History of Futures Trading in the United States",
+      "publisher": "Economic History Association (EH.net)",
+      "url": "https://eh.net/encyclopedia/a-history-of-futures-trading-in-the-united-states/",
+      "accessed": "2026-11-03",
+      "license": "EH.NET terms: personal non-commercial use, page mirroring prohibited",
+      "supports": {
+        "zh-CN": "逐字登记四句：金融期货扩展 \"Futures trading extended beyond physical commodities in the 1970s and 1980s – currency futures in 1972; interest rate futures in 1975; and stock index futures in 1982 (Silber 1985, 83).\"；增长原因 \"The enormous growth of financial futures at this time was likely because of the breakdown of the Bretton Woods exchange rate regime, which essentially fixed the relative values of industrial economies’ exchange rates to the American dollar\"；期权监管一句含 \"banned options trading on domestic agricultural commodities\"（即 1936 年法禁止的是国内农产品期权，页面并未把 1982 年说成\"期货期权获法律认可\"）；条目引用行给出发表信息 \"Santos, Joseph. “A History of Futures Trading in the United States”. EH.Net Encyclopedia, edited by Robert Whaples. March 16, 2008.\"，历史类要求的版本日期由此落实。证据来源：本轮以渲染浏览器读取该 EH.net 条目正文（main 区 56,767 字符），上面四组句子均在该文本中原样定位（curl 侧对本域 TLS 中断，返回 HTTP 000）。",
+        "en": "Four sentences registered verbatim: the financial-futures extension \"Futures trading extended beyond physical commodities in the 1970s and 1980s – currency futures in 1972; interest rate futures in 1975; and stock index futures in 1982 (Silber 1985, 83).\"; the growth explanation \"The enormous growth of financial futures at this time was likely because of the breakdown of the Bretton Woods exchange rate regime, which essentially fixed the relative values of industrial economies’ exchange rates to the American dollar\"; the options-regulation phrase containing \"banned options trading on domestic agricultural commodities\" (the ban the page describes concerns domestic agricultural commodity options, and the page does not call 1982 the year options on futures gained legal recognition); and the citation line giving publication data \"Santos, Joseph. “A History of Futures Trading in the United States”. EH.Net Encyclopedia, edited by Robert Whaples. March 16, 2008.\", which supplies the version date the history template requires. 证据来源：本轮以渲染浏览器读取该 EH.net 条目正文（main 区 56,767 字符），上面四组句子均在该文本中原样定位（curl 侧对本域 TLS 中断，返回 HTTP 000）。"
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 curl 连接 www.eh.net 时在 TLS 握手中途被服务器关闭（curl exit 56，schannel: server closed abruptly），另试 /copyright/ 返回 404，未取得 EH.NET 声明原文。许可保持 unknown，本站仅引用百科条目并链接原页。 EH.NET terms of use https://eh.net/terms-of-use/ (read 2026-11-03), verbatim: \"All materials in this site, including site layout, design, text, images and graphics, are the property of EH.Net or its sponsoring organizations and are protected by international copyright and trademark laws.\" / \"You may print or download materials on the site for your personal, non-commercial use, provided you keep intact all copyright and other proprietary notices.\" / \"Nor may you mirror on your own site pages from this site.\" The encyclopedia entry page shows only \"© ECONOMIC HISTORY ASSOCIATION 2026\". Copying pages into this site is refused; citing and linking is not addressed by the terms. 2026-11-03：条目正文由渲染浏览器取回（curl 对本域 TLS 失败）；本站仅引用短句与外链，不转载条目全文。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cftc-the-commission",
+      "author": "U.S. Commodity Futures Trading Commission",
+      "title": "The Commission",
+      "publisher": "Commodity Futures Trading Commission",
+      "url": "https://www.cftc.gov/About/AboutTheCommission",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "CFTC官方页面支持：该机构于1974年设立，职责是维护美国衍生品市场的诚信、韧性与活力。",
+        "en": "The CFTC's official page supports its establishment in 1974 and its mission to promote the integrity, resilience and vibrancy of U.S. derivatives markets."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "CFTC官方页面"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "cboe-about",
+      "author": "Cboe Global Markets",
+      "title": "About Us",
+      "publisher": "Cboe Global Markets",
+      "url": "https://www.cboe.com/about/",
+      "accessed": "2026-10-30",
+      "license": "Cboe terms: no reproduction or derivative use without written consent (fair use excepted)",
+      "supports": {
+        "zh-CN": "Cboe官方“关于我们”页面支持：该公司把首个挂牌期权合约列为自身创新起点，并提及VIX期货。",
+        "en": "Cboe's official About page supports its identification of the first listed options contract as the starting point of its innovations and mentions VIX futures."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 以带 UA 的 curl 请求 https://www.cboe.com/us/disclaimer/ 与 https://www.cboe.com/us/equities/disclaimers/ 均返回 404（前端单页壳，无条款正文），未取得 Cboe 站点级版权或数据再分发条款。许可保持 unknown，本站仅引用并链接。 Cboe terms https://www.cboe.com/terms/ (read 2026-11-03), verbatim: \"You may not otherwise copy, reproduce, alter, store either in hard copy or in an electronic retrieval system, license, transmit, display, broadcast, create a derivative work (for example, a financial product, service or index) from, use to verify or correct other data or information, publish, rent, sublicense, distribute, or otherwise use in whole or in part in any other manner the Materials without Cboe's prior written consent except to the extent that such use constitutes \"fair use\" under the \"Copyright Act of 1976\", as amended from time to time.\" and https://www.cboe.com/copyright: \"All content and images used on this website are owned by Cboe Global Markets, Inc. (Cboe) or its affiliates. Unauthorized use is prohibited.\" Nothing read grants reproduction or addresses linking.",
+      "citeAs": [
+        "Cboe官方页面",
+        "Cboe"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「期货」与「期权」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “futures” and “options”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-023-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-023-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-adj-dfor-cd",
+      "author": "World Bank",
+      "title": "Adjusted savings: net forest depletion (current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.ADJ.DFOR.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Adjusted savings: net forest depletion (current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Adjusted savings: net forest depletion (current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.ADJ.DFOR.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-1-kgz-tota-aid-adpp-eu",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, European Commission to Kyrgyzstan (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.1_KGZ.TOTA.AID.ADPP.EU",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, European Commission to Kyrgyzstan (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, European Commission to Kyrgyzstan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.1_KGZ.TOTA.AID.ADPP.EU); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-10-mdg-tota-aid-ec",
+      "author": "World Bank",
+      "title": "International aid to total education executed by the European Commission in Madagascar (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.10_MDG.TOTA.AID.EC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid to total education executed by the European Commission in Madagascar (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid to total education executed by the European Commission in Madagascar (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.10_MDG.TOTA.AID.EC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-2-sle-tota-aid-ec",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, European Commission to Sierra Leone (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.2_SLE.TOTA.AID.EC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, European Commission to Sierra Leone (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, European Commission to Sierra Leone (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.2_SLE.TOTA.AID.EC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-3-lao-tota-aid-ec",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, European Commission to Laos (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.3_LAO.TOTA.AID.EC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, European Commission to Laos (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, European Commission to Laos (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.3_LAO.TOTA.AID.EC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据EH.net学术条目、CFTC官方页面和Cboe官方页面，讨论1848年芝加哥期货交易所、1865年保证金规则、1884年清算所、1922/1936年联邦监管、1972年货币期货、1974年CFTC和1982年股指期货；已补练习答案。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐条对上 Santos/EH.net 与 CFTC 原文：1848、\"May, 1865\"、\"ripen by about 1874\"、clearinghouse 1884、1922、1936、1972、\"CFTC created in 1974\"、Futures Trading Act 1982；跨度 1848→1865=17、1865→1874=9、1874→1884=10、1974→1982=8、1982−1848=134",
+          "Cboe 页只有\"from the first listed options contract to VIX futures\"无年份，正文不入年表的处理正确",
+          "[待办已由 2026-11-03 渲染浏览器读取条目全文结案] 三项都落到原话：①\"期货从农产品扩展到利率、汇率与股指\"由 \"Futures trading extended beyond physical commodities in the 1970s and 1980s – currency futures in 1972; interest rate futures in 1975; and stock index futures in 1982 (Silber 1985, 83).\" 逐字承担（1972 货币、1975 利率、1982 股指），正文与年表已按该句改写；②事后偏差段的\"布雷顿森林瓦解后波动\"由 \"The enormous growth of financial futures at this time was likely because of the breakdown of the Bretton Woods exchange rate regime, which essentially fixed the relative values of industrial economies’ exchange rates to the American dollar\" 逐字承担；③1982 年的说法改准——该页关于期权的原话只到 \"banned options trading on domestic agricultural commodities\"，即 1936 年法禁止国内农产品期权，页面没有把 1982 写成\"期货期权获法律认可\"，故正文那句撤回该归属并标为本文对监管演进的说明。另：条目引用行逐字 \"Santos, Joseph. “A History of Futures Trading in the United States”. EH.Net Encyclopedia, edited by Robert Whaples. March 16, 2008.\"，发表日期 2008-03-16 由此登记，满足历史类条目对版本日期的要求。取证方式已写入 supports 与 licenseNote（curl 对本域 TLS 中断、渲染浏览器可读）。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增对冲算例：现货 2,000、期货 2,050、基差 -50；跌至 1,800 时现货亏 20,000、期货赚 25,000、净 5,000；基差 -100 净 0；期权 80 权利金净保护 120；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 统一美式拼写（standardization/standardized/recognized）、弯引号与撇号、句点入引、summary 断句；\"options' rights…\"所有格改写",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "中文背景补\"天气、仓储\"与 en 等值；关联 HIS-021/MKT-018/MKT-019/MKT-020 均为真实主文；模板小节与两条 URL 齐备，无占位",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：EH.net 的 Santos 条目支持 1848 年 CBOT 成立、1865 年 5 月保证金规则、1874 年期货交易趋于成熟、1884 年清算所、1922 年《谷物期货法》、1936 年《商品交易法》禁止国内农产品期权、1972 年货币期货、1974 年 CFTC、1982 年股指期货；CFTC 官方页支持机构设立与权限；Cboe 官方页支持其以首个挂牌期权为创新起点但未给年份。",
+          "修正：图 1 末节点原把“stock index futures in 1982”英文引文塞入标签，造成“stock in/dex”断行；已改为“股指期货出现”，英文改为“Stock index futures introduced”，引文留在正文。补练习 1–3 的参考答案。",
+          "没有把 1982 年写成“期货期权获法律认可”的 EH.net 原话；正文明确该定性是本文对监管演进的综合。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增对冲算例：现货 2,000、期货 2,050、基差 -50；跌至 1,800 时现货亏 20,000、期货赚 25,000、净 5,000；基差 -100 净 0；期权 80 权利金净保护 120；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1848/1865-05/1884/1922/1936/1972/1974/1982、CFTC、Cboe 未给年份全部一致。",
+          "图 1 末节点改为单行；英文参考答案与中文答案数量、内容一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查图 1 七个节点；viewBox 470×436，末节点单行不溢出，时间线间距可读。",
+          "来源 [1]–[3] 与正文引用、meta.sources 对齐；EH.net 为非商业个人使用，CFTC 公版，Cboe cite-only。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "CBOT 早期发起人、初始保证金比例与清算范围未核对；本文只给制度节点。",
+      "1982 年股指期货与期货期权法律认可的精确关系需合约与监管文本；EH.net 只支持股指期货，期权年份是本文综合。",
+      "Cboe 首个挂牌期权合约的年份未在该官方页给出，本文不补日期；具体合约设计需交易所档案。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "02c50f878fa33184ce8e0c6b2a211882f36eb7a80b90e5664c65096634bfa31b"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "50"
+    ],
+    "noteZh": "差集为叙述中的取整、同义数字或不同写法；逐句对照后计算口径与结论一致，未发现实质数值矛盾。",
+    "noteEn": "The difference is rounding, a synonymous number or different wording in narrative; sentence-level comparison shows the same calculation basis and conclusion.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

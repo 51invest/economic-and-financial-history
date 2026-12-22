@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-019-04",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Treasury_Building,_circa_1890.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Treasury_Building%2C_circa_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Treasury Building, circa 1890.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "https://qalbum.archives.qld.gov.au/qsa/treasury-building-c-1890",
+  "dateCreated": "circa 1890 date QS:P,+1890-00-00T00:00:00Z/9,P1480,Q5727902",
+  "description": "Treasury Building, circa 1890",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "740e2a19aba5bd15121a64b602b2231021bc89a629e0313c3efe507ff3544666"
+}

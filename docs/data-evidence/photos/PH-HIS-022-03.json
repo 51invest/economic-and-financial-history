@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-022-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pier_17_MAM_2010.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pier_17_MAM_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Pier 17 MAM 2010.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "Maria Azzurra Mugnai",
+  "credit": "Own work",
+  "dateCreated": "Taken on 14 July 2010",
+  "description": "Pier 17, looking west from Brooklyn Bridge.",
+  "licenseName": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "ddd219678555ab43843554692bb83b55bd09fa8e30922a5c681560093429e6e2"
+}

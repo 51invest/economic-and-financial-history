@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-024-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Stockbrokers_at_the_New_York_Stock_Exchange.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Stockbrokers_at_the_New_York_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Stockbrokers at the New York Stock Exchange.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Associated Press",
+  "credit": "https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html",
+  "dateCreated": "Taken on 25 October 1929",
+  "description": "Stock brokers are seen at the stock exchange in New York, USA, Friday, October 25, 1929 as panic shares selling continues from the previous day. It was the day the stock exchange crashed and broke loose a world wide recession and financial crisis and thus was termed 'Black Friday'.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "a9c2c24be7faec246c3a44f7e11af5242559c24f040c14b2230e2b713f6b159b"
+}

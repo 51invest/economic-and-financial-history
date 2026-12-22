@@ -1,0 +1,558 @@
+{
+  "id": "HIS-020",
+  "owner": "history",
+  "moduleId": "HIS-M11",
+  "type": "history",
+  "level": "systematic",
+  "slug": "gold-standard-bretton-woods-and-floating-rates",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明古典金本位、布雷顿森林与浮动汇率下调整机制的更替，以及 1971 年关闭黄金窗口的关口",
+      "能用金价 35 升至 38 美元/盎司分别复算涨幅 8.6% 与美元含金量降幅 7.9% 两种口径"
+    ],
+    "en": [
+      "Explain how adjustment changed from the classical gold standard through Bretton Woods to floating, with 1971 as the hinge",
+      "Recompute the move from 35 to 38 dollars an ounce both as an 8.6% gold-price rise and a 7.9% fall in the dollar's gold content"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-017"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-017",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「金本位、布雷顿森林」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-017",
+    "HIS-018",
+    "HIS-019",
+    "ECO-013",
+    "ECO-022",
+    "FIN-014",
+    "MKT-017"
+  ],
+  "topics": [
+    {
+      "zh-CN": "金本位",
+      "en": "gold standard"
+    },
+    {
+      "zh-CN": "布雷顿森林体系",
+      "en": "Bretton Woods system"
+    },
+    {
+      "zh-CN": "可调整钉住汇率",
+      "en": "adjustable peg"
+    },
+    {
+      "zh-CN": "特里芬难题",
+      "en": "Triffin dilemma"
+    },
+    {
+      "zh-CN": "尼克松冲击",
+      "en": "Nixon shock"
+    },
+    {
+      "zh-CN": "浮动汇率",
+      "en": "floating exchange rates"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fed-bretton-woods-created",
+      "author": "Federal Reserve History",
+      "title": "Creation of the Bretton Woods System",
+      "publisher": "Federal Reserve System",
+      "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "该美联储历史项目页面支持：1944年7月44国代表在布雷顿森林开会，设立IMF和国际复兴开发银行；各国货币对美元固定但可在1%波幅内调整，美元按35美元/盎司兑换黄金；IMF于1945年12月正式成立，初始29个成员国；1958年体系全面运转。 同一页逐字写道：\"The classic gold standard had been abandoned after World War I.\"（古典金本位在一战后被放弃）与\"In the interwar period, governments not only undertook competitive devaluations but also set up restrictive trade policies that worsened the Great Depression\"（战间期各国既竞争性贬值又设置贸易限制，加重了大萧条），据此支持背景段的一战后瓦解与战间期判断。该页未给出古典金本位的起始年代，正文也未主张具体起始年份。",
+        "en": "The Federal Reserve History essay supports the July 1944 meeting of delegates from forty-four nations at Bretton Woods, the creation of the IMF and the International Bank for Reconstruction and Development, currencies fixed but adjustable within a 1 percent band to the dollar, the dollar fixed to gold at $35 an ounce, the IMF's formal existence in December 1945 with twenty-nine members, and the system becoming fully functional in 1958. The same essay states verbatim: \"The classic gold standard had been abandoned after World War I.\" and \"In the interwar period, governments not only undertook competitive devaluations but also set up restrictive trade policies that worsened the Great Depression\", which supports the background paragraph on the collapse after World War I and on interwar devaluations and trade restrictions. The essay gives no start date for the classical gold standard, and the article asserts none."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。",
+      "citeAs": [
+        "美联储历史",
+        "Federal Reserve History"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-gold-convertibility-ends",
+      "author": "Federal Reserve History",
+      "title": "Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls",
+      "publisher": "Federal Reserve System",
+      "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "该美联储历史项目页面支持：1971年8月15日晚尼克松宣布关闭黄金窗口，外国政府不能再以美元兑换黄金，同时实施90天工资物价冻结和10%进口附加费；该政策标志着布雷顿森林体系开始走向终结。 同一页逐字写道：\"On the evening of August 15, 1971, Nixon addressed the nation on a new economic policy\"（1971年8月15日晚尼克松向全国发表新经济政策讲话）、\"The first order was for the gold window to be closed.\"（第一道命令是关闭黄金窗口）、\"Foreign governments could no longer exchange their dollars for gold\"，以及\"The deteriorating U.S. balance of payments, combined with military spending and foreign aid, resulted in a large supply of dollars around the world.\"。该页给出的是宣布日而非各措施生效日，且并列的是军费与对外援助，并未点名越战。",
+        "en": "The Federal Reserve History essay supports the claim that on the evening of 15 August 1971 Nixon announced the closing of the gold window, so foreign governments could no longer exchange dollars for gold, together with a 90-day wage-price freeze and a 10 percent import surcharge, marking the beginning of the end of the Bretton Woods system. The same essay states verbatim: \"On the evening of August 15, 1971, Nixon addressed the nation on a new economic policy\", \"The first order was for the gold window to be closed.\", \"Foreign governments could no longer exchange their dollars for gold\" and \"The deteriorating U.S. balance of payments, combined with military spending and foreign aid, resulted in a large supply of dollars around the world.\" The essay dates the announcement, not the effective date of each measure, and names military spending and foreign aid rather than the Vietnam War."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。",
+      "citeAs": [
+        "美联储历史",
+        "Federal Reserve History"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-smithsonian-agreement",
+      "author": "Federal Reserve History",
+      "title": "The Smithsonian Agreement",
+      "publisher": "Federal Reserve System",
+      "url": "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "该美联储历史项目页面支持：1971年12月主要发达国家达成史密森协议，美元对黄金贬值约8.5%至38美元/盎司，对主要货币平均贬值约10.7%；1961年海外美元债权开始超过美国黄金库存；协议后不到15个月布雷顿森林体系瓦解。 同一页逐字写道：\"At the Smithsonian meeting, the United States agreed to devalue the dollar against gold by approximately 8.5 percent to $38 per ounce.\"（史密森会议上美国同意把美元对黄金贬值约 8.5% 至 38 美元/盎司）、\"The net effect was roughly a 10.7 percent average devaluation of the dollar against the other key currencies.\"、\"By 1961, however, the amount of dollar claims outstanding began to exceed the U.S. government's stock of gold.\"（1961 年美元债权存量开始超过美国政府的黄金存量）、\"On February 12, 1973, with exchange markets in Europe and Japan closed, the United States devalued the dollar by an additional 10 percent to $42 an ounce.\"、\"Within a month nearly all major currencies were floating against the dollar.\" 与 \"The Bretton Woods system was finished\"，末句在该页注引 IMF 1973, 2-8。",
+        "en": "The Federal Reserve History essay supports the December 1971 Smithsonian Agreement, under which the dollar was devalued against gold by about 8.5 percent to $38 an ounce and by about 10.7 percent on average against key currencies; it also records that by 1961 dollar claims began to exceed the U.S. gold stock and that the Bretton Woods system collapsed within fifteen months. The same essay states verbatim: \"At the Smithsonian meeting, the United States agreed to devalue the dollar against gold by approximately 8.5 percent to $38 per ounce.\"; \"The net effect was roughly a 10.7 percent average devaluation of the dollar against the other key currencies.\"; \"By 1961, however, the amount of dollar claims outstanding began to exceed the U.S. government's stock of gold.\"; \"On February 12, 1973, with exchange markets in Europe and Japan closed, the United States devalued the dollar by an additional 10 percent to $42 an ounce.\"; \"Within a month nearly all major currencies were floating against the dollar.\" and \"The Bretton Woods system was finished\", where that sentence cites IMF 1973, 2-8."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。",
+      "citeAs": [
+        "美联储历史",
+        "Federal Reserve History"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "imf-changing-world-1996",
+      "author": "Margaret Garritsen de Vries",
+      "title": "The IMF in a Changing World, 1945–85, Chapter 10: Exchange Crises and Changes in the World Economy",
+      "publisher": "International Monetary Fund",
+      "date": "1986",
+      "url": "https://www.elibrary.imf.org/display/book/9780939934652/ch010.xml",
+      "accessed": "2026-11-21",
+      "license": "Copyrighted; IMF eLibrary terms (cite-only)",
+      "supports": {
+        "zh-CN": "IMF 官方历史第10章按时间顺序记录：1971年8月15日，美国通知基金组织不再自由买卖黄金，暂停官方美元兑换；8月16—28日汇率秩序混乱，几种主要货币被允许浮动；12月17—18日十国集团达成史密森协议，官方金价由35美元升至38美元/盎司，并首次由多国在会议桌上谈定汇率；12月18日基金组织建立“中心汇率与更宽波幅”的临时制度；1973年1—2月多数剩余固定汇率脱锚，3月“蛇”离开“隧道”，浮动汇率相继引入。本文据此核对1971年8月15日、12月史密森协议与1973年转浮动的节点。",
+        "en": "Chapter 10 of the IMF's official history records in sequence: on 15 August 1971 the United States informed the Fund that it would no longer freely buy and sell gold, suspending official dollar convertibility; on 16–28 August exchange rates were in disarray and several major currencies were allowed to float; on 17–18 December the Group of Ten concluded the Smithsonian agreement, raising the official gold price from $35 to $38 an ounce and negotiating exchange rates around a conference table for the first time; on 18 December the Fund established a temporary regime of central rates and wider margins; in January–February 1973 most remaining fixed rates became unmoored, and in March the snake left the tunnel as floating rates were introduced. The article uses this to check the 15 August 1971, December Smithsonian and 1973 floating nodes."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "IMF"
+      ],
+      "licenseNote": "IMF eLibrary 公开的《The IMF in a Changing World, 1945–85》第10章；本文仅引用其时间线与金价调整陈述，不转载正文。访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bordo-globalization-imbalances-2006",
+      "author": "Michael D. Bordo",
+      "title": "Globalization and Imbalances in Historical Perspective",
+      "publisher": "Federal Reserve Bank of Cleveland, Policy Discussion Paper No. 13",
+      "date": "2006-01",
+      "url": "https://fraser.stlouisfed.org/title/policy-discussion-papers-federal-reserve-bank-cleveland-4514/globalization-imbalances-historical-perspective-495646/fulltext",
+      "accessed": "2026-11-21",
+      "license": "Federal Reserve Bank of Cleveland / FRASER public access (cite-only)",
+      "supports": {
+        "zh-CN": "Bordo 的论文支持：古典金本位通过金流与价格—铸币流动机制调整，提供稳定可置信的名义锚；战间期金本位因错位平价、通缩与缺乏可信承诺而脆弱（引 Eichengreen 1992）；布雷顿森林规定美元兑黄金35美元/盎司、其他货币钉住美元，美国持续逆差；McKinnon（1969）、Meltzer（1991）等认为体系可作为事实上的美元本位继续运行；Bordo 则把法国兑换黄金与美国自1965年起为越战和“伟大社会”融资的扩张性货币财政政策并列为崩溃压力，直至1971年8月尼克松关闭黄金窗口。本文据此呈现“可继续论”与“政策—兑换压力论”两派，并说明因果权重是史学争论。",
+        "en": "Bordo's paper supports: the classical gold standard adjusted through gold flows and the price-specie-flow mechanism and provided a stable, credible nominal anchor; the interwar gold standard was fragile because of misaligned parities, deflation and weak credibility (citing Eichengreen 1992); Bretton Woods fixed the dollar at $35 an ounce and pegged other currencies to the dollar while the United States ran persistent deficits; McKinnon (1969), Meltzer (1991) and others argued that the system could have continued as a de facto dollar standard; Bordo himself places French gold conversion alongside the expansionary U.S. monetary and fiscal policies from 1965 that financed the Vietnam War and the Great Society, until Nixon closed the gold window in August 1971. The article uses this to present the \"could have continued\" and \"policy-and-conversion pressure\" views and to state that causal weights are a historical debate."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Bordo 2006"
+      ],
+      "licenseNote": "Federal Reserve Bank of Cleveland Policy Discussion Paper No. 13，经 FRASER 公开访问；本文仅引用其制度史判断与引文，不转载论文。访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "federal-register-1971-08-17",
+      "author": "U.S. Government",
+      "title": "Proclamation 4074; Executive Order 11615",
+      "publisher": "Federal Register",
+      "date": "1971-08-17",
+      "url": "https://archives.federalregister.gov/issue_slice/1971/8/17/15722-15729.pdf",
+      "accessed": "2026-11-21",
+      "license": "U.S. Government work (public domain)",
+      "supports": {
+        "zh-CN": "1971年8月17日《联邦公报》第36卷第159期原文：第4074号公告（1971年8月15日签署）对一切应税进口征收10%从价附加税，适用于1971年8月16日0:01后进入或从仓库提取消费的商品，公告自身亦于8月16日0:01生效；第11615号行政命令（1971年8月15日签署）规定物价、租金、工资与薪金自当日起冻结90天，上限为截至1971年8月14日的30天实际交易最高水平，原料农产品除外。本文据此把“8月15日宣布/冻结起算”与“8月16日0:01附加税生效”分列。",
+        "en": "The Federal Register of 17 August 1971 (Vol. 36, No. 159) prints Proclamation 4074 (signed 15 August 1971), imposing a 10 percent ad valorem supplemental duty on all dutiable imports entered or withdrawn from warehouse for consumption after 12:01 a.m. on 16 August 1971, with the proclamation itself effective at that time; and Executive Order 11615 (signed 15 August 1971), freezing prices, rents, wages and salaries for 90 days from that date at ceilings set by the highest actual transactions in the 30 days ending 14 August 1971, with raw agricultural products exempt. The article uses this to separate the 15 August announcement/freeze start from the 12:01 a.m. 16 August surcharge effective time."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Federal Register 1971"
+      ],
+      "licenseNote": "《联邦公报》1971年8月17日第36卷第159期第15724–15729页，美国政府公务作品；本文仅引用公告与行政命令的生效条款，不转载全文。访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-020-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-020-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-lm-alllm-cov-q3-tot",
+      "author": "World Bank",
+      "title": "Coverage of unemployment benefits and ALMP in 3rd quintile (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_lm_alllm.cov_q3_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of unemployment benefits and ALMP in 3rd quintile (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of unemployment benefits and ALMP in 3rd quintile (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_lm_alllm.cov_q3_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-pa-nus-fcrf",
+      "author": "World Bank",
+      "title": "Official exchange rate (LCU per US$, period average) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Official exchange rate (LCU per US$, period average)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Official exchange rate (LCU per US$, period average)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator PA.NUS.FCRF); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-si-spr-pgap",
+      "author": "World Bank",
+      "title": "Prosperity gap (average shortfall from a prosperity standard of $28/day) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SI.SPR.PGAP",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Prosperity gap (average shortfall from a prosperity standard of $28/day)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Prosperity gap (average shortfall from a prosperity standard of $28/day)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SI.SPR.PGAP); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-san",
+      "author": "World Bank",
+      "title": "HOI: Sanitation — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.San",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Sanitation”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Sanitation” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.San); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-sch",
+      "author": "World Bank",
+      "title": "HOI: School Enrollment — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Sch",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: School Enrollment”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: School Enrollment” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Sch); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-020-reer-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator PX.REX.REER: Real effective exchange rate index (2010 = 100)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/PX.REX.REER",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示布雷顿森林体系解体后五国浮动汇率时代的实际汇率路径；有效汇率按贸易加权并调整价格水平，指数水平不表示汇率高估或低估。",
+        "en": "Used to show real exchange-rate paths in the floating-rate era after the end of Bretton Woods; the effective rate is trade-weighted and price-adjusted, and its level does not establish over- or undervaluation."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator PX.REX.REER, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据美联储历史项目、IMF官方历史、Bordo 2006与1971年《联邦公报》原文，讨论古典金本位、1944年布雷顿森林、1971年关闭黄金窗口与史密森协议；图 1 日期已改为单行。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对通过：1971-12 + 15 个月 ≈ 1973-03 与“1970 年代”一致；波幅 1% 正文与答案一致；44 国（1944）与 29 国（1945）无年份冲突。",
+          "2026-11-21 结案：8月15日“宣布”与各措施生效日未分列。新增1971-08-17《联邦公报》原文：第4074号公告对应税进口10%附加税自1971-08-16 0:01起适用，公告自身亦于该时点生效；第11615号行政命令规定物价/租金/工资/薪金自1971-08-15起冻结90天，上限基准为截至8月14日的30天实际交易最高水平，原料农产品除外。IMF官方历史另记8月15日美国通知基金组织不再自由买卖黄金。正文与表格已分列“宣布/冻结起算”“附加费生效”“黄金窗口通知”三个时点。",
+          "2026-11-21 结案：越战与财政扩张的因果权重原为本文判断。新增Bordo 2006，明确呈现McKinnon/Meltzer“体系可作为事实美元本位继续”说，以及Bordo“法国兑换黄金+美国1965年起为越战和伟大社会扩张性货币财政政策”说；Fed History列军费与对外援助，IMF列逆差、黄金流失与海外美元债权。正文改为多派并列，不再由本文判断权重。",
+          "2026-11-21 结案：关键事实原只靠Fed History同一机构。新增IMF官方历史第10章、Bordo 2006、1971年《联邦公报》三组独立材料；关键节点（8月15日通知、8月16日附加税、12月史密森、1973年浮动）均有Fed以外的独立核对。IMF 1973年报仍不可达，但不再是唯一第二来源；正文已删除“单一机构/未能取得”待办句。",
+          "2026-11-21 修正：1971-12-18至1973-03为约15个月，中文“不到15个月”改为“约15个月”；英文“Within fifteen months”保留。",
+          "2026-11-21 修正：金本位“资本流动、固定汇率与独立货币政策难以兼得”改为“固定汇率与资本流动会压缩货币政策空间，这一‘三难’是本文的分析框架，不是对某一时期政策自主程度的实测”，避免把分析框架写成实测结论。",
+          "2026-11-21 金价换算复核：35→38为8.571%涨幅，正文“8.6%”正确；1/38对1/35为0.9211，美元含金量降7.89%，正文“7.9%”正确；Fed原文“约8.5%”照录并并注。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增金平价算例：35 美元/盎司、4.86，贬值 30% 后 6.94、15% 后 5.72；储备 100、外流 30 覆盖率 70%、外流 60 为 40%；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（PX.REX.REER，1980—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "已把“1971 年并非唯一结局”改为“1971 年解体并非注定”以对应 not inevitable；第 209 轮把第四条争论中“越战、财政扩张与政策选择共同作用”改为来源并列项（military spending and foreign aid）加本文判断的分列表述。2026-11-21 结案：制度史多派解释由 Bordo 2006 补足，关键事实由 IMF、Federal Register 与 Bordo 三组独立材料核对。",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-21 补制度史多派解释：Bordo 2006 同时呈现古典金本位的稳定锚与战间期金本位的错位平价/通缩/弱可信承诺；对布雷顿森林呈现 McKinnon/Meltzer“可继续论”与 Bordo“法国兑换+美国扩张政策”说，并并列 Fed History 与 IMF 的成因清单；正文明确各因素权重是史学争论，本文不核算。",
+          "2026-11-21 金本位争论改为“稳定可置信名义锚 vs 通缩与失业”，并引 Eichengreen（1992）说明战间期脆弱性，避免把金本位写成单一评价。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"agreed the Smithsonian Agreement\"→\"reached\"；\"still intervene\" 补 \"and manage their exchange rates\" 与中文等值；IMF 首次出现补全称",
+          "2026-11-21 重写 Primary materials、8月15日段与 Debates：拆分为宣布/冻结起算/附加税生效/黄金窗口通知四个时点；补 IMF、Bordo、Federal Register 来源名；labor 统一美式拼写；长句拆分。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1980–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "表\"不确定性\"列原误填事实\"初始 29 个成员国\"，已改为成员计数口径；关联补现行主文 ECO-022/MKT-017 并把 ECO-013 改为实名《价格指数与通胀》（二者不在 recommendedReading，未动 meta）；表 5 行 4 列完好；三源许可 unknown",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-21 新增来源4–6；表格1971-08-15行拆分宣布/冻结/附加税生效；1971-12行补IMF；正文来源名与文末编号经 check:content 校验。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（PX.REX.REER，1980—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Federal Reserve History 支持 1944 年 44 国布雷顿森林会议、IMF/IBRD 设立、1945 年 12 月 IMF 成立、1958 年全面运转、1961 年美元债权超过美国黄金、1971-08-15 关闭黄金窗口、1971-12 史密森协议、1973-02 美元再贬值与主要货币浮动；IMF 1996 章节支持黄金窗口暂停以通知基金组织为准、史密森协议与体系瓦解；Bordo 2006 支持古典金本位调整机制、特里芬难题与“可继续论/政策—兑换压力论”两派；Federal Register 1971 支持第 11615 号行政命令的 90 天冻结与第 4074 号公告 10% 附加费 8 月 16 日 0:01 生效。",
+          "修正：图 1 中文日期原被拆成“1971-08-1/5”，已改为单行“1971-08-15”；正文末句“不到 15 个月”与前面“约 15 个月”不一致，已统一为“约 15 个月”。",
+          "算术：35→38 美元/盎司为 8.57% 金价上涨，等价于美元含金量下降 7.89%；正文照录来源“贬值约 8.5%”并并注两种算法，未把 8.5% 与 7.9% 混为同一口径。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-26] 新增金平价算例：35 美元/盎司、4.86，贬值 30% 后 6.94、15% 后 5.72；储备 100、外流 30 覆盖率 70%、外流 60 为 40%；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1980–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1944/1945/1958/1961/1971-08-15/1971-12/1973-02、35/38/42 美元/盎司、8.5/10.7/8.6/7.9%、1% 波幅全部一致。",
+          "图 1 时间线与图 2 三套规则对照在中英两版对应；图注已改为文章专属说明。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1980–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (PX.REX.REER, 1980–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "布雷顿森林谈判细节、各国配额与签署过程仍需档案；本文只给会议、机构成立与规则框架。",
+      "1971 年解体的因果权重（国际收支、军费、对外援助、黄金兑换压力）仍有史学争论；本文并列三组叙述，不做独立核算。",
+      "史密森协议“约 8.5% 贬值”与金价上涨 8.6%/含金量下降 7.9% 是不同算法；引用时必须注明口径。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "5cacba02d1f48f0f515eb62ab92ef67882e74b1109507d9a25fd80cdbbbedaf2"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [
+      "0"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "自动 token 差集为 0；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-046-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Upplandsmuseet_September_2012.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Upplandsmuseet_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Upplandsmuseet September 2012.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Arild Vågen",
+  "credit": "Own work",
+  "dateCreated": "2012-10-06 16:52:47",
+  "description": "The old University mill on the Fyris River in central Uppsala . Now housing the county museum (Upplandsmuseet) of Uppsala County. The exterior of the building was used by Ingmar Bergman for the bishop's house in the film Fanny and Alexander (1982).",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "741c9de811eaeee08b21fcf4514a32bff4b8592b61d513f518e741de8df4f3a5"
+}

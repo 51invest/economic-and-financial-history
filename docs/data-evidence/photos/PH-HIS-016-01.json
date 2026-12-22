@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-016-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Old-postcards-from-shanghai-1930s-25_shantytown.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Old-postcards-from-shanghai-1930s-25_shantytown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Old-postcards-from-shanghai-1930s-25 shantytown.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "virtual shanghai",
+  "dateCreated": "1929-08-10",
+  "description": "shanghai, old postard",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "f12d0e2ef1810f5d002f393bf3e75b18600330565be63f6287eba66ad10f54ca"
+}

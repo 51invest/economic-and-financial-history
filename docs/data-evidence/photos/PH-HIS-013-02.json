@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-013-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Old_postcard_from_shanghai_1930.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Old_postcard_from_shanghai_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Old postcard from shanghai 1930.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "https://monovisions.com/shanghai-postcards-from-1930s/",
+  "dateCreated": "1930",
+  "description": "Old postcard from shanghai 1930",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "e4d98f512d576c7bd11083cb995c79858e7cc0ebe64e507925c60efb34db0d4d"
+}

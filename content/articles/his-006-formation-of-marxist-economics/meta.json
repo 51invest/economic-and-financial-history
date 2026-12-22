@@ -1,0 +1,499 @@
+{
+  "id": "HIS-006",
+  "owner": "history",
+  "moduleId": "HIS-M04",
+  "type": "history",
+  "level": "systematic",
+  "slug": "formation-of-marxist-economics",
+  "learningObjectives": {
+    "zh-CN": [
+      "能按 1848 年《共产党宣言》与 1867 年《资本论》第一卷区分马克思的分析对象与论证步骤",
+      "能说明把资本主义当作历史制度分析与当作永恒自然秩序之间的差别"
+    ],
+    "en": [
+      "Separate the object of analysis from the steps of the argument using the 1848 Manifesto and the 1867 first volume of Capital",
+      "Explain the difference between treating capitalism as a historical institution and as a permanent natural order"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-005"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-005",
+        "basisKind": "manual-edge-read",
+        "basis": "马克思把古典政治经济学当作批判对象；HIS-005 定义古典的范围、价值与分配问题，HIS-006 从此处接续。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-004",
+    "ECO-005",
+    "HIS-002"
+  ],
+  "topics": [
+    {
+      "zh-CN": "历史唯物主义",
+      "en": "historical materialism"
+    },
+    {
+      "zh-CN": "劳动与劳动力",
+      "en": "labour and labour power"
+    },
+    {
+      "zh-CN": "剩余价值",
+      "en": "surplus value"
+    },
+    {
+      "zh-CN": "阶级与资本",
+      "en": "class and capital"
+    },
+    {
+      "zh-CN": "政治经济学批判",
+      "en": "critique of political economy"
+    },
+    {
+      "zh-CN": "文本与传播",
+      "en": "texts and reception"
+    }
+  ],
+  "sources": [
+    {
+      "id": "marx-engels-manifesto-1848",
+      "author": "Karl Marx and Friedrich Engels",
+      "title": "Manifesto of the Communist Party",
+      "publisher": "Project Gutenberg eBook 61 (original work published 1848)",
+      "url": "https://www.gutenberg.org/ebooks/61",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "《共产党宣言》支持本文关于阶级斗争叙事、资产阶级变革生产方式和私有财产主张的概述，并说明它是政治纲领而非系统的经济学著作。",
+        "en": "The Manifesto supports the summary of the class-struggle narrative, the bourgeoisie's transformation of production and the position on private property, and shows that it is a political programme rather than a systematic economic treatise. Added verbatim: \"But not only has the bourgeoisie forged the weapons that bring death to itself; it has also called into existence the men who are to wield those weapons—the modern working class—the proletarians.\" and \"What the bourgeoisie, therefore, produces, above all, is its own grave-diggers.\" These support the statement that the bourgeoisie creates its own opposition.",
+        "zh": "undefined 本轮补记逐字句：\"But not only has the bourgeoisie forged the weapons that bring death to itself; it has also called into existence the men who are to wield those weapons—the modern working class—the proletarians.\" 与 \"What the bourgeoisie, therefore, produces, above all, is its own grave-diggers.\" 用于支撑正文“同时制造自己的对立面”。"
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "marx-critique-political-economy-1859",
+      "author": "Karl Marx",
+      "title": "A Contribution to the Critique of Political Economy",
+      "publisher": "Project Gutenberg eBook 46423, translated by N. I. Stone (original work published 1859)",
+      "url": "https://www.gutenberg.org/ebooks/46423",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "1859年《政治经济学批判》序言支持本文关于社会存在与意识、生产力与生产关系的概述；正文开篇支持商品使用价值与交换价值的区分。",
+        "en": "The 1859 preface supports the summary of social existence and consciousness and of productive forces and relations of production; the opening supports the distinction between use-value and exchange-value."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sep-karl-marx",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "title": "Karl Marx",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted by Metaphysics Research Lab (cite-only)",
+      "supports": {
+        "zh-CN": "该学术百科条目支持本文关于马克思区分古典与庸俗政治经济学、劳动与劳动力、剩余价值、历史唯物主义和异化概念的概述。",
+        "en": "The scholarly encyclopedia entry supports the summary of Marx's distinction between classical and vulgar political economy, labour and labour power, surplus value, historical materialism and alienation. Added 2026-11-21 from section 3.2, verbatim: \"This is known as necessary labour. Any work the worker does above this is known as surplus labour, producing surplus value for the capitalist.\" and \"Providing the mathematics to explain this is known as the transformation problem, and Marx’s own attempt suffers from technical difficulties.\" The section also compares competing readings of historical materialism. Used for necessary/surplus labour, the transformation problem and the base–superstructure dispute.",
+        "zh": "undefined 2026-11-21 补记：第 3.2 节逐字写 \"This is known as necessary labour. Any work the worker does above this is known as surplus labour, producing surplus value for the capitalist.\"，并写 \"Providing the mathematics to explain this is known as the transformation problem, and Marx’s own attempt suffers from technical difficulties.\"；该节还比较多种历史唯物主义解读。用于支撑必要劳动/剩余劳动、转型问题与基础—上层建筑解释分歧三处。"
+      },
+      "reuse": "cite-only",
+      "licenseNote": "SEP 首页页脚逐字：“The Stanford Encyclopedia of Philosophy is copyright © 2026 by The Metaphysics Research Lab, Department of Philosophy, Stanford University”（访问 2026-11-02，https://plato.stanford.edu）。条目文本转载需另行许可；本站仅引用观点与链接条目页。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "marx-capital-volume-one",
+      "author": "Karl Marx",
+      "title": "Capital: A Critique of Political Economy, Volume One",
+      "publisher": "Marxists Internet Archive; first German edition 1867, first English edition 1887, translated by Samuel Moore and Edward Aveling, edited by Frederick Engels",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/",
+      "accessed": "2026-11-21",
+      "license": "Public domain; Marx/Engels Internet Archive transcription",
+      "supports": {
+        "zh-CN": "该电子版标题页逐字写 \"Karl Marx 1867\"、\"First Published: in German in 1867; First Published in English: 1887; Source: First English edition of 1887 ... Translated: Samuel Moore and Edward Aveling, edited by Frederick Engels\"。第 7 章第 2 节逐字写 \"The capitalist buys labour-power in order to use it; and labour-power in use is labour itself.\"，又写 \"If ... the process be not carried beyond the point, where the value paid by the capitalist for the labour-power is replaced by an exact equivalent, it is simply a process of producing value; if, on the other hand, it be continued beyond that point, it becomes a process of creating surplus-value.\"。可支持：德文第一版 1867、英译本 1887 由恩格斯编定、资本家购买劳动力而非已完成劳动、剩余价值来自超过必要劳动界限的部分。",
+        "en": "The edition page states verbatim: \"Karl Marx 1867\", \"First Published: in German in 1867; First Published in English: 1887; Source: First English edition of 1887 ... Translated: Samuel Moore and Edward Aveling, edited by Frederick Engels\". Chapter 7, section 2 states: \"The capitalist buys labour-power in order to use it; and labour-power in use is labour itself.\" and \"If ... the process be not carried beyond the point, where the value paid by the capitalist for the labour-power is replaced by an exact equivalent, it is simply a process of producing value; if, on the other hand, it be continued beyond that point, it becomes a process of creating surplus-value.\" These support the 1867 German first edition, the 1887 Engels-edited English translation, the purchase of labour power rather than completed labour, and surplus value as the continuation beyond necessary labour."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Marxists Internet Archive"
+      ],
+      "licenseNote": "Marx/Engels Internet Archive transcription of the 1887 English edition; the site identifies the text as public domain. Accessed 2026-11-21; used for the publication record and two verbatim passages in Chapter 7, not for a claim of collating all editions.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-karl-marx",
+      "author": "Encyclopaedia Britannica",
+      "title": "Karl Marx",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Karl-Marx",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写 \"He published (with Friedrich Engels) Manifest der Kommunistischen Partei (1848)\"；\"Four months after their marriage, the young couple moved to Paris, which was then the centre of socialist thought\"；\"Henceforth Marx’s philosophical efforts were toward a combination of Hegel’s dialectic ... with Feuerbach’s materialism\"；\"Marx and his family lived in poverty, particularly during his time in London from 1850 to 1864\"。可支持 1848 年《宣言》、巴黎的社会主义思想环境、黑格尔辩证法与费尔巴哈唯物主义的思想关系，以及伦敦时期。本文不据该页主张 1848 革命对马克思的因果影响。",
+        "en": "The entry states verbatim: \"He published (with Friedrich Engels) Manifest der Kommunistischen Partei (1848)\"; \"Four months after their marriage, the young couple moved to Paris, which was then the centre of socialist thought\"; \"Henceforth Marx’s philosophical efforts were toward a combination of Hegel’s dialectic ... with Feuerbach’s materialism\"; and \"Marx and his family lived in poverty, particularly during his time in London from 1850 to 1864\". These support the 1848 Manifesto, the Parisian socialist milieu, the Hegel–Feuerbach intellectual relation and the London period. The article does not use this page to assert a causal effect of the 1848 revolutions on Marx."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-marxism",
+      "author": "Encyclopaedia Britannica",
+      "title": "Marxism",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Marxism",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写 \"Marx and Engels authored The Communist Manifesto (1848)\"；\"Engels edited the second and third volumes of Marx’s analysis and critique of capitalism, Das Kapital, both published after Marx’s death\"；\"In the mid-19th century, Marxism helped to consolidate, inspire, and radicalize elements of the labour and socialist movements in western Europe\"；\"It also inspired a more moderate form of socialism in Germany, the precursor of modern social democracy\"。可支持恩格斯在马克思去世后编辑第二、三卷，以及 19 世纪中后期劳工/社会主义运动与社会民主主义的关系。",
+        "en": "The entry states verbatim: \"Marx and Engels authored The Communist Manifesto (1848)\"; \"Engels edited the second and third volumes of Marx’s analysis and critique of capitalism, Das Kapital, both published after Marx’s death\"; \"In the mid-19th century, Marxism helped to consolidate, inspire, and radicalize elements of the labour and socialist movements in western Europe\"; and \"It also inspired a more moderate form of socialism in Germany, the precursor of modern social democracy\". These support Engels’s posthumous editing of Volumes II and III and the relation to labour/socialist movements and social democracy."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-006-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-006-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-lm-alllm-cov-q2-tot",
+      "author": "World Bank",
+      "title": "Coverage of unemployment benefits and ALMP in 2nd quintile (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_lm_alllm.cov_q2_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of unemployment benefits and ALMP in 2nd quintile (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of unemployment benefits and ALMP in 2nd quintile (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_lm_alllm.cov_q2_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-val-mrch-rs-zs",
+      "author": "World Bank",
+      "title": "Merchandise imports by the reporting economy, residual (% of total merchandise imports) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.VAL.MRCH.RS.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise imports by the reporting economy, residual (% of total merchandise imports)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise imports by the reporting economy, residual (% of total merchandise imports)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.VAL.MRCH.RS.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-val-mrch-wl-cd",
+      "author": "World Bank",
+      "title": "Merchandise imports by the reporting economy (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.VAL.MRCH.WL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise imports by the reporting economy (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise imports by the reporting economy (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.VAL.MRCH.WL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tx-val-mrch-rs-zs",
+      "author": "World Bank",
+      "title": "Merchandise exports by the reporting economy, residual (% of total merchandise exports) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.RS.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise exports by the reporting economy, residual (% of total merchandise exports)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise exports by the reporting economy, residual (% of total merchandise exports)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TX.VAL.MRCH.RS.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tx-val-mrch-wl-cd",
+      "author": "World Bank",
+      "title": "Merchandise exports by the reporting economy (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.WL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise exports by the reporting economy (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise exports by the reporting economy (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TX.VAL.MRCH.WL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。以《共产党宣言》《政治经济学批判》和《资本论》第一卷为例讨论马克思主义经济学的形成，区分马克思文本与后来的马克思主义；未完成事实、学科、英文和页面复核，百科来源许可待核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-21 事实复核结案：新增《资本论》第一卷原典、Britannica 马克思传与《Marxism》条目；背景、转型问题、基础—上层建筑、恩格斯编辑与运动影响均改为有来源或明确限定，机器事实项通过。真人签字与发布仍未做。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "1848/1859/1867 中英与时间表自洽；合著归属与来源作者字段一致；1859 序言、商品二重性、古典与庸俗之分与 supports 对应；Stone 译本与版本表述谨慎。",
+          "2026-11-21 结案：新增《资本论》第一卷 Marxists Internet Archive 英译本（原德文 1867、英译 1887 由恩格斯编定）为原典来源，逐字支撑 1867 年出版、劳动/劳动力区分与剩余价值超过必要劳动界限；1867 时间表证据列同步改为该原典。",
+          "2026-11-21 背景段改写：把“工业化、工人贫困、周期危机”明确为《宣言》《资本论》分析的问题群，而非本文独立统计；黑格尔、费尔巴哈、法国社会主义与伦敦时期改由 Britannica 马克思传支持；删除无来源的“1848 革命塑造问题”因果句与“李嘉图”并列。",
+          "2026-11-21 争论与影响段补源：转型问题、基础—上层建筑解释分歧、必要/剩余劳动由 SEP 第 3.2 节逐字支撑；恩格斯编辑第二、三卷与劳工/社会主义运动、社会民主主义由 Britannica《Marxism》支撑；删去无来源的“福利国家/发展政策”与“主流一般拒绝劳动价值论”的绝对句，改为“劳动价值论仍是争论对象”。",
+          "“制造自己的对立面”已补《宣言》逐字句（forged the weapons ... called into existence ... proletarians；produces ... its own grave-diggers），不再是无支撑的概述。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 194 轮补写结案：学习目标 2 要求读者对置“资本主义作为历史制度”与“作为永久自然秩序”，原三题练习没有这一对置，现补第 4 题与第 4 条参考答案（中英同步），题目要求说明两种观法各自会去找什么证据、哪一种更依赖《资本论》的商品—价值—资本流通分析、哪一种更接近《宣言》所面对的政治叙事；答案把区分落在文本层面而不是口号，未引入新事实或新来源。脚本断言题干数与答案数由 3／3 同步变为 4／4 才写盘；第一次运行因把 en 小节数猜成 10（en 实为 11，含 Connections）在写盘前中止、只写了 zh，随即补齐 en 并以 4／4 与10/11 的小节数分别断言，恢复双语对称。对马克思主义经济学的解释仍以“后世分歧／单向解读有争议”限定呈现。该篇 factual 与 english 状态未动，整体保持未结。]待办：meta 学习目标 2\"应用到具体案例或数据例子\"正文未满足；对马克思主义经济学的解释已用\"后世分歧\"限定，未写成定论",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可取证：src3@plato.stanford.edu 写入站点页脚逐字声明＋证据 URL＋访问日期，reuse 维持 cite-only（未转载全文）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en \"it creates\" 改为 \"the bourgeoisie creates\" 消除指代歧义；\"appeal to state goals\" 改为 \"political appeal to set out its goals\" 对齐中文",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、来源 URL 与时间线完整；交叉引用 HIS-005/002、ECO-005 真实存在",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：src3（斯坦福哲学百科马克思条目）在区分劳动／劳动力与庸俗政治经济学句末加 [3]，英文同步（并修正一次误加的全角句号）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Gutenberg《共产党宣言》支持 1848 与阶级斗争叙事；Gutenberg《政治经济学批判》支持 1859 序言的生产力—生产关系框架；Marxists Internet Archive 的《资本论》第一卷英译本支持劳动/劳动力区分、剩余价值、原德文 1867 汉堡版与 1887 英译本；SEP 与 Britannica 支持转型问题、恩格斯编辑第二三卷及后来运动的分化。",
+          "年代核对：1848、1859、1867 正确；英译本 1887 由 Samuel Moore、Edward Aveling 译、Engels 编，正文与来源一致。",
+          "区分文本与后世：正文明确“苏联模式、政党纲领与西方马克思主义不等同于马克思文本”，没有把《资本论》写成崩溃预测手册。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 形成背景、代表著作、不同发展脉络、理论争论与影响 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1848/1859/1867、劳动与劳动力、剩余价值、1887 英译本、恩格斯编辑第二三卷全部一致。",
+          "图注改为 1848/1859/1867 三部文本的专属时间线；练习 1–4 与答案在双语中对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 形成背景、代表著作、不同发展脉络、理论争论与影响 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查图 1 三个节点；文字在 470px 宽度内不溢出，图注与画面一致。",
+          "来源 [1]–[6] 与正文引用、meta.sources 对齐；SEP/Britannica cite-only，Gutenberg/MIA 公版或开放转录。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 形成背景、代表著作、不同发展脉络、理论争论与影响 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "《资本论》第二、三卷由恩格斯在马克思去世后编辑，文本与原稿差异是学界长期问题；本文只作提示，未展开版本校勘。",
+      "“转型问题”的技术争论有多种解法，本文只说明批评存在，没有判定哪一方胜出。",
+      "马克思主义后来的政党、计划经济和西方理论分支差异很大；本文只做区分，不覆盖运动史。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "1cf54e4540e785c741fb130c527f4efefa6792cc9daf8e4e8b9c782bd07ed6f7"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

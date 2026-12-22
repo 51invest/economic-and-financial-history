@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-037-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Adam_Smith,_Edinburgh_in_October_2024.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Statue_of_Adam_Smith%2C_Edinburgh_in_October_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Statue of Adam Smith, Edinburgh in October 2024.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Sahaib",
+  "credit": "Own work",
+  "dateCreated": "Taken on 14 October 2024, 17:10:42",
+  "description": "Statue of Adam Smith, Edinburgh in October 2024.",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "d30cd2afbc99a5fe88216c5400a1faeeeb09d00dec682d83654f562ed536478d"
+}

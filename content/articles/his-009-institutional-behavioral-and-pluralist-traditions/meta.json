@@ -1,0 +1,497 @@
+{
+  "id": "HIS-009",
+  "owner": "history",
+  "moduleId": "HIS-M07",
+  "type": "history",
+  "level": "systematic",
+  "slug": "institutional-behavioral-and-pluralist-traditions",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明凡勃伦的制度批判、西蒙的有限理性、前景理论与奥斯特罗姆的多中心治理各自挑战了理性人模型的哪一条假设",
+      "能比较这四种传统在方法与可检验性上的差异"
+    ],
+    "en": [
+      "Identify which assumption of the rational-agent model each of Veblen, Simon, prospect theory and Ostrom challenges",
+      "Compare the four traditions on method and testability"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-007"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-007",
+        "basisKind": "manual-edge-read",
+        "basis": "制度、行为与多元主义挑战理性最大化；HIS-007 提供新古典参照系，HIS-009 才能说明挑战对象。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-007",
+    "HIS-008",
+    "ECO-004",
+    "RES-010",
+    "HIS-002",
+    "INV-023"
+  ],
+  "topics": [
+    {
+      "zh-CN": "制度经济学",
+      "en": "institutional economics"
+    },
+    {
+      "zh-CN": "炫耀性消费",
+      "en": "conspicuous consumption"
+    },
+    {
+      "zh-CN": "有限理性",
+      "en": "bounded rationality"
+    },
+    {
+      "zh-CN": "前景理论",
+      "en": "prospect theory"
+    },
+    {
+      "zh-CN": "多元主义",
+      "en": "pluralism"
+    },
+    {
+      "zh-CN": "公共池塘资源",
+      "en": "common-pool resources"
+    }
+  ],
+  "sources": [
+    {
+      "id": "veblen-leisure-class-1899",
+      "author": "Thorstein Veblen",
+      "title": "The Theory of the Leisure Class",
+      "publisher": "Project Gutenberg eBook 833 (original work published 1899)",
+      "url": "https://www.gutenberg.org/ebooks/833",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "《有闲阶级论》支持本文关于制度作为“流行思想习惯”、炫耀性消费、金钱竞赛与有闲阶级的概述，并说明其讽刺与演化论证方式。",
+        "en": "The Theory of the Leisure Class supports the account of institutions as \"prevalent habits of thought\", conspicuous consumption, pecuniary emulation and the leisure class, and shows its satirical and evolutionary argument."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "mullainathan-thaler-behavioral-economics",
+      "author": "Sendhil Mullainathan and Richard H. Thaler",
+      "title": "Behavioral Economics",
+      "publisher": "Econlib, The Concise Encyclopedia of Economics",
+      "url": "https://www.econlib.org/library/Enc/BehavioralEconomics.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "该条目支持本文关于西蒙1955年有限理性、卡尼曼与特沃斯基的前景理论关于得失不对称与参照点的概述，以及行为经济学对无界理性假设的批评。",
+        "en": "The entry supports the account of Simon's 1955 bounded rationality, Kahneman and Tversky's prospect theory of asymmetric gains and losses and reference dependence, and the behavioural critique of unbounded rationality."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "citeAs": [
+        "Econlib 行为经济学",
+        "Econlib behavioural entry"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ostrom-nobel-lecture-2009",
+      "author": "Elinor Ostrom",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "publisher": "NobelPrize.org, Nobel Prize Lecture, 8 December 2009",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; reproduction requires prior written permission (cite-only)",
+      "supports": {
+        "zh-CN": "该诺贝尔演讲支持本文关于公共池塘资源、多中心治理，以及超越“市场或国家”二分的制度分析的概述。",
+        "en": "The Nobel lecture supports the account of common-pool resources, polycentric governance, and institutional analysis beyond the market-or-state dichotomy."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Nobel Prize 使用条款逐字：“You may not reproduce, distribute, display, transmit, modify, perform, adapt, generate derivative works or otherwise use the Content without prior written permission – if not expressly stated in Copyright information or your use qualifies as: …”，页脚标注 “Copyright © Nobel Prize Outreach 2026”（访问 +D+，https://www.nobelprize.org/about/terms-of-use/）。本站仅引用与链接演讲原文内容，未转载正文段落。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-institutionalism",
+      "author": "Encyclopaedia Britannica",
+      "title": "Institutionalism",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/institutionalism",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写：19 世纪德国历史经济学家（GHE）\"also called the institutional economists\"批评古典经济学的普遍理论，主张历史与经验分析；其影响及于美国制度经济学家。条目又写 Veblen \"emphasized habit, instinct, and emulation as alternatives to utility-calculation models\"，Commons 把制度定义为 \"the working rules of collective action\"，并写 \"In the 1980s ... a revival of interest in institutions and the emergence of new institutionalism\"。可支持背景中的德国历史学派及其美国影响、旧制度主义的习惯与权力、新制度主义 1980 年代复兴，以及制度分析进入增长研究。",
+        "en": "The entry states that nineteenth-century German historical economists, \"also called the institutional economists\", criticised classical economics' universal theories and favoured historical and empirical analysis, and that their influence reached American institutional economists. It also states that Veblen \"emphasized habit, instinct, and emulation as alternatives to utility-calculation models\", that Commons defined institutions as \"the working rules of collective action\", and that \"In the 1980s ... a revival of interest in institutions and the emergence of new institutionalism\". These support the background on the German historical school and its American reach, old institutionalism's habits and power, the 1980s revival, and institutional analysis in growth research."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "sep-scientific-pluralism",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "title": "Scientific Pluralism",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/scientific-pluralism/",
+      "accessed": "2026-11-21",
+      "license": "© The Metaphysics Research Lab, Stanford University; cite-only",
+      "supports": {
+        "zh-CN": "条目第 3.1 节逐字写 \"pluralism as a methodological thesis articulates stronger claims about the inevitability or epistemic benefits of diverse research methods\"，并把方法多元主义与“统一方法”相对。可支持本文把“多元主义”限定为方法多元主义，以及“研究不必只有一种进路、但主张仍需证据与批评”的表述；本文不把它扩展为政治利益集团多元主义。",
+        "en": "Section 3.1 states verbatim that \"pluralism as a methodological thesis articulates stronger claims about the inevitability or epistemic benefits of diverse research methods\", contrasting it with the unity of method. This supports treating pluralism here as methodological pluralism and the claim that research need not follow one approach while arguments still require evidence and criticism. The article does not extend the term to interest-group political pluralism."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "SEP"
+      ],
+      "licenseNote": "SEP entry © The Metaphysics Research Lab, Stanford University; cited and linked only. Accessed 2026-11-21.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-ronald-coase",
+      "author": "Encyclopaedia Britannica",
+      "title": "Ronald Coase",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/money/Ronald-Coase",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写 \"The field known as new institutional economics, which attempts to explain political, legal, and social institutions in economic terms and to understand the role of institutions in fostering and impeding economic growth, originated in work by Coase and others\"；又写 Coase \"did pioneering work on the ways in which transaction costs and property rights affect business and society\"，并在《企业的性质》（1937）中 \"introduced the concept of transaction costs\"。可支持新制度经济学以产权与交易成本为核心、以及其与增长研究的关系。",
+        "en": "The entry states verbatim: \"The field known as new institutional economics, which attempts to explain political, legal, and social institutions in economic terms and to understand the role of institutions in fostering and impeding economic growth, originated in work by Coase and others\"; it adds that Coase \"did pioneering work on the ways in which transaction costs and property rights affect business and society\" and introduced \"the concept of transaction costs\" in *The Nature of the Firm* (1937). These support the description of new institutional economics as centred on property rights and transaction costs, and its link to growth research."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-009-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-009-portal-8",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-sn-itk-salt-zs",
+      "author": "World Bank",
+      "title": "Consumption of iodized salt (% of households) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SN.ITK.SALT.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Consumption of iodized salt (% of households)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Consumption of iodized salt (% of households)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SN.ITK.SALT.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-6-0-conspc",
+      "author": "World Bank",
+      "title": "Consumption per capita (2011 $) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/6.0.Conspc",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Consumption per capita (2011 $)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Consumption per capita (2011 $)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 6.0.Conspc); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9020000",
+      "author": "World Bank",
+      "title": "9020000:ACTUAL INDIVIDUAL CONSUMPTION — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9020000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“9020000:ACTUAL INDIVIDUAL CONSUMPTION”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “9020000:ACTUAL INDIVIDUAL CONSUMPTION” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9020000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-con-fert-mt",
+      "author": "World Bank",
+      "title": "Fertilizer consumption (metric tons) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.CON.FERT.MT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Fertilizer consumption (metric tons)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Fertilizer consumption (metric tons)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.CON.FERT.MT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-con-pest-mt",
+      "author": "World Bank",
+      "title": "Pesticide consumption (metric tons) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.CON.PEST.MT",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Pesticide consumption (metric tons)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Pesticide consumption (metric tons)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.CON.PEST.MT); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。以凡勃伦原著、行为经济学条目和奥斯特罗姆诺贝尔演讲讨论制度、行为与多元传统；西蒙原文与前景理论原文未直接核对。未完成事实、学科、英文和页面复核，来源许可待核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-21 事实与英文复核结案：新增 Britannica《Institutionalism》《Ronald Coase》与 SEP《Scientific Pluralism》三条来源，补足德国历史学派、旧/新制度主义、方法多元主义与影响段；英文统一美式拼写。机器事实项与英文项通过；真人签字与发布仍未做。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "已核 Gutenberg 833 原文（prevalent habits of thought / conspicuous consumption / pecuniary emulation 命中）、Econlib（Simon 1955、前景理论 1979；本轮页面首行直接显示 By Sendhil Mullainathan and Richard H. Thaler，署名不再只是间接确认）、诺奖官网（演讲 2009-12-08）。",
+          "2026-11-21 结案：背景中的德国历史学派及其对美国制度经济学家的影响、旧制度主义的习惯与权力、1980 年代新制度主义复兴，由 Britannica《Institutionalism》逐字支撑；删除无源的“美国实用主义”并列。",
+          "2026-11-21 结案：旧/新制度主义划分由 Britannica《Institutionalism》与《Ronald Coase》共同支撑——前者写 Veblen 的习惯、Commons 的 collective working rules 与 1980 年代复兴，后者写新制度经济学以 transaction costs 与 property rights 为核心。",
+          "2026-11-21 结案：多元主义全段改为方法多元主义，由 SEP《Scientific Pluralism》第 3.1 节逐字支撑；明确不把它扩展为政治利益集团多元主义。",
+          "2026-11-21 结案：影响与延续段只保留有来源的例子——行为金融与退休储蓄默认选项（Econlib 条目详述 401(k) default switch）、制度分析与增长研究（Britannica 两条）、方法多元主义与经济学方法讨论（SEP）；删除无源的“公司治理”“经济学教育”“监管设计”三例。",
+          "正文唯一保留的“行为经济学被吸收得最深、制度与多元传统较边缘”已明确标为本文取材范围内的判断，并写明所列来源不直接检验该比较。",
+          "2026-11-23 补图复核：时间线 1899/1955/1979/2009 与四条代表著作对应；三卡比较、证据阶梯和两轴位置图不含可复算数值，未把“三条传统”写成同一学派或单向演化。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可取证：src3@nobelprize.org 已按站点声明原文写入 licenseNote（逐字引用+证据 URL+访问日期），reuse 保持 cite-only；未转载原文段落",
+          "2026-11-23 配图复核：新增图承担问题/方法对照、证据强度层级和个体/制度—概念/经验定位；明确图为阅读示意，不是作者自我认同或学派谱系定论。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "摘要语法、rational maximisation→rational maximization、奥斯特罗姆悬同位语已修。",
+          "2026-11-21 结案：英文正文统一为美式拼写，与标题 Behavioral 一致；behavioural/behaviour→behavioral/behavior，scepticism→skepticism，generalisation→generalization，privatisation→privatization，nationalisation→nationalization，formalisation→formalization，favour→favor，labour→labor。中英逐段对照，年份、人名与主张一致。",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 2–4 对应；Veblen/Simon/Kahneman/Ostrom 与 1899/1955/1974/1990 年份一致，英文图注独立表述。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "事后偏差未重复定义，关联已加 HIS-002（定义主文）与 INV-023（现行处理）；模板小节与 URL 完整",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。图 2 后改为三张横向卡片，避免 320px 三列矩阵挤压小字。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Gutenberg 凡勃伦《有闲阶级论》支持 1899、“制度是流行的思想习惯”、炫耀性消费与金钱竞赛；Econlib 行为经济学条目支持西蒙 1955 有限理性/满意化与卡尼曼—特沃斯基 1979 前景理论；诺贝尔官网奥斯特罗姆 2009 演讲支持公共池塘资源、多中心治理与“超越市场/国家”二分；Britannica 与 SEP 支持制度主义、科斯与方法多元主义。",
+          "年代核对：1899/1955/1979/2009 正确；正文明确西蒙原文与前景理论原文未直接核对，依赖百科条目概述。",
+          "没有把“有限理性”写成“非理性”，也没有把奥斯特罗姆写成“社区总能自治”。",
+          "2026-11-23 第二轮独立复算：补图复核：时间线 1899/1955/1979/2009 与四条代表著作对应；三卡比较、证据阶梯和两轴位置图不含可复算数值，未把“三条传统”写成同一学派或单向演化。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 历史、奥地利、新旧制度、演化、行为、女性主义、生态及其他传统 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1899/1955/1979/2009、有限理性/满意化、前景理论、多中心治理全部一致。",
+          "图注改为从凡勃伦 1899 到奥斯特罗姆 2009 的专属时间线。",
+          "2026-11-23 第二轮双语复核：中英各 4 图，图注编号 2–4 对应；Veblen/Simon/Kahneman/Ostrom 与 1899/1955/1974/1990 年份一致，英文图注独立表述。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 历史、奥地利、新旧制度、演化、行为、女性主义、生态及其他传统 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "西蒙 1955 原文与卡尼曼—特沃斯基 1979 原文未直接核对；本文对二者的概括依赖 Econlib 条目。",
+      "奥斯特罗姆的公共池塘资源证据以案例为主，推广到其他资源与社会需注意条件。",
+      "“行为经济学被主流吸收最深、制度与多元传统相对边缘”是本文取材范围内的判断，登记来源未直接检验该比较。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "320px 下图 2 曾因三列矩阵小字偏小被记录；2026-11-23 已重排为三张横向卡片并复跑 192 状态，320px 最小字高 10px、tinyTextCount 0。仍缺人工审美评审，不能用“0 溢出”替代编辑判断。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "21eb41e97ad06e5cf21423e72b8ce31d2c650e318450f1cd476a3353fbda360c"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

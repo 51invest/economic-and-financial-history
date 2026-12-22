@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-HIS-041-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Centre_de_donn%C3%A9es_de_Data4_%C3%A0_Marcoussis_(91),_France.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Centre_de_donn%C3%A9es_de_Data4_%C3%A0_Marcoussis_%2891%29%2C_France.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Centre de données de Data4 à Marcoussis (91), France.png",
+  "institution": "Wikimedia Commons",
+  "author": "Institut national de l'information géographique et forestière",
+  "credit": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+  "dateCreated": "2024-08-22",
+  "description": "Photographie aérienne du centre de données de Data4 à Marcoussis (91), France, prise le 22/08/2024 par l'IGN.",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "efa9e6e23fda7c8cade5f95a441a640b1cbc1adece435afd6c94421f93a10728",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "efa9e6e23fda7c8cade5f95a441a640b1cbc1adece435afd6c94421f93a10728",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

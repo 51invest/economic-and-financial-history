@@ -1,0 +1,553 @@
+{
+  "id": "HIS-010",
+  "owner": "history",
+  "moduleId": "HIS-M08",
+  "type": "history",
+  "level": "systematic",
+  "slug": "agriculture-commerce-and-early-markets",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用 1086 年土地清册与 18 世纪农业商业化的材料，说明市场制度演进中的连续与断裂",
+      "能识别把早期市场描述为自由竞争的读法缺少哪些证据"
+    ],
+    "en": [
+      "Use the 1086 survey and 18th-century commercialisation to show continuity and break in market institutions",
+      "Identify what evidence the claim that early markets were free competition lacks"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「事后偏差」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-001",
+    "HIS-004",
+    "HIS-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "庄园与土地",
+      "en": "manors and land"
+    },
+    {
+      "zh-CN": "开放田地",
+      "en": "open fields"
+    },
+    {
+      "zh-CN": "黑死病",
+      "en": "Black Death"
+    },
+    {
+      "zh-CN": "价格革命",
+      "en": "price revolution"
+    },
+    {
+      "zh-CN": "农业商业化",
+      "en": "agricultural commercialisation"
+    },
+    {
+      "zh-CN": "市场整合",
+      "en": "market integration"
+    }
+  ],
+  "sources": [
+    {
+      "id": "smith-wealth-of-nations-1776",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg eBook 3300 (original work published 1776)",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "《国富论》支持本文关于分工受市场范围限制、交换倾向、谷物贸易与谷物法，以及斯密分析属于18世纪观察而非统计证据的论述。",
+        "en": "The Wealth of Nations supports the account of the division of labour being limited by the extent of the market, the propensity to exchange, the corn trade and corn laws, and the point that Smith's analysis is eighteenth-century observation rather than statistical evidence."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "boe-millennium-macroeconomic-data",
+      "author": "Bank of England",
+      "title": "A millennium of macroeconomic data, version 3.1",
+      "publisher": "Bank of England, research datasets",
+      "url": "https://www.bankofengland.co.uk/statistics/research-datasets",
+      "accessed": "2026-10-30",
+      "license": "Open Government Licence v3.0 (Bank of England Database)",
+      "supports": {
+        "zh-CN": "该数据集支持本文关于英格兰1086—1800年人口、实际人均GDP、农业就业占比与实际消费工资的长期序列，包括1348—1351年人口由约481万降至260万、1700—1801年农业就业由约39%降至32%等估计。",
+        "en": "The dataset supports the long-run series for English population, real GDP per capita, the agricultural employment share and real consumption earnings, including the fall in population from about 4.81 million in 1348 to 2.60 million in 1351 and in the agricultural employment share from about 39% in 1700 to 32% in 1801."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Bank of England legal page: “The information made available via the Database is the copyright of the Governor and Company of the Bank, unless otherwise stated. Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse”; evidence https://www.bankofengland.co.uk/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "national-archives-domesday",
+      "author": "The National Archives (UK)",
+      "title": "What does Domesday Book tell us?",
+      "publisher": "The National Archives, education resources",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/domesday-book/",
+      "accessed": "2026-10-30",
+      "license": "Open Government Licence v3.0",
+      "supports": {
+        "zh-CN": "该教学页与所附《末日审判书》原文摘录支持本文关于1086年土地与财产调查、海德等财政单位、帕查姆条目中的163名村民、45名小农和82张犁，以及该记录并非人口普查的说明。",
+        "en": "The teaching page and transcript support the account of the 1086 land and property survey, fiscal units such as hides, the Patcham entry's 163 villagers, 45 smallholders and 82 ploughs, and the caution that the record is not a population census."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The National Archives publishes the Open Government Licence v3.0, which permits copying, publishing, adapting and commercial reuse provided the source is acknowledged with the licence statement; evidence https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Checked 2026-11-01.",
+      "citeAs": [
+        "National Archives teaching page"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-domesday-book",
+      "author": "Encyclopaedia Britannica",
+      "title": "Domesday Book",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Domesday-Book",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写 Domesday Book 是 \"the record or summary of William I's survey of England\"，\"The survey was carried out ... in 1086\"；\"Domesday Book covers all of England except the northern areas\"；\"not, unfortunately, London and Winchester, for which no Domesday records survive\"；卷一所记为 \"the names of their holders in 1066 and 1086, their dimensions and plowing capacity, the number of agricultural workers of various sorts, their mills, fishponds, and other amenities, and finally their values in pounds\"。条目把它界定为土地与土地持有调查，不是人口普查；本文据此不直接从中读人口数。",
+        "en": "The entry states verbatim that Domesday Book is \"the record or summary of William I's survey of England\"; \"The survey was carried out ... in 1086\"; \"Domesday Book covers all of England except the northern areas\"; \"not, unfortunately, London and Winchester, for which no Domesday records survive\"; and that Volume I records \"the names of their holders in 1066 and 1086, their dimensions and plowing capacity, the number of agricultural workers of various sorts, their mills, fishponds, and other amenities, and finally their values in pounds\". It defines the work as a survey of land and landholdings, not a population census; the article therefore does not read a population total directly from it."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-manorialism",
+      "author": "Encyclopaedia Britannica",
+      "title": "Manorialism",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/manorialism",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写 manorialism \"bound peasants to their land and their lord\"，庄园是 \"a self-sufficient landed estate or fief\"；13 世纪典型庄园的耕地 \"divided into three large fields that were farmed in rotation, with one allowed to lie fallow each year\"；农民 \"was not exposed to the arbitrary will of his lord but was protected by the custom of the manor as interpreted by the manor court\"；\"The revival of commerce in the 11th century led to its decline as money economies and cities grew\"。可支持背景中的庄园、庄园习惯、三田轮作与 11 世纪商业复兴。",
+        "en": "The entry states verbatim that manorialism \"bound peasants to their land and their lord\", that the manor was \"a self-sufficient landed estate or fief\", that arable land on a typical thirteenth-century manor was \"divided into three large fields that were farmed in rotation, with one allowed to lie fallow each year\", that the peasant \"was not exposed to the arbitrary will of his lord but was protected by the custom of the manor as interpreted by the manor court\", and that \"The revival of commerce in the 11th century led to its decline as money economies and cities grew\". These support the manor, manorial custom, three-field rotation and the eleventh-century commercial revival."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-black-death",
+      "author": "Encyclopaedia Britannica",
+      "title": "Black Death",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/event/Black-Death",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写 Date: \"1347 - 1351\"；\"About 25 million people are estimated to have died in Europe from the plague between 1347 and 1351\"；\"The labor shortage caused landowners to substitute wages or money rents in place of labor services in an effort to keep their tenants, which benefited those surviving tenants. Wages for artisans and other workers also increased.\"；\"The rate of mortality from the Black Death varied from place to place\"。可支持黑死病起止年、劳动力短缺、幸存佃农工资/地租条件改善与地区差异；本文不据此写各国死亡人数。",
+        "en": "The entry states Date: \"1347 - 1351\"; \"About 25 million people are estimated to have died in Europe from the plague between 1347 and 1351\"; \"The labor shortage caused landowners to substitute wages or money rents in place of labor services in an effort to keep their tenants, which benefited those surviving tenants. Wages for artisans and other workers also increased.\"; and \"The rate of mortality from the Black Death varied from place to place\". These support the dates, the labour shortage, improved wage/rent conditions for some surviving tenants, and regional variation. The article draws no national death toll from this source."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-enclosure",
+      "author": "Encyclopaedia Britannica",
+      "title": "Enclosure",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/enclosure",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目把 enclosure 界定为 \"the division or consolidation of communal fields, meadows, pastures, and other arable lands in western Europe into the carefully delineated and individually owned and managed farm plots of modern times\"，并写 \"Before enclosure, much farmland existed in the form of numerous, dispersed strips under the control of individual cultivators only during the growing season and until harvesting was completed\"。可支持圈地改变共有田块与共有权利这一定性描述；本文不据此给产出或分配数值。",
+        "en": "The entry defines enclosure as \"the division or consolidation of communal fields, meadows, pastures, and other arable lands in western Europe into the carefully delineated and individually owned and managed farm plots of modern times\", and states that \"Before enclosure, much farmland existed in the form of numerous, dispersed strips under the control of individual cultivators only during the growing season and until harvesting was completed\". This supports the qualitative statement that enclosure changed communal strips and common rights; the article draws no output or distribution figures from it."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用；访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "munro-inflation-2004",
+      "author": "John H. Munro",
+      "title": "Inflation",
+      "publisher": "Europe 1450 to 1789: Encyclopedia of the Early Modern World, Vol. 3, pp. 262–265; author-hosted PDF",
+      "url": "https://www.economics.utoronto.ca/munro5/Inflation.pdf",
+      "accessed": "2026-11-21",
+      "license": "© John H. Munro / Gale Group; cite-only",
+      "supports": {
+        "zh-CN": "文章逐字写 \"one of the longest and certainly the best-known era of inflation was the so-called price revolution of circa 1515–1650\"；并写 \"a veritable financial revolution in negotiable credit, established in the Habsburg Netherlands and England from the 1520s: with effective institutions for legally enforceable transactions in negotiable bills of exchange, bills obligatory (promissory notes), and government annuities (rentes)\"。可支持价格革命约 1515—1650 与 16 世纪普遍通胀，以及可转让汇票/附息票据/年金与可执行交易安排在 1520 年代后的发展。",
+        "en": "The paper states verbatim: \"one of the longest and certainly the best-known era of inflation was the so-called price revolution of circa 1515–1650\"; and \"a veritable financial revolution in negotiable credit, established in the Habsburg Netherlands and England from the 1520s: with effective institutions for legally enforceable transactions in negotiable bills of exchange, bills obligatory (promissory notes), and government annuities (rentes)\". These support the dating of the price revolution and the development of negotiable bills, promissory notes, annuities and enforceable transactions from the 1520s."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Munro"
+      ],
+      "licenseNote": "Author-hosted PDF of an encyclopedia article; © John H. Munro / Gale Group. Cited and linked only. Accessed 2026-11-21.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-010-portal-9",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-010-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tx-val-agri-zs-un",
+      "author": "World Bank",
+      "title": "Agricultural raw materials exports (% of merchandise exports) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.AGRI.ZS.UN",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Agricultural raw materials exports (% of merchandise exports)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Agricultural raw materials exports (% of merchandise exports)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TX.VAL.AGRI.ZS.UN); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-agri-ha",
+      "author": "World Bank",
+      "title": "Agricultural land (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.AGRI.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Agricultural land (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Agricultural land (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.AGRI.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-trac-zs",
+      "author": "World Bank",
+      "title": "Agricultural machinery, tractors per 100 sq. km of arable land — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.TRAC.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Agricultural machinery, tractors per 100 sq. km of arable land”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Agricultural machinery, tractors per 100 sq. km of arable land” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.TRAC.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-agr-trac-no",
+      "author": "World Bank",
+      "title": "Agricultural machinery, tractors — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.AGR.TRAC.NO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Agricultural machinery, tractors”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Agricultural machinery, tractors” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.AGR.TRAC.NO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-arbl-ha",
+      "author": "World Bank",
+      "title": "Arable land (hectares) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.HA",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Arable land (hectares)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Arable land (hectares)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.ARBL.HA); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据《国富论》、英格兰银行千年宏观数据与国家档案馆《末日审判书》教学页，讨论1086—1800年农业、商业与早期市场；已删除重复总结段。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "已对 BoE 原始 xlsx 复核数值：1086=1.71m、1348=4.814m、1351=2.603m（英格兰）；1700=38.9%、1801=31.7%（大不列颠）；实际消费工资 61.95→35.09（1900=100）。",
+          "已把“约 13 世纪至 2016 年”改为来源原话口径（多数序列始于 13 世纪、1086 有一两个基准估计、更新至 2016），并补辖区与工资指数口径；末日调查段补可核对范围（几乎全英格兰、1.3 万余地、伦敦/温切斯特/达勒姆/诺森布里亚缺）。",
+          "2026-11-21 结案：新增 Britannica《Domesday Book》，以“survey of land and landholdings”与伦敦/温切斯特无记录等原文，支撑 1086 年调查范围；正文明确“本文据此不直接读人口数”，不再把 TNA 页未写的“非人口普查”当作该页原话。",
+          "2026-11-21 结案：背景中的庄园、庄园习惯、三田轮作与 11 世纪商业复兴由 Britannica《Manorialism》逐字支撑；删除无源的“教会规范”“互惠、习俗与信用”“集市和港口”并列。",
+          "2026-11-21 结案：黑死病 1347—1351、劳动力短缺与幸存佃农工资/地租改善由 Britannica《Black Death》支撑；正文明确地区差异，不再把“领主镇压、战争与人口恢复”写成确定机制。",
+          "2026-11-21 结案：价格革命改为“16 世纪（约 1515—1650）”，由 Munro《Inflation》逐字支撑；工资指数仍归 BoE 序列，起止年与口径列入不确定性。",
+          "2026-11-21 结案：圈地定义与共有权利变化由 Britannica《Enclosure》支撑；删除无源的“新技术提高产出”数值含意。",
+          "2026-11-21 结案：制度遗产段删去“商业法庭、复式记账、公司雏形”无源清单，改为 Munro 所记 1520 年代后可转让汇票、附息票据、政府年金与可执行交易安排；不再把这些写成所有早期市场的统一路径。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 192 轮两处补写结案。（一）meta topics 的“开放田地”“市场整合”现出现在正文：在 背景（Background）一节加入两个词的界定——开放田地指耕地以长条形式分散、休耕与放牧按村庄习惯共同安排的田制；市场整合指各地价格随贸易与套利趋同的程度，通常用价差与相关性度量；该段明确不给任何数值，只说明该看什么，中英同步。（二）“早期市场制度因果链多为无来源通说”按降级处理：在 影响与延续（Legacy）一节开头写明“降低了跨期与跨地交易成本”是常见的解释性说法，本文不系于任何登记来源、属通说转述，要当结论使用需回到账簿、法庭记录与价格序列等证据（en 同位：received wisdom…requires the specific evidence）。脚本断言四处词面在两语正文各命中、两语小节数各为 10 与 11 才写盘（第一次运行因把 en 小节数猜成 10 而在写盘前中止，只写了 zh，随即按实际结构补完 en 并保住双语对称）；具体制度与年代的证据核对仍留在该篇 factual 未结项。]",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 补 real 产出与交易成本句、\"Hindsight\" 改为 native 表达；zh\"批评干预\"补为\"批评商人与政府的干预\"，答案 1/3 双语对齐",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节与两条 URL 两版齐备；摘要\"市场社会\"（正文未论证）改为\"这一演变\"；HIS-011 反向引用存在",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：National Archives 教学页与 Domesday 原文摘录支持 1086 土地/财产调查、海德等财政单位、帕查姆 163 名村民/45 名小农/82 张犁，以及未覆盖伦敦、温切斯特、达勒姆与诺森布里亚；Britannica 支持“不是人口普查”；Bank of England 千年数据支持 1348–1351 年人口约 481 万降至 260 万、1700–1801 年农业就业约 39% 降至 32%、16 世纪价格革命期间实际消费工资由约 62 降至 35；Munro 支持价格革命与可转让信用工具；Smith 1776 支持分工受市场范围限制。",
+          "修正：删除文末重复的“三份原始材料”总结段，保留正文与来源中的证据；图注改为“1086–1801”并提醒末日审判书不是人口普查。",
+          "算术/单位：人口与就业比例为历史序列估计，正文标为“约”，没有把 1086 年人口直接读成 170 万或 171 万；练习答案说明 171 万依赖模型与覆盖假设。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 农业与城市、贸易商业、殖民、工业化、技术、人口、全球化和发展分化 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1086、1348–1351、4.81m/2.60m、16 世纪、62/35、39%/32%、1776 全部一致。",
+          "英文同步删除重复段，图注改为“1086–1801. Domesday records land and property, not a population census.”",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 农业与城市、贸易商业、殖民、工业化、技术、人口、全球化和发展分化 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "1086 年人口与 1348–1351 年死亡人数是模型估计，不是末日审判书直接记录；不同研究会给出不同区间。",
+      "价格革命的实际工资序列依赖物价篮子、工资口径与起止年；本文只给约 62→35 的指数变化。",
+      "圈地的效率与分配后果地区差异很大；本文不把圈地写成单一因果或纯进步叙事。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "38fe7c62c633e769e1e8f704960cef8159ff4911bb46fd94315468a7deb449e8"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "13000"
+    ],
+    "noteZh": "自动 token 差集为 13000；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

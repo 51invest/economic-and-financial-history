@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-051-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wallstreetbmb.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Wallstreetbmb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wallstreetbmb.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "Photo taken from this site ; a 400x317 pixel version of the photo is available from this FBI web page , which describes it as a \"World-Telegram photo\". See also proof of publication here: The Glasgow courier. (Glasgow, Mont.), 24 Sept. 1920. Chronicling America: Historic American Newspapers. Lib. of Congress. < http://chroniclingamerica.loc.gov/lccn/sn85042379/1920-09-24/ed-1/seq-1/ >",
+  "dateCreated": "Taken on 16 September 1920",
+  "description": "Bomb in Wall Street, 1920",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "8b680516f719ad207297bb2dd6edfdcf43a8eeedc2c82c80bf839fa7b19dac02"
+}

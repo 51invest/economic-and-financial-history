@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-049-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Crowds_gathering_outside_New_York_Stock_Exchange_(2).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Crowds_gathering_outside_New_York_Stock_Exchange_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Crowds gathering outside New York Stock Exchange (2).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Associated Press",
+  "credit": "https://www.pennlive.com/business/2019/10/stock-market-crash-of-1929-left-people-hysterical-with-fear.html",
+  "dateCreated": "Taken on 24 October 1929",
+  "description": "Crowds panic in the Wall Street district of Manhattan due to the heavy trading on the stock market in New York City on Oct. 24, 1929.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "9408c0d93f1500c48b7f1bc62933d83ee1b4b44178edce848313941a98e443dd"
+}

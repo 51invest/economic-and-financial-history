@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-HIS-052-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pink_tulips_field.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Pink_tulips_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Pink tulips field.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Alex Kujawa",
+  "credit": "http://www.public-domain-image.com/public-domain-images-pictures-free-stock-photos/flora-plants-public-domain-images-pictures/flowers-public-domain-images-pictures/tulips-flowers-pictures/pink-tulips-field.jpg",
+  "dateCreated": "Not given Transferred by Fæ on 2013-02-28",
+  "description": "Image title: Pink tulips field Image from Public domain images website, http://www.public-domain-image.com/full-image/flora-plants-public-domain-images-pictures/flowers-public-domain-images-pictures/tulips-flowers-pictures/pink-tulips-field.jpg.html",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "89d807ff680c252265ab79bc2bbb5cfd988604bb434193913aad1a54e27f145c",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "89d807ff680c252265ab79bc2bbb5cfd988604bb434193913aad1a54e27f145c",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-HIS-033-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_England_1876.JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bank_of_England_1876.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Bank of England 1876.JPG",
+  "institution": "Wikimedia Commons",
+  "author": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+  "credit": "Sammlung eines Mitglieds des Ersten Deutschen Historic-Actien-Clubs e.V (EDHAC e.V.); (kl)",
+  "dateCreated": "1876-01-25",
+  "description": "Bank Stock of the Bank of England, issued 25. January 1876",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "5d44285d1a08dda897525f4e3a0731c6084b1f303a0e27b3a4e590c02a20cdc5",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "5d44285d1a08dda897525f4e3a0731c6084b1f303a0e27b3a4e590c02a20cdc5",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

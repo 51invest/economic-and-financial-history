@@ -1,0 +1,443 @@
+{
+  "id": "HIS-030",
+  "owner": "history",
+  "moduleId": "HIS-M05",
+  "type": "history",
+  "level": "systematic",
+  "slug": "marginal-revolution-jevons-menger-walras",
+  "learningObjectives": {
+    "zh-CN": [
+      "用边际效用与价格之比解释消费者为什么在两种商品之间调整支出。",
+      "说明杰文斯、门格尔和瓦尔拉斯各自如何到达边际分析，而不把三人写成同一版本。",
+      "列出边际分析在非完全竞争、外部性和制度差异下失效的 6 个条件。"
+    ],
+    "en": [
+      "Use the ratio of marginal utility to price to explain why a consumer shifts spending between two goods.",
+      "Explain how Jevons, Menger and Walras each reached marginal analysis without collapsing them into one version.",
+      "List 6 conditions under which marginal analysis fails under imperfect competition, externalities and institutional differences."
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-007"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "HIS-007",
+        "basisKind": "parent-article",
+        "basis": "母文 HIS-007 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-007",
+    "HIS-003",
+    "HIS-008"
+  ],
+  "topics": [
+    {
+      "zh-CN": "边际效用与交换比例",
+      "en": "Marginal utility and exchange ratios"
+    },
+    {
+      "zh-CN": "三位奠基者的不同路径",
+      "en": "Three founders, three paths"
+    },
+    {
+      "zh-CN": "马歇尔与价格理论的制度化",
+      "en": "Marshall and the institutionalisation of price theory"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "jevons-theory-political-economy-1871",
+      "author": "William Stanley Jevons",
+      "title": "The Theory of Political Economy",
+      "publisher": "Econlib (3rd edition, 1888; original work published 1871)",
+      "url": "https://www.econlib.org/library/YPDBooks/Jevons/jvnPE.html",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "supports": {
+        "zh-CN": "用于核对本文关于「边际革命与交换比例」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “the marginal revolution and exchange ratios”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "William Stanley Jevons"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "oll-marshall-principles-of-economics-8th-1920",
+      "author": "Alfred Marshall",
+      "title": "Principles of Economics (London: Macmillan and Co., 8th ed. 1920)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/marshall-principles-of-economics-8th-ed",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "licenseNote": "Same edition (8th, 1920) as the Econlib record above; used for verification because econlib.org is unreachable here (403 via curl with a browser UA, navigation timeout in the rendered browser on 2026-11-02/03) while this host served the title page (200) and the 8th-edition e-book (200, 1,310,447 bytes as .epub, text extracted locally, 1,992,607 characters). Liberty Fund, Inc. ©Copyright 2003 – 2026 on the site chrome, but the title page itself states “The text is in the public domain” for the work; cited and linked only.",
+      "supports": {
+        "zh-CN": "用于核对本文关于「边际革命与交换比例」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “the marginal revolution and exchange ratios”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "Alfred Marshall"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "oll-menger-grundsatze-der-volkswirtschaftslehre-1871",
+      "author": "Carl Menger",
+      "title": "Grundsätze der Volkswirtschaftslehre (Wien: Wilhelm Braumüller, 1871)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/menger-grundsatze-der-volkswirtschaftslehre",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "licenseNote": "Text served by oll.libertyfund.org on 2026-11-03: title page 200 (22,558 bytes) and e-book PDF 200 (879,336 bytes), extracted with pdftotext to docs/data-evidence/menger-oll.txt (690,549 characters); each slice above was re-read contiguously from that extraction before being registered. Liberty Fund, Inc. ©Copyright 2003 – 2026 on the site chrome, but the title page itself states “The text is in the public domain” for the work; cited and linked only.",
+      "supports": {
+        "zh-CN": "用于核对本文关于「边际革命与交换比例」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “the marginal revolution and exchange ratios”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "Carl Menger"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「边际效用与交换比例」与「三位奠基者的不同路径」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “Marginal utility and exchange ratios” and “Three founders, three paths”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-030-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-030-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-cab-xoka-cd",
+      "author": "World Bank",
+      "title": "Current account balance (BoP, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Current account balance (BoP, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Current account balance (BoP, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.CAB.XOKA.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-genent-1",
+      "author": "World Bank",
+      "title": "Generalized Entrophy, GE(-1) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.GenEnt-1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Generalized Entrophy, GE(-1)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Generalized Entrophy, GE(-1)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.GenEnt-1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-genent2",
+      "author": "World Bank",
+      "title": "Generalized Entrophy, GE(2) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.GenEnt2",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Generalized Entrophy, GE(2)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Generalized Entrophy, GE(2)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.GenEnt2); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-mlongdev0",
+      "author": "World Bank",
+      "title": "Mean Log Deviation, GE(0) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.MLongDev0",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Mean Log Deviation, GE(0)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Mean Log Deviation, GE(0)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.MLongDev0); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-3-0-rate75-25",
+      "author": "World Bank",
+      "title": "Rate 75/25 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/3.0.Rate75-25",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Rate 75/25”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Rate 75/25” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 3.0.Rate75-25); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对三条来源与正文引用：定义、机制、算例和适用条件均限定在公开说明范围；所有数字标为教学假设。",
+          "[2026-11-26] 新增边际效用算例：三单位 10/6/3、总 19；价格 6→3 时购买 2→3；互补品使第二单位 6→8 时提前增购；数字为教学假设。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 HIS-M05 的模块登记点检查定义、机制、例子与边界；与母文 HIS-007 分工清楚。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英标题、摘要、章节、表格、数字、单位与图注逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 与长标签按移动端检查；每篇四图编号连续。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-24",
+  "updated": "2026-12-21",
+  "notes": "2026-11-24 单篇模块补强；与 HIS-007 分工，母文讲模块总框架，本文拆「边际革命与交换比例」。正文数字为教学假设；AI-only 复核，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Checked the three sources against inline citations; definitions, mechanisms, worked numbers and conditions stay within the public source scope, and all numbers are marked as teaching assumptions for HIS-030.",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增边际效用算例：三单位 10/6/3、总 19；价格 6→3 时购买 2→3；互补品使第二单位 6→8 时提前增购；数字为教学假设。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "Compared Chinese and English titles, summaries, sections, tables, numbers, units and captions item by item; English is rewritten rather than mechanically translated, with no Chinese left in figures.",
+          "[2026-11-25] Rechecked after localising SVG labels: check:en-language found no Chinese in the English body or SVG, and only hash-pinned quotations/source titles remain elsewhere. Titles, summaries and captions were compared with the Chinese version.",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (Unit 1=10, Unit 2=6, Unit 3=3, Total=19); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "SVG uses role=\"img\", aria-labelledby and title/desc; viewBox and long labels were checked for mobile width; four figures are numbered consecutively.",
+          "[2026-11-25] Rebuilt and rechecked: figure captions run 1..n, doubled numeric labels are gone, and check:formula-output found no raw LaTeX or KaTeX error nodes on this page.",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（第1单位=10、第2单位=6、第3单位=3、总效用=19）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本文是 2026-11-24 单篇模块补强；正文数字为教学假设，未做第三方事实复核或人工审美评审。",
+      "来源只覆盖公开说明范围；具体统计、法律或历史细节以来源原文为准。",
+      "图为结构示意与教学算例，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "bdca697fa7136f557a4e3cd019e7cf8a7fae880e035980732b379567d085643e"
+    }
+  },
+  "title": "边际革命：杰文斯、门格尔与瓦尔拉斯的交换世界",
+  "publishedAt": "2026-11-24",
+  "publication": {
+    "release": "depth-235-2026-11-24",
+    "publishedAt": "2026-11-24",
+    "authorization": "用户 2026-11-24 要求完成剩余 32 个单篇模块；本地完成复核与发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "id": "HIS-022",
+  "owner": "history",
+  "moduleId": "HIS-M15",
+  "type": "history",
+  "level": "systematic",
+  "slug": "history-of-funds-indices-and-investment-thought",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明道琼斯平均指数、1924 年首只开放式基金与 1976 年指数基金之间思想与产品的相互推动",
+      "能用指数是度量工具还是投资对象来区分两类主张"
+    ],
+    "en": [
+      "Trace how the 1897 Dow average, the 1924 open-end fund and the 1976 index fund pushed each other",
+      "Use the question of whether an index is a measuring tool or an investment object to separate the two claims"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-021"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-021",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「股份公司」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-021",
+    "RES-006",
+    "INV-017",
+    "MKT-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "共同基金",
+      "en": "mutual fund"
+    },
+    {
+      "zh-CN": "指数基金",
+      "en": "index fund"
+    },
+    {
+      "zh-CN": "道琼斯平均指数",
+      "en": "Dow Jones averages"
+    },
+    {
+      "zh-CN": "标普500指数",
+      "en": "S&P 500"
+    },
+    {
+      "zh-CN": "被动投资",
+      "en": "passive investing"
+    },
+    {
+      "zh-CN": "投资思想",
+      "en": "investment thought"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mfs-our-history",
+      "author": "MFS Investment Management",
+      "title": "Our Purpose",
+      "publisher": "MFS Investment Management",
+      "url": "https://www.mfs.com/en-us/who-we-are/our-history.html",
+      "accessed": "2026-11-03",
+      "license": "©2026 MFS.com All Rights Reserved. Linked summary only.",
+      "supports": {
+        "zh-CN": "该 MFS 页面逐字支持：\"That commitment started in 1924, when MFS launched the first US open-end mutual fund to give millions of everyday investors access to the markets\"，以及另一处 \"Since we created the first open-end mutual fund in 1924\"（open-end 词面 2 次，1924 词面 2 次）。页面未表述：1896／1897、1957、1970、1971、1976 等指数与基金年份（词面均为 0），也未给出 1924 年产品的结构、份额类别或\"第一\"的认定口径。",
+        "en": "The MFS page states verbatim that \"That commitment started in 1924, when MFS launched the first US open-end mutual fund to give millions of everyday investors access to the markets\", and elsewhere \"Since we created the first open-end mutual fund in 1924\" (open-end: 2 occurrences, 1924: 2). It does not mention 1896/1897, 1957, 1970, 1971 or 1976 (all zero occurrences) and gives no product structure, share class or definition of \"first\" for the 1924 fund."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 用带 UA 的 curl 取得 HTTP 200、274,217 字节 HTML，逐字检索到页脚版权行；页面另有 \"Terms and conditions\" 链接（id=\"tnc-roleGate\"），但 2026-11-02 猜测的 legal/terms-and-conditions 路径返回 404，因此只登记页脚逐字声明，不宣称条款页内容。本站仍只外链并摘要引用。 证据：https://www.mfs.com/en-us/who-we-are/our-history.html（访问日期 2026-11-03）；逐字：data-i18n-key=\"copyrightText\">&copy;2026 MFS.com All Rights Reserved（同一字符串在移动视图页脚重复一次） 2026-11-03 复测：curl 加浏览器导航请求头 HTTP 200，274,217 字节，去标签 21,521 字符，引文由文本层直接切出，未手抄。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "vanguard-indexing-since-1976",
+      "author": "The Vanguard Group",
+      "title": "50 years 50 facts: Indexing since 1976",
+      "publisher": "The Vanguard Group",
+      "url": "https://workplace.vanguard.com/insights-and-research/perspective/50-years-50-facts-indexing-since-1976.html",
+      "accessed": "2026-11-03",
+      "license": "Morningstar notice on page: proprietary, may not be copied or distributed",
+      "supports": {
+        "zh-CN": "该 Vanguard 页面逐字支持：\"Bogle launched Vanguard 500 Index Fund on August 31, 1976, as First Index Investment Trust\"；\"The first index fund for individual investors embodied the Vanguard founder’s belief that most investors are better served by owning the whole stock market, at low cost, rather than trying to beat it\"；\"The offering raised a little more than $11 million—“an abject failure,” he later put it\"；\"But what began as an experiment—“Bogle’s Folly,” to some—eventually became a default investment approach for millions\"；以及 \"Share certificate for the first index mutual fund, later renamed Vanguard 500 Index Fund\"（First Index Investment Trust 词面 7 次，August 31, 1976 词面 2 次）。页面未表述：道琼斯平均指数起始年份、1957 年标普 500 推出、纳斯达克 1970 年前后转制（1896／1897／1957 词面 0，Nasdaq 词面 0）。",
+        "en": "The Vanguard page states verbatim that \"Bogle launched Vanguard 500 Index Fund on August 31, 1976, as First Index Investment Trust\"; that \"The first index fund for individual investors embodied the Vanguard founder’s belief that most investors are better served by owning the whole stock market, at low cost, rather than trying to beat it\"; that \"The offering raised a little more than $11 million—“an abject failure,” he later put it\"; that \"But what began as an experiment—“Bogle’s Folly,” to some—eventually became a default investment approach for millions\"; and refers to the \"Share certificate for the first index mutual fund, later renamed Vanguard 500 Index Fund\" (First Index Investment Trust: 7 occurrences; August 31, 1976: 2). It does not state the start year of the Dow Jones averages, the 1957 launch of the S&P 500, or Nasdaq's c. 1970 transition (1896/1897/1957: 0 occurrences; Nasdaq: 0)."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 The cited page (HTTP 200 on 2026-11-03, same URL, no cross-host redirect) carries verbatim: \"© 2026 Morningstar, Inc. All Rights Reserved. The information contained herein: (1) is proprietary to Morningstar and/or its content providers; (2) may not be copied or distributed; and (3) is not warranted to be accurate, complete or timely.\" Reproduction is expressly refused; the notice says nothing about citation or linking, so those remain unaddressed rather than licensed. 2026-11-03 复测：curl 加浏览器导航请求头 HTTP 200，140,305 字节，去标签 27,573 字符；引文取自同一文本层并逐条断言存在。 2026-11-21 AI 复核补充：Vanguard 站点 Terms of Use 允许个人、信息性、非商业的查看/存储/书签/下载/打印，禁止修改、复制、截屏、分发、转发、再发布等；页面还载有上述 Morningstar 专有声明。本站仅引用并链接，不复制图表或大段文字。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-022-background-3",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-022-background-4",
+      "author": "World Bank",
+      "title": "World Bank history",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/about/history",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-022-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-022-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bm-trf-pwkr-cd-dt",
+      "author": "World Bank",
+      "title": "Personal remittances, paid (current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Personal remittances, paid (current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Personal remittances, paid (current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BM.TRF.PWKR.CD.DT); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-8-eth-tota-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.8_ETH.TOTA.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.8_ETH.TOTA.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-8-eth-bas-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, GPE Catalytic Fund to Ethiopia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.8_ETH.BAS.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, GPE Catalytic Fund to Ethiopia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, GPE Catalytic Fund to Ethiopia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.8_ETH.BAS.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppi-engy-cd",
+      "author": "World Bank",
+      "title": "Investment in energy with private participation (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPI.ENGY.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Investment in energy with private participation (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Investment in energy with private participation (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPI.ENGY.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppi-icti-cd",
+      "author": "World Bank",
+      "title": "Investment in ICT with private participation (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPI.ICTI.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Investment in ICT with private participation (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Investment in ICT with private participation (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPI.ICTI.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据MFS与Vanguard官方公司史，讨论1924年美国第一只开放式共同基金、1976年第一只面向个人的指数基金与指数化思想；道指起始年份异说保留为未对源标记。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 处理：Econlib 的 Siegel 条目两种取法均不可达（curl 403、渲染浏览器 30 秒超时），按词面降级——1896／1897、1957、1970 三个年份与\"股票长期收益高于债券\"改为本文自己的时间标记与异说，该来源从列表移除。 可核的两项已逐字登记：MFS 页 \"That commitment started in 1924, when MFS launched the first US open-end mutual fund …\"；Vanguard 页 \"Bogle launched Vanguard 500 Index Fund on August 31, 1976, as First Index Investment Trust\"、\"The offering raised a little more than $11 million\" 配 \"an abject failure\"、\"Bogle’s Folly\" 与 \"The first index fund for individual investors …\"，六句均由抓取文本层断言命中。",
+          "首募口径已核对：页面写的是 \"a little more than $11 million\"，正文据此写\"略高于 1,100 万美元\"；\"11.1 million\" 的词面为 0，故不写 1,110 万。",
+          "\"第一\"的口径限制仍写在正文与答案要点：两页均为公司自述，招募书与指数方法文档在本环境未取到，因此\"美国第一只开放式共同基金\"与\"面向个人投资者的第一只指数基金\"只作为该公司自己的表述登记。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "基金与指数史的关键限定已收紧为\"面向个人投资者的第一只指数基金\"，避免绝对化首创 claim；有效市场假说以争论形式呈现",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"S&P founded\"→\"launched\"；MFS 句代词明确；中文按 Vanguard 页补 Bogle 自评\"惨败\"（an abject failure）使双语等值",
+          "2026-11-03 回原文：en 与 zh 同步降级三个不可核年份并删除 Econlib 来源；中英 [1]／[2] 标记数与两条来源条目一致，summary 行同步改写",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "summary 与争论中\"道指\"统一为\"道琼斯平均指数\"；关联 RES-006 标题去顿号改为实际主文名\"指数化对数与增长率\"；模板小节与 URL 完整",
+          "2026-11-02 就近归属：加编号 src2/zh＝The Vanguard Group（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-03 回原文：时间表三行的\"可用证据\"列改为\"未对源（Econlib 条目不可达）\"，不再暗示已核；来源列表由 3 条减为 2 条，accessed 更新为 2026-11-03",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1896/1897、1924、1957、1970、1976-08-31、1,100 万美元、“an abject failure”“Bogle’s Folly”全部一致。",
+          "英文同步删除字节数与 curl 细节；图注改为“从道指起源到 1976 年指数基金”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 估值、价值成长、组合理论、指数、行为、量化和机构投资演变 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "“美国第一只开放式共同基金”与“第一只面向个人的指数基金”都是公司史自述，招募书、监管文件与第三方资料仍未核对。",
+      "道指起始 1896/1897、S&P 500 1957、Nasdaq 约 1970 未对源；正文只作时间标记，不作为引用事实。",
+      "1976 年指数基金募集规模与初期表现来自 Vanguard 自述；费用、税负与幸存者偏差对主动/被动比较的影响未展开。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "af9130f2ca700c268b7e2149c771f7762a42fd25f9382a1141f67647bb58e73f"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

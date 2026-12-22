@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-056-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:The_Town_Hall._Shrewsbury_(NBY_440569).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Town_Hall._Shrewsbury_%28NBY_440569%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:The Town Hall. Shrewsbury (NBY 440569).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "https://collections.carli.illinois.edu/cdm/compoundobject/collection/nby_teich/id/440570",
+  "dateCreated": "1903/19uu",
+  "description": "The Town Hall. Shrewsbury",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "e04da2eb3de57b8f65abfeed2686fda445ac0bbd4e2a83f66afe941939ee6c3f"
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-033-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Former_Bank_of_England_building_plaque_-_82_King_Street_Manchester_M2_4WQ.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Former_Bank_of_England_building_plaque_-_82_King_Street_Manchester_M2_4WQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Former Bank of England building plaque - 82 King Street Manchester M2 4WQ.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Spudgun67",
+  "credit": "Own work",
+  "dateCreated": "2025-02-15 14:00:59",
+  "description": "\"From 1845 to 1971 the Bank of England occupied this building designed by Charles Robert Cockerell R.A. 1788 - 1863 architect and archaeologist\" - blue plaque erected by Manchester City Council at 82 King Street, Manchester M2 4WQ in 1976",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "1d91bba1716a8d3d9ef0421e18de1c38641292b49d4fb96c754d702cbe588b8e"
+}

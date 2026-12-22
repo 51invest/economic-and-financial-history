@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-HIS-020-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:10_02_2024_Omni_Mt_Washington_Kristen_Coates_(54039604276).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/10_02_2024_Omni_Mt_Washington_Kristen_Coates_%2854039604276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:10 02 2024 Omni Mt Washington Kristen Coates (54039604276).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "usfs_Eastern_Region",
+  "credit": "10 02 2024 Omni Mt Washington_Kristen Coates",
+  "dateCreated": "Taken on 2 October 2024",
+  "description": "Mt Washington is wrapped in a beautiful array of fall colors USFS photo by Kristen Coates, White Mountain National Forest in New Hampshire.",
+  "licenseName": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "9891a2a7ac2fce1325a38f50725c9d53ec50bf6e6c2a1956e3b3b8039cb72ba0",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "9891a2a7ac2fce1325a38f50725c9d53ec50bf6e6c2a1956e3b3b8039cb72ba0",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

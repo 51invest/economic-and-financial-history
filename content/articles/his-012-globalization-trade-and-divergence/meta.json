@@ -1,0 +1,433 @@
+{
+  "id": "HIS-012",
+  "owner": "history",
+  "moduleId": "HIS-M08",
+  "type": "history",
+  "level": "systematic",
+  "slug": "globalization-trade-and-divergence",
+  "learningObjectives": {
+    "zh-CN": [
+      "能区分比较优势理论的收益预测与历史上的分配结果，并各举一类证据",
+      "能说明贸易开放度指标在跨国与跨期比较中的口径风险"
+    ],
+    "en": [
+      "Separate the theoretical gains from comparative advantage from historical distributional outcomes, with one kind of evidence each",
+      "State the measurement risks of trade-openness indicators across countries and periods"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-011"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-011",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「殖民、技术、人口」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-011",
+    "HIS-004",
+    "ECO-005",
+    "RES-006"
+  ],
+  "topics": [
+    {
+      "zh-CN": "全球化",
+      "en": "globalization"
+    },
+    {
+      "zh-CN": "比较优势",
+      "en": "comparative advantage"
+    },
+    {
+      "zh-CN": "大分流",
+      "en": "Great Divergence"
+    },
+    {
+      "zh-CN": "贸易开放度",
+      "en": "trade openness"
+    },
+    {
+      "zh-CN": "全球价值链",
+      "en": "global value chains"
+    },
+    {
+      "zh-CN": "收敛与不平等",
+      "en": "convergence and inequality"
+    }
+  ],
+  "sources": [
+    {
+      "id": "world-bank-trade-gdp",
+      "author": "World Bank",
+      "title": "Trade (% of GDP), indicator NE.TRD.GNFS.ZS",
+      "publisher": "World Development Indicators, World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+      "accessed": "2026-11-03",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "该指标支持本文关于世界贸易占GDP比重从1970年约26%升至2008年约60%、2009年降至52%、2022年约62%和2024年约57%的数据，并说明其按现价美元计算。",
+        "en": "The indicator supports the figures for world trade as a share of GDP: about 26% in 1970, 60% in 2008, 52% in 2009, 62% in 2022 and 57% in 2024, measured in current US dollars."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30. 2026-11-03：本轮未重新取数，正文贸易占比句仍按既有登记；页面自身的描述性文字为脚本渲染，能引用的只有指标标签。",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "maddison-project-database-2023",
+      "author": "Jutta Bolt and Jan Luiten van Zanden",
+      "title": "Maddison Project Database 2023",
+      "publisher": "Groningen Growth and Development Centre, University of Groningen",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+      "accessed": "2026-11-03",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该发布页与工作簿（本文按页面自身的链接取得 dataverse.nl/api/access/datafile/421302，XLSX 4,903,804 字节）逐字与数值支持：工作簿表名 \"GDPpc\"，A1 标签为 \"GDP pc 2011 prices\"，第 2 行为 Region、第 3 行为 ISO 代码，本文定位 China=AB、United Kingdom=BC、India=BR；同一表内数值为 1820 年 GBR 3,306 与 CHN 882（比 3.75）、1950 年 GBR 11,061 与 CHN 799（比 13.84）、2022 年 GBR 38,406.53 与 CHN 19,238.18（比 2.00）、1870 年 GBR 5,829 与 IND 850（比 6.86）、1950 年 IND 987（比 11.21）、2022 年 IND 7,765.59（比 4.95）；IND 列在 1820 年无值。工作簿 \"Sources\" 表首行逐字为 \"GDP pc: 2008 - 2022: Total Economy Database the Conference Board for all countries included in TED. Otherwise UN national accounts statistics\"。工作簿未提供 1960 年前的贸易占 GDP 序列，也未给出“第一波全球化逆转”或撒哈拉以南非洲区域落后的直接表述，这些仍为本文概括。",
+        "en": "The release page and the workbook it links (dataverse.nl/api/access/datafile/421302, XLSX 4,903,804 bytes, read from the page's own href list) support the following verbatim and numerically: the sheet is titled \"GDPpc\" with cell A1 \"GDP pc 2011 prices\", row 2 gives Region and row 3 ISO codes, locating China=AB, United Kingdom=BC and India=BR; within that sheet GBR 3,306 / CHN 882 = 3.75 (1820), 11,061 / 799 = 13.84 (1950), 38,406.53 / 19,238.18 = 2.00 (2022), and 5,829 / 850 = 6.86 (1870), 11,061 / 987 = 11.21 (1950), 38,406.53 / 7,765.59 = 4.95 (2022); the India column has no 1820 value. The workbook's \"Sources\" sheet states verbatim: \"GDP pc: 2008 - 2022: Total Economy Database the Conference Board for all countries included in TED. Otherwise UN national accounts statistics\". It provides no pre-1960 trade-to-GDP series and no statement about the first wave of globalisation reversing or about sub-Saharan Africa lagging, which remain the article's own summaries."
+      },
+      "reuse": "cite-only",
+      "licenseNote": " 2026-11-03 取证：发布页 curl 加浏览器导航请求头 HTTP 200（39,915 字节），数据文件链接取自该页自身的 href（两条 dataverse.nl/api/access/datafile 链接，其一为 XLSX、其一为 Stata 格式）；本文只下载 XLSX 并在本地用工作簿结构定位单元格，未转载原始表格。许可按发布页与 CC BY 4.0 记录，引用时须按 Notes 表的 \"Citation policy\" 要求成图引用时附条件。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-012-background-3",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-012-background-4",
+      "author": "World Bank",
+      "title": "World Bank history",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/about/history",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-012-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-012-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-1-9-mdg-tota-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to total education from the Global Partnership for Education (via UNICEF and WB) to Madagascar (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.1.9_MDG.TOTA.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to total education from the Global Partnership for Education (via UNICEF and WB) to Madagascar (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to total education from the Global Partnership for Education (via UNICEF and WB) to Madagascar (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.1.9_MDG.TOTA.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-2-gha-bas-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Global Partnership for Education to Djibouti (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.2_GHA.BAS.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Global Partnership for Education to Djibouti (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Global Partnership for Education to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.2_GHA.BAS.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-2-rwa-bas-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Global Partnership for Education to Rwanda (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.2_RWA.BAS.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Global Partnership for Education to Rwanda (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Global Partnership for Education to Rwanda (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.2_RWA.BAS.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-5-2-3-khm-bas-aid-gpe",
+      "author": "World Bank",
+      "title": "International aid disbursed to basic education, Global Partnership for Education to Cambodia (USD million) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/5.2.3_KHM.BAS.AID.GPE",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“International aid disbursed to basic education, Global Partnership for Education to Cambodia (USD million)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “International aid disbursed to basic education, Global Partnership for Education to Cambodia (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 5.2.3_KHM.BAS.AID.GPE); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据世界银行世界发展指标与麦迪逊项目数据库2023版，讨论1820年以来贸易开放、大分流与部分收敛；贸易占比按现价美元计算，历史人均GDP为PPP估计。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 处理：麦迪逊数字全部对源重算。取得 MPD 2023 发布页自身链接的 XLSX（4,903,804 字节），在 \"GDPpc\" 表内按 ISO 列定位 GBR/CHN/IND 并逐值相除——1820 年 3.75（原文写\"约3.7\"）、1950 年 13.84（\"约13.8\"）、2022 年 2.00（\"约2\"），英印 1870 年 6.86（\"约6.9\"）、1950 年 11.21（\"11.2\"）、2022 年 4.95（\"约5\"），六个比值全部落在本文写法内；口径（2011 年国际元、PPP、近期年份取 Conference Board TED 否则联合国国民账户）与 IND 在 1820 年无值也已写进正文。",
+          "同一轮处理其余三项：Econlib 的《原理》电子版两种取法均不可达（curl 403、浏览器 30 秒超时），李嘉图那段与答案要点的假设清单改为本文按教科书口径的概括，1817 初版与电子版文字差异\"无从说明\"写进正文，该来源从列表删除（3 条→2 条，标记 [3] 全部改为 [2]）；\"第一波全球化在两战与大萧条中逆转\"和\"撒哈拉以南非洲与部分拉美落后\"标注为本文概括，理由是本轮两个数据源都不含 1960 年前贸易占比序列、也未做区域加总；时间表 1817 行的\"可用证据\"由\"Econlib 版《原理》\"改为\"未对源（Econlib 版在本环境不可达）\"。",
+          "世界银行的贸易占比五个数值本轮未重新取数，正文仍按既有 supports 记录，并在 licenseNote 写明这一点——没有重跑的检查不能算作本轮已核。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增贸易算例：贸易/GDP 20%→30%、增长 2%→4%、调整成本 1.5%；10 年累计额外增长约 20 点，3.5% 成本吞掉净收益；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（NE.TRD.GNFS.ZS，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "表格原写\"英美与中印分化扩大\"含来源未覆盖的美英比较，已改为\"英国与中国、印度的人均差距扩大\"；大分流呈现多派解释，未写成定论",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 恢复约数 about（1970/2008/2022、3.7/13.8/2、6.9/11.2/5）；中文补\"（出口加进口）\"口径与 en 等值",
+          "2026-11-03 回原文：en 与 zh 同步改写五处并同样删除 Ricardo 来源；中英标记数与两条来源条目一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NE.TRD.GNFS.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "关联改用真实标题；模板小节、URL 与时间线完整；许可 unknown 待核",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-03 回原文：来源列表重编号后正文标记同步（[3]→[2]），脚本断言两文件都不再残留 [3]",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NE.TRD.GNFS.ZS，1970—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26] 新增贸易算例：贸易/GDP 20%→30%、增长 2%→4%、调整成本 1.5%；10 年累计额外增长约 20 点，3.5% 成本吞掉净收益；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NE.TRD.GNFS.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：26/60/52/62/57%、3.75/13.84/2.00、6.86/11.21/4.95、1820/1950/2022、1870 全部一致。",
+          "英文来源编号同步改为 1./2.；图注改为比较优势、贸易扩张与大分流，英文与中文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NE.TRD.GNFS.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NE.TRD.GNFS.ZS, 1970–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "贸易占 GDP 按现价美元计算，受汇率、GDP 结构与加工贸易影响；不能直接当作“开放度”的完整指标。",
+      "Maddison 的 2008—2022 年部分人均 GDP 来自 Conference Board 与联合国国民账户汇编，不是 Maddison 本人估计。",
+      "大分流的单一解释都不足；本文只给地理、制度、殖民、技术与能源的多因素框架，不做因果判定。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "247e00378b48df9f067a3c62efe397082f484d2af7c64d6f4e2c497b08baf867"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

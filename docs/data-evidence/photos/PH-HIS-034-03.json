@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-034-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Treasury_Building,_Baroda_State.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Treasury_Building%2C_Baroda_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Treasury Building, Baroda State.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Anonymous Unknown author",
+  "credit": "A year with the Gaekwar of Baroda by Weeden, Edward St. Clair Publication date 1911 https://archive.org/details/cu31924024069811/",
+  "dateCreated": "1911",
+  "description": "Treasury Building, Baroda State",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "d1fdada51786e30eef4ecefd5d45b1956d577d1e6b5a0a1203aa529af7a4be74"
+}

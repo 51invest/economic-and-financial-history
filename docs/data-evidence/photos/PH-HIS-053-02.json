@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-053-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:National_Trust_Building,_Montreal.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/National_Trust_Building%2C_Montreal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:National Trust Building, Montreal.png",
+  "institution": "Wikimedia Commons",
+  "author": "Kenneth Guscotte Rea",
+  "credit": "https://archive.org/details/contractrecordv28p02/page/n541",
+  "dateCreated": "1914-04",
+  "description": "Plan for the National Trust Building in Montreal, by Kenneth G. Rea",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "bfe13bd1473f6f8462435ee28aa20fcdbd4d7514b4979ab3464603fee77c419f"
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-032-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wood_Green_railway_station.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Wood_Green_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wood Green railway station.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Anti Colonial",
+  "credit": "Own work",
+  "dateCreated": "4 December 2021 (according to Exif data)",
+  "description": "Wood Green railway station (railway station in Walsall, the UK) View looking to the West",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "b96090c128fb1385f7cc7c453b69995f78e6af29f4976834b5c79c231a653cd1"
+}

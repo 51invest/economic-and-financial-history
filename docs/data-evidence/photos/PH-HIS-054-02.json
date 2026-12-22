@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-054-02",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Looking_down_into_Wall_Street._-_NARA_-_520242.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Looking_down_into_Wall_Street._-_NARA_-_520242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Looking down into Wall Street. - NARA - 520242.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "George A. Grant",
+  "credit": "U.S. National Archives and Records Administration",
+  "dateCreated": "19 September 1929 date QS:P571,+1929-09-19T00:00:00Z/11",
+  "description": "",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "177ff32e92ba48f036c000032c28df83e1095014ac289402e2f7672536d97c23"
+}

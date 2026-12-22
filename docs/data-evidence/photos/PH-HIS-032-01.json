@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-032-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:North_chosen_colonial_ry_3_(1940).png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/North_chosen_colonial_ry_3_%281940%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:North chosen colonial ry 3 (1940).png",
+  "institution": "Wikimedia Commons",
+  "author": "Kisha Seizo Kaisha",
+  "credit": "汽車会社蒸気機関車製造史",
+  "dateCreated": "1940-01-01",
+  "description": "Builder's photo of locomotive number 3 of the North Chosen Colonial Railway",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "09f3f54ac0d51d189d39908fd58528845c5b9247d401fbc9f1308c269cb90ebb"
+}

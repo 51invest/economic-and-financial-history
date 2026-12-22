@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-039-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wardrobe_cabinet_on_rollers_LCCN2006682530.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Wardrobe_cabinet_on_rollers_LCCN2006682530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wardrobe cabinet on rollers LCCN2006682530.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2006682530 Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b00000/3b00800/3b00870r.jpg Original url: https://www.loc.gov/pictures/item/2006682530/",
+  "dateCreated": "1873",
+  "description": "Title: Wardrobe cabinet on rollers Abstract/medium: 1 print.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "d0c96a65e1069c5690236a028dbb92e38832a1427c116bfa4cf43ae83860d7ac"
+}

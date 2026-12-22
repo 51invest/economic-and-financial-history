@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-006-03",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Selb,_Haus_Karl-Marx-Stra%C3%9Fe_2.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Selb%2C_Haus_Karl-Marx-Stra%C3%9Fe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Selb, Haus Karl-Marx-Straße 2.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Dguendel",
+  "credit": "Own work",
+  "dateCreated": "2024-10-29 13:34:21",
+  "description": "Selb, house 2 Karl-Marx-Straße",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "7197a86b6a66df111f52a7f5d35697e0e8ac69b1815ef63ffa92fe119ec6acc9"
+}

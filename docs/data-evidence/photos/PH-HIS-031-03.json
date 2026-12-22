@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-031-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:WolvWorks-7-07.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/WolvWorks-7-07.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:WolvWorks-7-07.png",
+  "institution": "Wikimedia Commons",
+  "author": "John Maynard Friedman",
+  "credit": "Own work",
+  "dateCreated": "2007-07-09",
+  "description": "Wolverton railway works, Milton Keynes, England",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "acde95c743bde68b4a378cef2086e818741d697846ae10af7c63cb76188b4ce6"
+}

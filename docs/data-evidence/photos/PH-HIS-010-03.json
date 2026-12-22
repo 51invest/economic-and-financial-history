@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-HIS-010-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Ears_of_Corn_at_Farmers_Market_-_49910572077.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ears_of_Corn_at_Farmers_Market_-_49910572077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Ears of Corn at Farmers Market - 49910572077.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Alabama Extension",
+  "credit": "https://www.flickr.com/photos/184594136@N08/49910572077/",
+  "dateCreated": "2005-07-23 07:50:54",
+  "description": "ACES | Bruce Dupree",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "cbf6a88afabe709abcb3fcbcd5ff14932562f9f591b83a5f38fc401477fe0288",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "cbf6a88afabe709abcb3fcbcd5ff14932562f9f591b83a5f38fc401477fe0288",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

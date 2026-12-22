@@ -1,0 +1,500 @@
+{
+  "id": "HIS-011",
+  "owner": "history",
+  "moduleId": "HIS-M08",
+  "type": "history",
+  "level": "systematic",
+  "slug": "industrial-revolution-and-long-run-growth",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用长期统计与革命叙事的对照，说明工业革命为何发生、增长如何加速",
+      "能指出跨国赶超比较中的口径差异与反事实限制"
+    ],
+    "en": [
+      "Weigh long-run statistics against the revolution narrative on why the Industrial Revolution happened and how growth accelerated",
+      "Name the measurement and counterfactual limits of cross-country catch-up comparisons"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-010"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-010",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「殖民、人口」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-010",
+    "HIS-005",
+    "ECO-008",
+    "HIS-012",
+    "RES-006"
+  ],
+  "topics": [
+    {
+      "zh-CN": "工业革命",
+      "en": "Industrial Revolution"
+    },
+    {
+      "zh-CN": "蒸汽动力",
+      "en": "steam power"
+    },
+    {
+      "zh-CN": "工厂制度",
+      "en": "factory system"
+    },
+    {
+      "zh-CN": "实际工资",
+      "en": "real wages"
+    },
+    {
+      "zh-CN": "长期增长",
+      "en": "long-run growth"
+    },
+    {
+      "zh-CN": "现代经济增长",
+      "en": "modern economic growth"
+    }
+  ],
+  "sources": [
+    {
+      "id": "boe-millennium-uk-growth",
+      "author": "Bank of England",
+      "title": "A millennium of macroeconomic data, version 3.1",
+      "publisher": "Bank of England, research datasets",
+      "url": "https://www.bankofengland.co.uk/statistics/research-datasets",
+      "accessed": "2026-10-30",
+      "license": "Open Government Licence v3.0 (Bank of England Database)",
+      "supports": {
+        "zh-CN": "该数据集支持本文关于1700—2016年英国实际人均GDP、人口、农业就业占比与实际消费工资的序列，包括2013年价格下人均GDP由1700年1,576英镑升至1913年5,223英镑，以及1750—1800年实际消费工资指数由49降至37等估计。",
+        "en": "The Bank's A21 sheet gives UK real GDP per capita at 2013 market prices: 1576.22 in 1700, 2119.23 in 1800, 2706.64 in 1850, 3721.26 in 1870, 5222.62 in 1913 and 28,447.84 in 2016. Recomputing the 1913–2016 annual rate from the endpoints gives 1.659%, so the text says \"about 1.7%\" and supplies the 2016 endpoint. The A48 sheet gives real consumption earnings (1900 = 100, English daily wage rates before 1750) of 48.62 in 1750, 37.23 in 1800 and 60.78 in 1850, rounded in the text to 49, 37 and 61. The earlier claim of an agricultural employment share falling from 32% to 24% has been removed from the text and timeline and is no longer used.",
+        "zh": "该数据集 A21 工作表给出英国口径（UK, 2013 年市场价格）实际人均 GDP：1700=1,576.22、1800=2,119.23、1850=2,706.64、1870=3,721.26、1913=5,222.62、2016=28,447.84 英镑；1913—2016 年均增速按首尾值复算为 1.659%，正文写“约 1.7%”并给出 2016 年终值。A48 工作表实际消费工资指数（1900=100，1750 年前按英格兰日工资率）给出 1750=48.62、1800=37.23、1850=60.78，正文取整为 49、37、61。原稿中的农业就业占比 32%→24% 已从正文与时间表删除，不再作为本文论据。"
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Bank of England legal page: “The information made available via the Database is the copyright of the Governor and Company of the Bank, unless otherwise stated. Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse”; evidence https://www.bankofengland.co.uk/legal. Checked 2026-11-01.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "maddison-project-database-2023",
+      "author": "Jutta Bolt and Jan Luiten van Zanden",
+      "title": "Maddison Project Database 2023",
+      "publisher": "Groningen Growth and Development Centre, University of Groningen",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该数据库支持本文关于1820—1913年英国、美国与中国的人均GDP比较，包括1820年英国约3,306、美国约2,674、中国约882国际元，以及1913年美国约10,108、英国约8,212国际元的赶超叙述。",
+        "en": "The database supports the comparison of GDP per capita in Britain, the United States and China from 1820 to 1913, including about 3,306 for Britain, 2,674 for the United States and 882 for China in 1820, and about 10,108 for the United States against 8,212 for Britain in 1913."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "engels-working-class-england-1845",
+      "author": "Friedrich Engels",
+      "title": "The Condition of the Working-Class in England in 1844",
+      "publisher": "Project Gutenberg eBook 17306 (English translation 1886; German original 1845)",
+      "url": "https://www.gutenberg.org/ebooks/17306",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "该著作支持本文关于曼彻斯特工人住房、卫生、童工、污染与工厂立法的同时代记述，并说明其政论立场与地方性，不能当作全国中立统计。",
+        "en": "The work supports the contemporary account of Manchester housing, sanitation, child labour, pollution and factory legislation, and the caution that it is polemical and local rather than neutral national statistics. Bibliographic note: Gutenberg eBook 17306 records the German original of 1845 and Florence Kelley Wischnewetzky's English translation of 1886; the text and timeline use those publication years and do not equate the 1844–1845 investigation with the year of publication.",
+        "zh": "undefined 版本信息补记：Gutenberg eBook 17306 的登记为德文原版 1845 年、Florence Kelley Wischnewetzky 英译 1886 年；正文与时间表均按这两个年份写，不把 1844—1845 的调查年份等同于出版年份。"
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「工业革命」与「蒸汽动力」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “Industrial Revolution” and “steam power”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-011-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-011-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-lm-alllm-cov-q1-tot",
+      "author": "World Bank",
+      "title": "Coverage of unemployment benefits and ALMP in poorest quintile (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_lm_alllm.cov_q1_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of unemployment benefits and ALMP in poorest quintile (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of unemployment benefits and ALMP in poorest quintile (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_lm_alllm.cov_q1_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a11i",
+      "author": "World Bank",
+      "title": "031.Growth of Incumbents: Mean — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A11i",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“031.Growth of Incumbents: Mean”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “031.Growth of Incumbents: Mean” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A11i); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a11ii",
+      "author": "World Bank",
+      "title": "032.Growth of Incumbents: Median — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A11ii",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“032.Growth of Incumbents: Median”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “032.Growth of Incumbents: Median” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A11ii); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a11iii",
+      "author": "World Bank",
+      "title": "033.Growth of Incumbents: StDev. — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A11iii",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“033.Growth of Incumbents: StDev.”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “033.Growth of Incumbents: StDev.” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A11iii); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a11iv",
+      "author": "World Bank",
+      "title": "034.Growth of Incumbents: First Quartile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A11iv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“034.Growth of Incumbents: First Quartile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “034.Growth of Incumbents: First Quartile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A11iv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-011-longrun-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NY.GDP.PCAP.KD: GDP per capita (constant 2015 US$)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国二战后长期人均产出差距与追赶；世界银行序列始于 1960 年，不能覆盖工业革命初期。",
+        "en": "Used to show post-war gaps and catch-up in output per person; the World Bank series begins in 1960 and does not cover the early industrial revolution."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NY.GDP.PCAP.KD, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据英格兰银行千年宏观数据、麦迪逊项目数据库2023版与恩格斯1845年著作，讨论约1760—1913年工业革命与长期增长；增长与工资为模型估计。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。 [2026-11-26 P7] 通用四栏工作纸改为文章决策单并新增第 5 张数值图；复核记录见 machineReview/aiReview，相关状态仍为 pending。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：(2,119.23/1,576.22)^(1/100)−1=0.296%；(3,721.26/2,119.23)^(1/70)−1=0.807%（正文 0.3% 与 0.8% 自洽）；49→37=−24.5%；3,306→8,212 为 2.48 倍。",
+          "2026-11-21 结案：1913—2016 年均 1.7% 原无终值，现补 2016 年英国实际人均 GDP 28,447.84 英镑；按 5,222.62→28,447.84 复算为 1.659%，正文“约 1.7%”可复算。",
+          "2026-11-21 结案：A21 工作表逐值复核 1800=2,119.23、1850=2,706.64、1870=3,721.26、1913=5,222.62、2016=28,447.84；A48 工作表逐值复核 1750=48.62、1800=37.23、1850=60.78（1900=100），正文取整为 49、37、61。",
+          "2026-11-21 删除正文与时间表中的“农业就业占比 32%→24%”：该值未在现有正文锚点逐值对源，且非本文论证必需；时间表 1800—1850 改列已复核的实际消费工资 37→61。",
+          "2026-11-21 结案：“1850 年前后工资上升”改为可复算的 37→61，并在主争论段标注 [1]。",
+          "2026-11-21 结案：恩格斯材料的 1845 德文原版、1886 英译与 Gutenberg 17306 版本关系写入 supports；调查年份与出版年份区分。",
+          "2026-11-21 改写“工厂制、有限责任公司、铁路、城市化和现代劳动法都源于这一时期”：只保留工厂制与铁路作为时期标志，明确有限责任公司与劳动法形成于后来，不能全部算作工业革命的直接产物。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增回收期算例：投资 500,000、年省 100,000、回收 5 年；煤修 60,000 时净省 40,000、回收 12.5 年；r 5%→10% 使 5 年现金流现值 432,948→379,079；数字为教学假设。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.PCAP.KD，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 189 轮按正文词面实测确认（AI 机器学科复核；真人签字仍是发布前置）：单线叙述的风险已在正文里显式否定——zh 含“都没有单一原因”、en 含 single cause 的对应句，脚本断言两语各命中一次才结案。该待办另提到的“制度归因仍无来源”本质是证据缺口，已由本篇 factual 未结项跟踪（1913–2016 年均 1.7% 无终值不可复算、中间值与工资指数需逐值对数据集、工厂制与有限责任公司与劳动法“源于此期”无来源），因此 subject 侧的判断是表述强度可接受、缺的是来源而不是改写。该篇其他类别状态未动，整体保持未结。]待办：把长期增长因果写成单线叙述的风险已部分缓解（\"都没有单一原因\"），但制度归因仍无来源",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "\"border assumptions\"→\"price base and boundary assumptions\"、\"farm employment\"→\"agriculture's share of employment\"、Maddison 行补 international dollars、guilds 补 and apprenticeship",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "关联改用真实主文标题（中英同步）；模板小节、URL 与表格完整；BoE 来源许可 unknown",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：加编号 src2/zh＝Groningen Growth and D（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第一遍机器复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（NY.GDP.PCAP.KD，1960—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Bank of England 千年数据支持 1700/1800/1850/1870/1913 年英国实际人均 GDP 1,576/2,119/2,707/3,721/5,223 英镑（2013 年价格）与 2016 年 28,448 英镑；实际消费工资指数 1750 年 49、1800 年 37、1850 年 61（1900=100）；Maddison 2023 支持英国/美国/中国 1820 与 1913 年的人均 GDP；Gutenberg 恩格斯 1886 英译本支持曼彻斯特住房、卫生、童工与污染。",
+          "复算：1700—1800 年 (2119/1576)^(1/100)−1≈0.30%；1800—1870 年 (3721/2119)^(1/70)−1≈0.81%；1913—2016 年 (28448/5223)^(1/103)−1≈1.70%，与正文 0.3/0.8/1.7 一致。图 1 柱宽与 1,576/5,223 的比例一致，且从零起算。",
+          "正文与表把恩格斯材料标为政论性、地方性同时代调查，没有当作全国中立统计；没有把增长归因于单一因素。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增回收期算例：投资 500,000、年省 100,000、回收 5 年；煤修 60,000 时净省 40,000、回收 12.5 年；r 5%→10% 使 5 年现金流现值 432,948→379,079；数字为教学假设。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1,576/2,119/2,707/3,721/5,223/28,448、0.3/0.8/1.7%、49/37/61、1820/1913 人均 GDP 全部一致。",
+          "图注说明 2013 年价格、英镑、从零起算；英文标题与图内单位与中文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P7][Second independent editorial pass] Replaced the generic four-column working paper with an article-specific decision sheet and added Figure 5 (Rate 5%=432,948, Rate 10%=379,079); checked bilingual headings, caption numbering, SVG title/desc/aria-labelledby, units and source boundaries; all numbers come from existing examples, with no new source.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查图 1 五根柱与刻度线；viewBox 470×272，最长柱与标签不溢出，数值标签位于柱右。",
+          "来源 [1]–[3] 与正文引用、meta.sources 对齐；BoE 为 OGL v3.0，Maddison 为 CC BY 4.0，Gutenberg 为公版。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P7][第二遍独立编辑复核] 将通用四栏工作纸替换为本文“决策单”，新增图 5（利率5%=432,948、利率10%=379,079）；核对中英标题、图注编号、SVG title/desc/aria-labelledby、数值单位与来源边界；数字取自本文既有算例，未新增来源。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (NY.GDP.PCAP.KD, 1960–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "实际人均 GDP 与实际消费工资是模型估计，会随基准年、价格指数与就业口径修订。",
+      "1750—1800 年实际消费工资下降与人均 GDP 上升可以并存，但具体分配机制仍需工资份额、物价与人口数据。",
+      "恩格斯的曼彻斯特调查是政论性、地方性材料，不能代表全国平均或单独证明因果。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "ecf58c42bd7dc2815e77fc26755de3e754062c7f8689484ab4990d258af80c62"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

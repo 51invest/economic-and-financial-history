@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-048-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Fulton_Ferry_Landing_01.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Fulton_Ferry_Landing_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Fulton Ferry Landing 01.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "R.scholz at English Wikipedia",
+  "credit": "Transferred from en.wikipedia to Commons by Leoboudv using CommonsHelper .",
+  "dateCreated": "9 January 2007 (original upload date)",
+  "description": "View of Lower Manhattan across the East River from the Empire–Fulton Ferry State Park . Richard Scholz, own photo",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "0502f60c82f84bc18a971ef0f70d47df1e7d097ecbe5b2562d55896fefaa3dcc"
+}

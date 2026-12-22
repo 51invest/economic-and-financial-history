@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-035-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wall_Street_bombing_1920_damage2.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wall_Street_bombing_1920_damage2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wall Street bombing 1920 damage2.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "",
+  "dateCreated": "",
+  "description": "",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "429ad80c3db1753ed8253b06342f844a8c598f2e8a9a094bdc372ef3cc5eb7a4"
+}

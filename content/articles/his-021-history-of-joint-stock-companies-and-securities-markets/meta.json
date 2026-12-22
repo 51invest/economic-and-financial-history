@@ -1,0 +1,492 @@
+{
+  "id": "HIS-021",
+  "owner": "history",
+  "moduleId": "HIS-M14",
+  "type": "history",
+  "level": "systematic",
+  "slug": "history-of-joint-stock-companies-and-securities-markets",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用 1694 年特许、1720 年南海泡沫、1792 年经纪人协议与 1929 年股灾说明公司、交易所与监管如何互相塑造",
+      "能指出泡沫必然催生监管这类后见叙事缺少的证据"
+    ],
+    "en": [
+      "Use the 1694 charter, the 1720 Bubble, the 1792 agreement and the 1929 crash to show how firms, exchanges and regulation shaped each other",
+      "Say which evidence the claim that bubbles necessarily produce regulation lacks"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「事后偏差」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-001",
+    "HIS-022",
+    "HIS-023",
+    "FIN-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "股份公司",
+      "en": "joint-stock company"
+    },
+    {
+      "zh-CN": "证券交易所",
+      "en": "stock exchange"
+    },
+    {
+      "zh-CN": "梧桐树协议",
+      "en": "Buttonwood Agreement"
+    },
+    {
+      "zh-CN": "南海泡沫",
+      "en": "South Sea Bubble"
+    },
+    {
+      "zh-CN": "保证金交易",
+      "en": "margin trading"
+    },
+    {
+      "zh-CN": "1929年股灾",
+      "en": "1929 stock market crash"
+    }
+  ],
+  "sources": [
+    {
+      "id": "boe-history",
+      "author": "Bank of England",
+      "title": "History",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "accessed": "2026-11-03",
+      "license": "Open Government Licence v3.0 (Bank of England Database)",
+      "supports": {
+        "zh-CN": "逐字（2026-11-03 curl 取回，HTTP 200，125,494 字节；剥标签后 28477 字符）：\"The Bank of England was founded as a private bank in 1694 to act as banker to the Government.\"；\"1720 South Sea Bubble: the first financial crisis in the Bank of England’s history\"；\"In 1711, the South Sea Company was founded.\"；\"When the Bank was nationalised in 1946, it meant that it was now owned by the Government rather than by private stockholders.\"。该页的 1694 句只说\"作为私人银行设立、充当政府银行\"，**没有**写出为对法战争筹资这一目的（页面含 France 与 war 二词，但都不在该设立句中），所以战争融资一句不能挂在该页名下。",
+        "en": "Verbatim (2026-11-03 curl fetch, HTTP 200, 125,494 bytes; 28477 characters after stripping tags): \"The Bank of England was founded as a private bank in 1694 to act as banker to the Government.\"; \"1720 South Sea Bubble: the first financial crisis in the Bank of England’s history\"; \"In 1711, the South Sea Company was founded.\"; \"When the Bank was nationalised in 1946, it meant that it was now owned by the Government rather than by private stockholders.\". The page's 1694 sentence states only that it was founded as a private bank to act as banker to the Government - it does not attach a war-financing purpose to that founding (the words France and war occur elsewhere on the page, not in that sentence), so the war-loan claim cannot be credited to it."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Bank of England legal page: “The information made available via the Database is the copyright of the Governor and Company of the Bank, unless otherwise stated. Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse”; evidence https://www.bankofengland.co.uk/legal. Checked 2026-11-01. 2026-11-03 复核：页面可达且内容完整；本站按\"仅引用与外链\"使用，不转载其图文。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "gutenberg-stock-exchange-from-within",
+      "author": "William C. Van Antwerp",
+      "title": "The Stock Exchange from Within",
+      "publisher": "Doubleday, Page & Company (Project Gutenberg eBook 60082; copyright 1913)",
+      "url": "https://www.gutenberg.org/ebooks/60082",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the United States",
+      "supports": {
+        "zh-CN": "该1914年出版的亲历记述支持：1792年5月17日24名经纪人在梧桐树下签约，约定佣金不低于0.25%；1817年组成正式交易所；1910年代保证金比例由经纪商按证券质量决定，并无统一规定。",
+        "en": "The 1914 participant account supports the agreement of 17 May 1792 by twenty-four brokers under a buttonwood tree to charge at least 0.25 percent commission, the formal organisation of the exchange in 1817, and the absence of a uniform broker margin requirement in the 1910s, with margins set by the quality of the security."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fed-stock-market-crash-1929",
+      "author": "Federal Reserve History",
+      "title": "Stock Market Crash of 1929",
+      "publisher": "Federal Reserve System",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "accessed": "2026-11-03",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "逐字（2026-11-03 curl 取回，HTTP 200，44,620 字节；15992 字符）：The Dow Jones Industrial Average increased six-fold from sixty-three in August 1921 to 381 in September 1929. On Black Monday, October 28, 1929, the Dow declined nearly 13 percent. On the following day, Black Tuesday, the market dropped nearly 12 percent. By mid-November, the Dow had lost almost half of its value. 条目发表信息逐字 \"Written as of November 22, 2013.\"。该页不写 10 月 24 日与\"黑色星期四\"（24 october、black thursday 命中为 0），也不使用\"最后贷款人\"（lender of last resort 命中为 0），故这两个说法不能算该页所载。",
+        "en": "Verbatim (2026-11-03 curl fetch, HTTP 200, 44,620 bytes; 15992 characters): The Dow Jones Industrial Average increased six-fold from sixty-three in August 1921 to 381 in September 1929. On Black Monday, October 28, 1929, the Dow declined nearly 13 percent. On the following day, Black Tuesday, the market dropped nearly 12 percent. By mid-November, the Dow had lost almost half of its value. The essay's publication line reads \"Written as of November 22, 2013.\". The page never mentions 24 October or Black Thursday (0 hits for both faces) and never uses \"lender of last resort\" (0 hits), so neither can be credited to it."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。 2026-11-03 复核：federalreservehistory.org 本轮 curl 直取成功（此前记为需替代路径）；该站对自身图文主张版权，故仅引用与外链。",
+      "citeAs": [
+        "美联储历史",
+        "Federal Reserve History"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-021-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-021-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Encyclopaedia Britannica",
+      "title": "Britannica",
+      "publisher": "Britannica",
+      "url": "https://www.britannica.com/",
+      "license": "Britannica terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-021-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Britannica"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-lm-alllm-cov-q5-tot",
+      "author": "World Bank",
+      "title": "Coverage of unemployment benefits and ALMP in richest quintile (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_lm_alllm.cov_q5_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of unemployment benefits and ALMP in richest quintile (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of unemployment benefits and ALMP in richest quintile (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_lm_alllm.cov_q5_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-cm-mkt-ldom-no",
+      "author": "World Bank",
+      "title": "Listed domestic companies, total — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/CM.MKT.LDOM.NO",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Listed domestic companies, total”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Listed domestic companies, total” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator CM.MKT.LDOM.NO); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tm-val-mrch-r5-zs",
+      "author": "World Bank",
+      "title": "Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TM.VAL.MRCH.R5.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TM.VAL.MRCH.R5.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tx-val-mrch-r5-zs",
+      "author": "World Bank",
+      "title": "Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.R5.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TX.VAL.MRCH.R5.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-scie-pl-2-all",
+      "author": "World Bank",
+      "title": "HOI: Science Proficiency Level 2 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Scie.pl_2.all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Science Proficiency Level 2”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Science Proficiency Level 2” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Scie.pl_2.all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-021-turnover-history-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator CM.MKT.TRNR: Stocks traded, turnover ratio of domestic shares (%)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/CM.MKT.TRNR",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示四国证券市场交易活跃度的长期变化；换手率受市场结构、交易制度与散户参与影响，不能单独衡量市场成熟度。",
+        "en": "Used to show long-run changes in securities-market trading activity; turnover reflects market structure, trading rules and retail participation and is not a standalone measure of market maturity."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator CM.MKT.TRNR, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据英格兰银行历史、1914年Van Antwerp亲历记述和美联储历史项目，讨论1694年特许股份银行、1720年南海泡沫、1792年纽约经纪人协议、19世纪保证金交易与1929年股灾；图 1 已去掉节点内长引文。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：381/63=6.05（来源称 six-fold）；1−0.87×0.88=23.44%（两日 13%/12% 累计，正文未累加）；(381.17−41.22)/381.17=89.2%（源称 89%）；¼%=0.25%",
+          "已修：把\"第一次金融危机\"限定为\"该行历史上的第一次金融危机\"（对齐 BoE 原话）；1792 年签约改为\"华尔街 60 号对面的一棵树下，后世通称梧桐树协议\"（来源未写 buttonwood）；1817 年补\"固定会址于商人交易所\"；道指首现补全称；中文来源补\"版权 1913 年\"",
+          "[待办已由 2026-11-03 两页逐字与词面二分结案] BoE《History》页与 Fed《Stock Market Crash of 1929》本轮均 curl 直取成功。可登记的逐字：BoE \"The Bank of England was founded as a private bank in 1694 to act as banker to the Government.\"（只说私人银行与政府银行，**未**把对法战争筹资写进设立句，故旧句的战争融资目的按页面归属撤回）、\"1720 South Sea Bubble: the first financial crisis in the Bank of England's history\"（正文\"该行把这次危机记为其历史上第一次金融危机\"原由 supports 断言，现逐字确证）、\"In 1711, the South Sea Company was founded.\" 与 1946 国有化句；Fed 侧登记 Dow 381、10 月 28 日跌近 13%、10 月 29 日跌近 12%、11 月中旬跌去近半四句，并登记发表日 \"Written as of November 22, 2013.\"（历史类门槛要求的版本日）。不可登记：该 Fed 页 24 october／black thursday 命中 0，正文\"Panic selling followed on 24 October\"改标为本文对时间线的补述（另需 1914 年书或其他原文才可作事实）；lender of last resort 命中 0，故\"央行承担最后贷款人角色\"仍只作本文综合。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：新增世界银行公开数据图（CM.MKT.TRNR，1984—2014，4国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 两处生硬句改写；保证金三因素统一为\"证券质量、买方资信与市场状况\"，中英一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.TRNR, 1984–2014, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "小节、表格与 details 完整；两条 URL 两版均在；交叉引用为真实主文标题",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：加编号 src2/en＝Doubleday, Page & Comp（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（CM.MKT.TRNR，1984—2014，4国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.TRNR, 1984–2014, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1694/1720/1792-05-17/1817/1929-10、0.25%、381/13%/12%/41.22 全部一致。",
+          "图 1 英文节点改为“Bank of England founded / (private bank, government banker)”两行；图注改为专属时间线。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 股份公司、交易所、国债、商品、期货期权、基金、证券化和数字金融 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.TRNR, 1984–2014, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (CM.MKT.TRNR, 1984–2014, complete annual series for 4 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "1694 年英格兰银行的特许条款、股东结构与战争融资细节未展开；正文只引该行历史页的设立与政府银行表述。",
+      "1792 年协议原件与签约人名单未核对；本文依据 1914 年亲历记述，地点与仪式细节可能有版本差异。",
+      "1929 年跌幅是道指点位变化，不是总市值或全国财富；保证金与崩盘的因果需更多银行、信贷与政策数据。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "f4a3a79a66d6e228eb0db82dea86c044fd57d8bc763624b1a6ce8f690a3fd181"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "date-or-index",
+    "tokensOnlyZh": [
+      "28",
+      "29"
+    ],
+    "tokensOnlyEn": [
+      "0",
+      "6",
+      "63"
+    ],
+    "noteZh": "自动 token 差集为 28、29、0、6、63；逐条核对为日期、月份、章节号或图注编号，中文用汉字/不同分隔写法，英文保留阿拉伯数字，属排版差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

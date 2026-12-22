@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-007-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Floor_plan_of_first_floor_of_home_LCCN2006682529.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Floor_plan_of_first_floor_of_home_LCCN2006682529.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Floor plan of first floor of home LCCN2006682529.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2006682529 Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b00000/3b00800/3b00869r.jpg Original url: https://www.loc.gov/pictures/item/2006682529/",
+  "dateCreated": "1873",
+  "description": "Title: Floor plan of first floor of home Abstract/medium: 1 print.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "537f2df04a343170cb6cfc95c34b025cd4c60d6e24930c68ecd98609ad5aba83"
+}

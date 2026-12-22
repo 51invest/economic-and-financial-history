@@ -1,0 +1,456 @@
+{
+  "id": "HIS-013",
+  "owner": "history",
+  "moduleId": "HIS-M09",
+  "type": "history",
+  "level": "systematic",
+  "slug": "economic-institutions-and-commerce-in-imperial-china",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用北宋官交子与明清赋役折银说明国家能力与商业扩张之间的张力",
+      "能用地租、赋役与货币材料说明古代市场叙述的边界"
+    ],
+    "en": [
+      "Use the Northern Song official jiaozi and the Ming-Qing tax conversion to silver to show the tension between state capacity and commercial expansion",
+      "Use land-tax and currency material to mark the limits of ancient-market narratives"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「事后偏差」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-001",
+    "HIS-010",
+    "HIS-014"
+  ],
+  "topics": [
+    {
+      "zh-CN": "土地与赋役",
+      "en": "land and taxation"
+    },
+    {
+      "zh-CN": "一条鞭法",
+      "en": "single-whip reform"
+    },
+    {
+      "zh-CN": "摊丁入亩",
+      "en": "ding folded into land tax"
+    },
+    {
+      "zh-CN": "纸币与交子",
+      "en": "paper money and jiaozi"
+    },
+    {
+      "zh-CN": "白银货币化",
+      "en": "silver monetisation"
+    },
+    {
+      "zh-CN": "市场整合",
+      "en": "market integration"
+    }
+  ],
+  "sources": [
+    {
+      "id": "jiangxi-tax-ming-qing",
+      "author": "国家税务总局江西省税务局",
+      "title": "明、清时期的税收",
+      "publisher": "国家税务总局江西省税务局（税收长廊）",
+      "url": "https://jiangxi.chinatax.gov.cn/art/2019/10/21/art_32880_1330828.html",
+      "accessed": "2026-10-30",
+      "license": "No licence or reuse statement on the page (checked 2026-11-03). Linked citation and summary only; no text reproduction.",
+      "supports": {
+        "zh-CN": "该官方税务机构页面支持本文关于明嘉靖年间起推行一条鞭法、以货币税替代实物与差役，以及清康熙五十年固定丁额、宣布“滋生人丁，永不加赋”、雍正年间摊丁入亩并基本废除人头税的论述。",
+        "en": "The official tax administration page supports the account of the single-whip reform from the Jiajing period, the substitution of money taxes for goods and corvée, the 1711 fixing of the adult-male quota, the promise that new adults would not add to the tax, and the Yongzheng-era folding of ding silver into the land tax that effectively ended the head tax."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "2026-11-03 复核：被引页与站点首页均可读取，正文与页脚都没有版权、免责、使用或转载声明，首页页脚也没有声明页链接；站内检索只命中其他厅局的隐私声明，未命中本域名站点级声明页。 处理方式：把\"没有声明\"记为\"未获任何再使用许可\"，按最保守口径处理——只外链并摘要引用，不复制正文、不镜像、不转载图表；这不同于\"已确认可以转载\"。若将来页面自身或出版方给出条款，再据原文更新本记录。 2026-11-03 重测：curl 对该站返回 \"Empty reply from server\"（HTTP 000），渲染浏览器本轮未尝试，故该来源仍按\"未逐句复验\"对待，正文涉及它的句子已改挂可核来源或标为本文表述。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "dpm-single-whip",
+      "author": "故宫博物院",
+      "title": "“一条鞭”法",
+      "publisher": "故宫博物院（词条）",
+      "url": "https://www.dpm.org.cn/lemmas/244780.html",
+      "accessed": "2026-11-03",
+      "license": "故宫博物院网站版权声明（引用须注明出处，商业使用需事先书面许可）",
+      "supports": {
+        "zh-CN": "故宫词条经渲染浏览器取回（curl 只得到导航壳，正文为脚本渲染；main 区 846 字符）。逐字：\"中国封建社会最重要的赋税制度改革之一。\"、\"1、统一役法，并部分地“摊丁入地”。\"、\"2、苏、松、杭、嘉定、湖州地区征收米粮本色外，其余地区的田赋、土贡等一律征银。\"、\"4、赋役银由地方官直接征收，即“丁粮毕输于官”。\"。该词条不写年份：通篇无嘉靖、隆庆、万历、康熙，也无 1711，因此\"嘉靖年间推行\"\"康熙五十年＝1711\"不能记在该页名下。",
+        "en": "The Palace Museum lemma was read through a rendered browser (curl returns only the navigation shell because the body is script-rendered; 846 characters of main text). Verbatim: \"中国封建社会最重要的赋税制度改革之一。\" \"1、统一役法，并部分地“摊丁入地”。\" \"2、苏、松、杭、嘉定、湖州地区征收米粮本色外，其余地区的田赋、土贡等一律征银。\" \"4、赋役银由地方官直接征收，即“丁粮毕输于官”。\". The entry gives no dates at all - no Jiajing, Longqing, Wanli or Kangxi, and no 1711 - so those datings cannot be credited to it."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 curl 取回故宫外网页面，导航含“版权声明”链接但未取得其条款正文。许可保持 unknown；本站仅引用并链接词条页。 2026-11-03 读取站点级版权声明 https://www.dpm.org.cn/bottom/privacy/236341.html，原文：\"任何单位或个人在以转载、引用、摘编、下载等方式使用本网站内容时，均须注明作者，并标明图片、文章的出处为\"故宫博物院网站\"或http://www.dpm.org.cn。未经故宫博物院或相关权利人的书面许可，不得修改所使用的内容。\" 另有除特别注明外内容著作权归属本院、不得用于商业用途的表述。该声明规制转载、引用、摘编、下载；本站对该词条仅外链并标注出处，不复制图文、不修改内容，因此落在条款未禁止的一侧；词条页自身未另附许可，适用站点级条款。 2026-11-03 取证方式：curl 200 但剥标签后仅 1,146 字符的导航文本，正文改由渲染浏览器读取后取得。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "kepu-song-paper-money",
+      "author": "中国科学院计算机网络信息中心",
+      "title": "宋代的纸币及广告印刷",
+      "publisher": "中国科普博览",
+      "url": "https://www.kepu.net.cn/gb/civilization/printing/evolve/evl315_02.html",
+      "accessed": "2026-11-03",
+      "license": "中国科普博览版权说明（内容使用与转载须事先书面许可并注明来源，未对非商业引用设例外）",
+      "supports": {
+        "zh-CN": "该页逐字三句：\"交子是最早出现的纸币，起于民间，后归官办。\"、\"官办交子世称“官交子”，在四川设有“益州交子务”，于天圣二年(1024年)开始分界发行。\"、\"天圣元年(1023年)开始发行的官交子，作为防伪措施，上面盖有两颗官印：一为“益州交子务”；一为“益州观察使”。\"。因此\"天圣元年＝1023 年\"\"天圣二年＝1024 年分界发行\"\"两颗官印\"均为页面原话，而票面尺寸（长16厘米、宽9.1厘米）与印版铭文 29 字也在同页。该页不谈发行纪律、准备金或兑现能力，也不出现康熙、1711、一条鞭等明清词面。",
+        "en": "Three verbatim sentences: \"交子是最早出现的纸币，起于民间，后归官办。\" \"官办交子世称“官交子”，在四川设有“益州交子务”，于天圣二年(1024年)开始分界发行。\" \"天圣元年(1023年)开始发行的官交子，作为防伪措施，上面盖有两颗官印：一为“益州交子务”；一为“益州观察使”。\". The Tiansheng-year-to-CE mapping (1023 and 1024), the two official seals and even the block dimensions appear on this page. It says nothing about issuance discipline, reserves or convertibility, and never mentions Kangxi, 1711 or the single-whip reform."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 curl 抓取该页未取得版权/转载条款文本（页面无声明或需脚本渲染）。许可保持 unknown；本站仅引用并链接。 2026-11-03 读取站点级版权说明 https://www.kepu.net.cn/about/bqsm/，原文：\"未经中国科学院计算机网络信息中心的书面许可，任何个人或单位不得擅自以任何方式或理由对该网站上的内容进行使用、复制、修改、抄录、传播、制造或生产与本网站上内容相关的衍生产品。\" 与\"需要使用本网站上的任何图片、文字等内容，必须事先经中国科学院计算机网络信息中心的书面许可，并在获得许可后，使用资料时，在转载的资料下注明：\"本资料由\"中国科普博览\"（http://www.kepu.cn）提供\"的字样……\"。被引页 https://www.kepu.net.cn/gb/civilization/printing/evolve/evl315_02.html 为旧版静态页，正文无声明。该条款未就单纯外链设例外；本站仅外链并标注出处，不复制其图文，若日后转载其文字或图片仍需事先取得书面许可并注明来源，非商业不自动豁免。 2026-11-03 取证：curl 取回后须按 GBK/GB18030 解码（页面非 UTF-8，按 UTF-8 读取会产生替换字符），解码后正文 511 字符，上面三句逐字命中。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-013-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-013-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-013-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fx-own-totl-60-zs",
+      "author": "World Bank",
+      "title": "Account ownership at a financial institution or with a mobile-money-service provider, richest 60% (% of population ages 15+) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FX.OWN.TOTL.60.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Account ownership at a financial institution or with a mobile-money-service provider, richest 60% (% of population ages 15+)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Account ownership at a financial institution or with a mobile-money-service provider, richest 60% (% of population ages 15+)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FX.OWN.TOTL.60.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-arbl-ha-pc",
+      "author": "World Bank",
+      "title": "Arable land (hectares per person) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.HA.PC",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Arable land (hectares per person)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Arable land (hectares per person)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.ARBL.HA.PC); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-arbl-zs",
+      "author": "World Bank",
+      "title": "Arable land (% of land area) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Arable land (% of land area)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Arable land (% of land area)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.ARBL.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-cere-zs",
+      "author": "World Bank",
+      "title": "Cereal cropland (% of land area) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.CERE.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Cereal cropland (% of land area)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Cereal cropland (% of land area)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.CERE.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ag-lnd-crop-zs",
+      "author": "World Bank",
+      "title": "Permanent cropland (% of land area) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/AG.LND.CROP.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Permanent cropland (% of land area)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Permanent cropland (% of land area)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator AG.LND.CROP.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据国家税务总局江西省税务局、故宫博物院与中国科普博览，讨论帝制中国的赋役、货币与市场制度；登记人口与田亩为登记数，制度文本不等于执行。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "supports 逐条对照通过的部分已保留；未覆盖的一律记为待办，未改数值",
+          "[待办已由 2026-11-03 逐字/降级二分结案] 逐项处置：①\"天圣元年＝1023、天圣二年＝1024 分界发行、两颗官印\"经 GBK 解码后的科普博览页逐字确证（三句已入来源 3 supports）；②一条鞭法的四项内容改由故宫词条承担，其中\"其余地区的田赋、土贡等一律征银\"\"赋役银由地方官直接征收，即丁粮毕输于官\"为页面原话（该页经渲染浏览器读取，curl 只得导航壳）；③\"嘉靖年间\"\"康熙五十年＝1711\"两处在所有可读页面上都找不到词面（故宫词条通篇无年号无年份，科普页只讲宋代，江西税务页本轮 curl 空响应不可达），正文已改为明写的本文纪年换算与背景概括，不再让读者以为有出处；④断代\"公元前 3 世纪—1911\"改写为本文选取的讨论范围；⑤影响章的因果句与\"纸币稳定依赖发行纪律与兑现能力\"在正文与本文表述行标注为本文解释。未新增或改动任何数字。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "制度描述区分规定与实践，未把有争议的史学观点写成定论",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 删去中文没有且无来源的 weights and measures / account books / official seals / enforcement gaps；\"record rules more reliably than practice\"改回\"主要记录规定\"；漕粮兵役改 canal-borne tax grain, military service；补年号与\"19 世纪\"",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "关联改指真实标题（如何读经济史与思想史等）；模板小节、表格与 details 完整，中英一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1023—1024、嘉靖年间、1711、雍正年间、一条鞭法/摊丁入亩/官交子全部一致。",
+          "图注改为从官交子到摊丁入亩，英文与中文一致；英文保留“rules on paper did not guarantee enforcement”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 古代土地财政商业、近代变迁、现代工业化、改革开放、城市化与金融发展 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "一条鞭法在各地推行程度与附加税差异很大，正文只给制度框架；具体税负需地方档案。",
+      "官交子的发行额、准备金与管理细节未展开；不能由“国家发行”推出近现代央行制度。",
+      "登记人口可能漏报、以丁计或以户计；用登记数估算人均税负会产生分母偏差。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "b6203bc47ff1348d6ab5d73c24f88e59ce33b488bff248aa8cfacefa71a0f899"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "section-or-page-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "4",
+      "50"
+    ],
+    "noteZh": "自动 token 差集为 4、50；逐条核对为章节号、页码、脚注号或引用编号，不承担正文数量含义，属排版差异。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

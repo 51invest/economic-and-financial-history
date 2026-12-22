@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-046-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Old_Loyola_University_New_Orleans_School_of_Music_building_in_The_Wolf_1957.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Old_Loyola_University_New_Orleans_School_of_Music_building_in_The_Wolf_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Old Loyola University New Orleans School of Music building in The Wolf 1957.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Uncredited photographer for Loyola University New Orleans \"Wolf\".",
+  "credit": "1957 \"The Wolf\" yearbook of Loyola University New Orleans, via [1]",
+  "dateCreated": "late 1956 or early 1957",
+  "description": "Old Loyola University New Orleans School of Music building, St. Charles Avenue at uptown lake corner with Calhoun Street.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "c6c6a313429e1995cff9002165b13754b146ed16a517d98ff288de4444fbc24c"
+}

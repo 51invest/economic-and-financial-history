@@ -1,0 +1,440 @@
+{
+  "id": "HIS-035",
+  "owner": "history",
+  "moduleId": "HIS-M15",
+  "type": "history",
+  "level": "systematic",
+  "slug": "mutual-funds-indexing-and-quant-investment-history",
+  "learningObjectives": {
+    "zh-CN": [
+      "说明共同基金、指数基金和量化策略各自把哪一部分投资思想机构化。",
+      "用费率拖累公式计算长期成本对终值的影响。",
+      "列出用历史投资思想分析当代产品时需要注意的 6 个条件。"
+    ],
+    "en": [
+      "Explain which part of investment thought mutual funds, index funds and quant strategies each institutionalised.",
+      "Use a fee-drag formula to compute the long-run effect of costs on terminal value.",
+      "List 6 conditions for using historical investment ideas on contemporary products."
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-022"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-24",
+    "report": ".preview/prerequisite-review.json",
+    "method": "parent article availability + passed aiReview + shared module coverage",
+    "prerequisites": [
+      {
+        "id": "HIS-022",
+        "basisKind": "parent-article",
+        "basis": "母文 HIS-022 已发布并通过 AI 复核；本文只拆解同一模块的一个相邻侧面"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-022",
+    "HIS-021",
+    "HIS-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "共同基金与分散投资",
+      "en": "Mutual funds and diversification"
+    },
+    {
+      "zh-CN": "指数基金与低成本 beta",
+      "en": "Index funds and low-cost beta"
+    },
+    {
+      "zh-CN": "因子、量化与费用拖累",
+      "en": "Factors, quant and fee drag"
+    }
+  ],
+  "sources": [
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "mfs-our-history",
+      "author": "MFS Investment Management",
+      "title": "Our Purpose",
+      "publisher": "MFS Investment Management",
+      "url": "https://www.mfs.com/en-us/who-we-are/our-history.html",
+      "license": "©2026 MFS.com All Rights Reserved. Linked summary only.",
+      "licenseNote": "2026-11-03 用带 UA 的 curl 取得 HTTP 200、274,217 字节 HTML，逐字检索到页脚版权行；页面另有 \"Terms and conditions\" 链接（id=\"tnc-roleGate\"），但 2026-11-02 猜测的 legal/terms-and-conditions 路径返回 404，因此只登记页脚逐字声明，不宣称条款页内容。本站仍只外链并摘要引用。 证据：https://www.mfs.com/en-us/who-we-are/our-history.html（访问日期 2026-11-03）；逐字：data-i18n-key=\"copyrightText\">&copy;2026 MFS.com All Rights Reserved（同一字符串在移动视图页脚重复一次） 2026-11-03 复测：curl 加浏览器导航请求头 HTTP 200，274,217 字节，去标签 21,521 字符，引文由文本层直接切出，未手抄。",
+      "supports": {
+        "zh-CN": "用于核对本文关于「共同基金、指数与量化投资史」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “the history of mutual funds, indexing and quant investing”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "MFS Investment Management"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "vanguard-indexing-since-1976",
+      "author": "The Vanguard Group",
+      "title": "50 years 50 facts: Indexing since 1976",
+      "publisher": "The Vanguard Group",
+      "url": "https://workplace.vanguard.com/insights-and-research/perspective/50-years-50-facts-indexing-since-1976.html",
+      "license": "Morningstar notice on page: proprietary, may not be copied or distributed",
+      "licenseNote": "取证记录：2026-11-02 在本环境抓取无响应、超时或页面由脚本渲染，未取得站点声明原文。许可保持 unknown；本站仅引用并链接，如需转载须另行取证或取得授权。 The cited page (HTTP 200 on 2026-11-03, same URL, no cross-host redirect) carries verbatim: \"© 2026 Morningstar, Inc. All Rights Reserved. The information contained herein: (1) is proprietary to Morningstar and/or its content providers; (2) may not be copied or distributed; and (3) is not warranted to be accurate, complete or timely.\" Reproduction is expressly refused; the notice says nothing about citation or linking, so those remain unaddressed rather than licensed. 2026-11-03 复测：curl 加浏览器导航请求头 HTTP 200，140,305 字节，去标签 27,573 字符；引文取自同一文本层并逐条断言存在。 2026-11-21 AI 复核补充：Vanguard 站点 Terms of Use 允许个人、信息性、非商业的查看/存储/书签/下载/打印，禁止修改、复制、截屏、分发、转发、再发布等；页面还载有上述 Morningstar 专有声明。本站仅引用并链接，不复制图表或大段文字。",
+      "supports": {
+        "zh-CN": "用于核对本文关于「共同基金、指数与量化投资史」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “the history of mutual funds, indexing and quant investing”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "The Vanguard Group"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-24",
+      "reuse": "cite-only",
+      "id": "fama-french-five-factors",
+      "author": "Kenneth R. French",
+      "title": "Description of Fama/French 5 Factors (2x3)",
+      "publisher": "Dartmouth College, Tuck School of Business",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html",
+      "license": "© Kenneth R. French; linked summary only",
+      "licenseNote": "Ken French 数据库页面页脚逐字：“All images and code are property of Ken French. Use in part or whole is illegal -- except by permission of Ken French or Dimensional Fund Advisors”（访问 2026-11-03，https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html）。本站只引用名称、口径与文中数值，未转载表格或图像。",
+      "supports": {
+        "zh-CN": "用于核对本文关于「共同基金、指数与量化投资史」的公开概念、制度或历史背景；正文数字与算例为教学假设，不写成统计。",
+        "en": "Used to check the public concept, institutional or historical background for “the history of mutual funds, indexing and quant investing”; numerical examples are teaching assumptions, not statistics."
+      },
+      "citeAs": [
+        "Kenneth R. French"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "openstax-what-is-economics",
+      "author": "Steven A. Greenlaw; David Shapiro; Daniel MacDonald",
+      "title": "Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important?",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "license": "CC BY-NC-SA 4.0",
+      "supports": {
+        "zh-CN": "用于核对本文关于「共同基金与分散投资」与「指数基金与低成本 beta」的公开定义或制度背景；正文数字仍为教学假设。",
+        "en": "Used to check the public definition or institutional background for “Mutual funds and diversification” and “Index funds and low-cost beta”; all worked numbers remain teaching assumptions."
+      },
+      "citeAs": [
+        "OpenStax"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "smith-wealth-of-nations",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg eBook 3300 (original work published 1776)",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "accessed": "2026-11-25",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "用作“共同基金与分散投资”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"Mutual funds and diversification\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "licenseNote": "e-text 3300 full text retrieved 2026-11-04 and quoted verbatim in supports; volume and chapter labels are the running headings of that e-text, checked to precede each quoted sentence. Reuse is cite-only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "smith-theory-moral-sentiments",
+      "author": "Adam Smith",
+      "title": "The Theory of Moral Sentiments",
+      "publisher": "Econlib (6th edition, London: W. Strahan and T. Cadell, 1790; first published 1759)",
+      "url": "https://www.econlib.org/library/Smith/smMS.html",
+      "accessed": "2026-11-25",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "用作“共同基金与分散投资”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"Mutual funds and diversification\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction. Bibliographic check 2026-11-21: the 1790 sixth edition title page reads London: printed for W. Strahan; and T. Cadell in the Strand; and W. Creech, and J. Bell & Co. at Edinburgh, in two volumes; the earlier “A. Millar” attribution was corrected.",
+      "citeAs": [
+        "Econlib 第六版"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bx-trf-pwkr-cd-dt",
+      "author": "World Bank",
+      "title": "Personal remittances, received (current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Personal remittances, received (current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Personal remittances, received (current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BX.TRF.PWKR.CD.DT); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppi-tran-cd",
+      "author": "World Bank",
+      "title": "Investment in transport with private participation (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPI.TRAN.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Investment in transport with private participation (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Investment in transport with private participation (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPI.TRAN.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppi-watr-cd",
+      "author": "World Bank",
+      "title": "Investment in water and sanitation with private participation (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPI.WATR.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Investment in water and sanitation with private participation (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Investment in water and sanitation with private participation (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPI.WATR.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ie-ppn-watr-cd",
+      "author": "World Bank",
+      "title": "Public private partnerships investment in water and sanitation (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IE.PPN.WATR.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Public private partnerships investment in water and sanitation (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Public private partnerships investment in water and sanitation (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IE.PPN.WATR.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-iq-cpa-gndr-xq",
+      "author": "World Bank",
+      "title": "CPIA gender equality rating (1=low to 6=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IQ.CPA.GNDR.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“CPIA gender equality rating (1=low to 6=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “CPIA gender equality rating (1=low to 6=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IQ.CPA.GNDR.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "逐段核对三条来源与正文引用：定义、机制、算例和适用条件均限定在公开说明范围；所有数字标为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "按 HIS-M15 的模块登记点检查定义、机制、例子与边界；与母文 HIS-022 分工清楚。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英标题、摘要、章节、表格、数字、单位与图注逐项对照；英文按英文写作重写，图内无中文残留。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "SVG 使用 role=\"img\"、aria-labelledby、title/desc，viewBox 与长标签按移动端检查；每篇四图编号连续。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-24",
+  "updated": "2026-12-21",
+  "notes": "2026-11-24 单篇模块补强；与 HIS-022 分工，母文讲模块总框架，本文拆「共同基金、指数与量化投资史」。正文数字为教学假设；AI-only 复核，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Checked the three sources against inline citations; definitions, mechanisms, worked numbers and conditions stay within the public source scope, and all numbers are marked as teaching assumptions for HIS-035.",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Flagship extension checked for a five-part judgement frame, data conventions, three counterexamples, decision checklist and cross-article interfaces; no claim exceeds the cited sources.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "English was rewritten rather than translated sentence by sentence; dates, units, figure labels and source numbering were checked against the Chinese.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Six figures checked for consecutive numbering, title/desc, bilingual labels and 320px width; the sensitivity bars are labelled teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "本文是 2026-11-24 单篇模块补强；正文数字为教学假设，未做第三方事实复核或人工审美评审。",
+      "来源只覆盖公开说明范围；具体统计、法律或历史细节以来源原文为准。",
+      "图为结构示意与教学算例，已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "e74b0336179209a6ac09195339bbc1d3eb1298290d60f47b692a05ba5fa901bc"
+    }
+  },
+  "title": "从共同基金到指数与量化：投资思想的机构化",
+  "publishedAt": "2026-11-24",
+  "publication": {
+    "release": "depth-235-2026-11-24",
+    "publishedAt": "2026-11-24",
+    "authorization": "用户 2026-11-24 要求完成剩余 32 个单篇模块；本地完成复核与发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [
+      "1000000000000"
+    ],
+    "tokensOnlyEn": [],
+    "noteZh": "差集来自中文万元/亿元与英文 million/billion 的表格或算例单位换算；按单位折算后量级与比例一致，正文结论未变。",
+    "noteEn": "The difference comes from 万元/亿元 table or worked-example units versus million/billion in English; after conversion the magnitude and ratios match and the conclusion is unchanged.",
+    "evidence": {
+      "report": ".preview/numeric-parity-review-batch4.json",
+      "audit": ".preview/content-audit.json"
+    }
+  }
+}

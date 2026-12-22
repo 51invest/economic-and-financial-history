@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-042-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/London.bankofengland.arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:London.bankofengland.arp.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Adrian Pingstone",
+  "credit": "Taken by Adrian Pingstone in November 2004 and released to the public domain.",
+  "dateCreated": "2004-11",
+  "description": "The Bank of England in Threadneedle Street , London.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "d85fe12203dd73ad9f8afb4f6e8f1bd0e1406a948f9ac39a84f2bfcbf48201a7"
+}

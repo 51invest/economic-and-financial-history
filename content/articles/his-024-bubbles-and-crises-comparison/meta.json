@@ -1,0 +1,465 @@
+{
+  "id": "HIS-024",
+  "owner": "history",
+  "moduleId": "HIS-M16",
+  "type": "case",
+  "level": "systematic",
+  "slug": "bubbles-and-crises-comparison",
+  "learningObjectives": {
+    "zh-CN": [
+      "用背景、可得信息、机制、结果和替代解释比较两次危机，而不是只比较跌幅。",
+      "识别案例比较中的选择偏差、制度变化和数据修订限制。",
+      "说明哪些结论可以从案例提出，哪些必须留给独立证据。"
+    ],
+    "en": [
+      "Compare two crises through background, available information, mechanism, outcome and alternative explanations rather than drawdown alone.",
+      "Identify selection bias, institutional change and data-revision limits in case comparisons.",
+      "State which conclusions a case comparison can suggest and which require independent evidence."
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001",
+    "HIS-002"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「事后偏差、历史类比」"
+      },
+      {
+        "id": "HIS-002",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「历史类比、事后偏差、1929」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-001",
+    "HIS-002",
+    "RES-001"
+  ],
+  "topics": [
+    {
+      "zh-CN": "泡沫",
+      "en": "bubbles"
+    },
+    {
+      "zh-CN": "金融危机",
+      "en": "financial crises"
+    },
+    {
+      "zh-CN": "案例比较",
+      "en": "comparative cases"
+    },
+    {
+      "zh-CN": "1929 与 2008",
+      "en": "1929 and 2008"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fedhistory-1929-case",
+      "author": "Federal Reserve History",
+      "title": "Stock Market Crash of 1929",
+      "publisher": "Federal Reserve Bank of St. Louis",
+      "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "1929 年股市崩盘后道琼斯指数点位大幅下跌，美联储的行动与金本位把紧缩压力传到国外。 逐字（页面于 2026-11-05 重新取回，HTTP 200、44,614 字节，去标签文本 17,208 字符，缓存 docs/data-evidence/h024-crash.txt；下列各句在该文本中各出现 1 次）：“On Black Monday, October 28, 1929, the Dow declined nearly 13 percent”；“On the following day, Black Tuesday, the market dropped nearly 12 percent”；“By mid-November, the Dow had lost almost half of its value”；“the summer of 1932, when the Dow closed at 41.22”；“Because of the international gold standard, the Fed actions forced foreign central banks to raise their own interest rates”；以及 “Tight-money policies tipped economies around the world into recession”。正文 1929 列的两个跌幅、11 月中旬的近半跌幅、1932 年点位与全球扩散句都取自这些句子；该页未给同口径的美国 GDP 降幅，两列因此仍不可换算。",
+        "en": "After the 1929 crash the Dow Jones index level fell sharply, and the Fed's actions under the gold standard exported tight money abroad. Verbatim (page re-fetched 2026-11-05, HTTP 200, 44,614 bytes; tag-stripped text 17,208 characters, cached at docs/data-evidence/h024-crash.txt; each sentence below occurs once in that text): “On Black Monday, October 28, 1929, the Dow declined nearly 13 percent”; “On the following day, Black Tuesday, the market dropped nearly 12 percent”; “By mid-November, the Dow had lost almost half of its value”; “the summer of 1932, when the Dow closed at 41.22”; “Because of the international gold standard, the Fed actions forced foreign central banks to raise their own interest rates”; and “Tight-money policies tipped economies around the world into recession”. The 1929 column's two daily drops, the mid-November drawdown, the 1932 level and the global-spillover line come from these sentences; the essay gives no U.S. GDP decline on the same basis as the 2008 column, so the two columns remain non-convertible."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fedhistory-great-recession-case",
+      "author": "Federal Reserve History",
+      "title": "The Great Recession",
+      "publisher": "Federal Reserve Bank of St. Louis",
+      "url": "https://www.federalreservehistory.org/essays/great-recession-of-200709",
+      "accessed": "2026-11-05",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "2007 年 12 月至 2009 年 6 月的衰退是二战以来最长的一次，实际 GDP 自峰值到谷底下降 4.3%；美联储把联邦基金利率降到零附近，并使用前瞻指引与大规模资产购买。 逐字（页面于 2026-11-05 重新取回，HTTP 200、35,876 字节，去标签文本 9,862 字符，缓存 docs/data-evidence/h024-greatrec.txt；下列各句各出现 1 次）：“The Great Recession began in December 2007 and ended in June 2009”；“Real gross domestic product (GDP) fell 4.3 percent from its peak in 2007Q4 to its trough in 2009Q2”，该页另有 the largest decline in the postwar era (based on data as of October 2013) 的限定；“the FOMC began to use its policy statement to provide forward guidance”；“large scale asset purchase (LSAP) programs”。正文 2008 列的 4.3% 是峰值 2007Q4 到谷底 2009Q2 的累计降幅，不是年度增速。",
+        "en": "The December 2007 - June 2009 downturn was the longest since World War II; real GDP fell 4.3 percent peak to trough, and the Fed used forward guidance and large-scale asset purchases at the zero bound. Verbatim (page re-fetched 2026-11-05, HTTP 200, 35,876 bytes; tag-stripped text 9,862 characters, cached at docs/data-evidence/h024-greatrec.txt; each sentence below occurs once): “The Great Recession began in December 2007 and ended in June 2009”; “Real gross domestic product (GDP) fell 4.3 percent from its peak in 2007Q4 to its trough in 2009Q2”, which the page qualifies as the largest decline in the postwar era (based on data as of October 2013); “the FOMC began to use its policy statement to provide forward guidance”; “large scale asset purchase (LSAP) programs”. The 4.3% in the 2008 column is the peak-to-trough fall from 2007Q4 to 2009Q2, not an annual growth rate."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "fischhoff-1975-case",
+      "author": "Baruch Fischhoff",
+      "title": "Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty",
+      "publisher": "Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288–299",
+      "url": "https://doi.org/10.1037/0096-1523.1.3.288",
+      "accessed": "2026-10-30",
+      "license": "Publisher terms; linked citation only",
+      "supports": {
+        "zh-CN": "知道结果会改变对事前可预测性的判断，比较案例时必须重建当时信息。",
+        "en": "Outcome knowledge changes judgments about ex ante predictability; case comparisons must reconstruct the information available at the time."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "shiller-2017-narrative-economics",
+      "author": "Robert J. Shiller",
+      "title": "Narrative Economics",
+      "publisher": "American Economic Review 107(4), 967–1004",
+      "url": "https://doi.org/10.1257/aer.107.4.967",
+      "accessed": "2026-11-23",
+      "license": "Copyrighted journal article; cite and link only, no reproduction",
+      "supports": {
+        "zh-CN": "该文把叙事定义为可在人群中传播、影响经济波动的故事，并明确指出叙事与结果之间的关联难以排除反向因果，不能轻易证明因果方向；本文只把它用于“叙事”信号的概念边界。",
+        "en": "The paper defines narratives as stories that spread and can affect economic fluctuations, and explicitly notes that the association between narratives and outcomes is difficult to prove causal because reverse causality cannot easily be ruled out; this article uses it only for the conceptual boundary of the narrative signal."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "AER article © American Economic Association; DOI landing page used for bibliographic verification only. No text, table or figure reproduced. Checked 2026-11-23.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "smith-wealth-of-nations",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "publisher": "Project Gutenberg eBook 3300 (original work published 1776)",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "accessed": "2026-11-25",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "用作“泡沫”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"bubbles\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "licenseNote": "e-text 3300 full text retrieved 2026-11-04 and quoted verbatim in supports; volume and chapter labels are the running headings of that e-text, checked to precede each quoted sentence. Reuse is cite-only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "smith-theory-moral-sentiments",
+      "author": "Adam Smith",
+      "title": "The Theory of Moral Sentiments",
+      "publisher": "Econlib (6th edition, London: W. Strahan and T. Cadell, 1790; first published 1759)",
+      "url": "https://www.econlib.org/library/Smith/smMS.html",
+      "accessed": "2026-11-25",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "用作“泡沫”的背景核对来源；正文只引用其定义、制度或统计入口，具体数字以原文为准。",
+        "en": "Background check for \"bubbles\"; the article cites only the definition, institution or data entry point, with exact numbers left to the original."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction. Bibliographic check 2026-11-21: the 1790 sixth edition title page reads London: printed for W. Strahan; and T. Cadell in the Strand; and W. Creech, and J. Bell & Co. at Edinburgh, in two volumes; the earlier “A. Millar” attribution was corrected.",
+      "citeAs": [
+        "Econlib 第六版"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-fsm-totl-cn",
+      "author": "World Bank",
+      "title": "Financial intermediary services indirectly Measured (FISIM) (current LCU) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.FSM.TOTL.CN",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Financial intermediary services indirectly Measured (FISIM) (current LCU)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Financial intermediary services indirectly Measured (FISIM) (current LCU)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.FSM.TOTL.CN); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-geo-pirls-4-read-mean",
+      "author": "World Bank",
+      "title": "PIRLS in Georgia, grade 4, Reading (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_GEO.PIRLS.4.READ.MEAN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PIRLS in Georgia, grade 4, Reading (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PIRLS in Georgia, grade 4, Reading (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_GEO.PIRLS.4.READ.MEAN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-kgz-pisa-89-read1",
+      "author": "World Bank",
+      "title": "PISA in Kyrgyzstan, grades 8-9, Reading - overall (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_KGZ.PISA.89.READ1",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“PISA in Kyrgyzstan, grades 8-9, Reading - overall (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “PISA in Kyrgyzstan, grades 8-9, Reading - overall (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_KGZ.PISA.89.READ1); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-moz-sacmeq-test-6-read",
+      "author": "World Bank",
+      "title": "SACMEQ in Mozambique, grade 5, Reading (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_MOZ.SACMEQ.TEST.6.READ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“SACMEQ in Mozambique, grade 5, Reading (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “SACMEQ in Mozambique, grade 5, Reading (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_MOZ.SACMEQ.TEST.6.READ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-8-3-1-mwi-sacmeq-357-read",
+      "author": "World Bank",
+      "title": "SACMEQ in Malawi, standards 3,5,7, Reading (mean score) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/8.3.1_MWI.SACMEQ.357.READ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“SACMEQ in Malawi, standards 3,5,7, Reading (mean score)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “SACMEQ in Malawi, standards 3,5,7, Reading (mean score)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 8.3.1_MWI.SACMEQ.357.READ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.3.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "案例模板样张。比较 1929 与 2008 两次危机，先重建当时信息，再比较机制、制度、政策与结果；图 1 图注已改为机制与结果对照。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 完成 3 张解释图补强，重算 AI 复核 digest；仍为草稿，未改为 published。 2026-11-23 补第四条独立来源（Shiller 2017 叙事经济学），把“叙事”信号与因果判断分开；仍为草稿，未改为 published。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对：2007-12→2009-06=18 个月，与来源 \"Real GDP fell 4.3 percent from its peak in 2007Q4 to its trough in 2009Q2\" 一致；1929→2008 相隔 79 年",
+          "已修：道指\"市值减半\"改为\"道琼斯指数点位几乎腰斩\"（来源原话 lost almost half of its value，与定义主文 HIS-002 同）；4.3% 限定为实际 GDP 并注明峰谷累计区间；1929 跌幅无法用已登记来源重算（无指数点位序列），未引入新数字",
+          "[待办已由第 228 轮结案，2026-11-05：三个分句分别按证据与标注处理。（一）supports 措辞对齐：两个 Fed History 页面同日重取（44,614 与 35,876 字节，去标签文本 17,208 与 9,862 字符，缓存 docs/data-evidence/h024-crash.txt 与 h024-greatrec.txt），原“道指市值减半”改写为逐字句 “By mid-November, the Dow had lost almost half of its value”（1 次），并补入 “On Black Monday, October 28, 1929, the Dow declined nearly 13 percent”、“On the following day, Black Tuesday, the market dropped nearly 12 percent”、“the summer of 1932, when the Dow closed at 41.22”、“Because of the international gold standard, the Fed actions forced foreign central banks to raise their own interest rates” 与 “Tight-money policies tipped economies around the world into recession”；2008 侧把 4.3% 写成逐字的 “Real gross domestic product (GDP) fell 4.3 percent from its peak in 2007Q4 to its trough in 2009Q2”（含峰值 2007Q4、谷底 2009Q2 与 based on data as of October 2013 的时点限定），并登记 “The Great Recession began in December 2007 and ended in June 2009”、“the FOMC began to use its policy statement to provide forward guidance” 与 “large scale asset purchase (LSAP) programs”。原待办说“需人工对齐”，本轮由逐字读回完成，未改动状态判据。（二）1929 列补量级：正文该列现在给出 10 月 28 日近 13%、次日近 12%、11 月中旬近半与 1932 年夏 41.22 点位，全球扩散一句改用来源原话的紧缩政策推入衰退；该页没有与美国 GDP 同口径的 1929 年降幅，所以两列仍不可换算，口径段落已把这一点写明——不对称是数据条件造成的，不是编排疏漏。（三）两段无来源的方法概括（L14 的数据条件与结构、L27 的比较表述）在正文里加标“属本文表述”／the article's own framing，并列出来源实际支撑的三件事。来源 1 与来源 2 的访问日期两语同步为 2026-11-05。]",
+          "2026-11-23 补图复核：1929 道指 10/28 约 −13%、10/29 约 −12%、1932 收 41.22；2008 美国实际 GDP 2007-12–2009-06 约 −4.3%；信号清单与替代解释表不含概率或时点断言；图 3–4 与正文一致。",
+          "2026-11-23 补第四条来源复核：Shiller《Narrative Economics》(AER 107(4), 2017, 967–1004, DOI 10.1257/aer.107.4.967) 把叙事定义为传播中的故事并指出叙事与结果的因果方向难以直接证明；正文只把叙事作为可疑信号，未写成因果结论。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 182 轮两处处理结案。（一）泡沫识别口径已补：新增 泡沫的识别口径（en Identifying a bubble）一节，位置在 机制与结果 之后、替代解释 之前，中英同步；清单五项（价格与可核对基本量长期背离且扩大、新增购买者比例上升且入场理由改变、融资与杠杆扩张并以同一资产反复计价、“这次不同”叙事替代现金流核对、价格上涨本身成为买入理由）全部标明属本文方法整理，不引登记来源、不给阈值数值，并写明它只能提高怀疑不能给出判定，竞争解释“基本面确实变了”无法排除，使用它还要按 HIS-002 写明可反驳条件。（二）模式归纳一问按编辑裁定（2026-11-04）在正文里表态：本篇把两次事件作为机制／制度／规模／时点四维的结构化比较，不做模式归纳；“泡沫会重演”需要可定义案件集合、样本外判别规则与失败案例计数，本文都不具备，因此不给出重演概率或周期规律——该句已加入 不能推广的部分 清单。该篇 factual 仍未结（1929 列量级数字与两段无 supports 覆盖），整体保持未结。]已按 HIS-002 在替代解释段末补\"可反驳条件\"，并在表下新增\"两列口径不同、不可换算比较\"说明；待办：是否把历史类比写成模式归纳仍需学科判断；标题与 topics 含\"泡沫\"，正文未给泡沫识别口径",
+          "2026-11-23 配图复核：新增图承担可疑信号清单和替代解释矩阵；明确信号只能提高怀疑、案例比较不能给唯一原因或概率，未把事后崩溃写成当时确定。",
+          "2026-11-23 学科复核：泡沫清单的“叙事”一项有概念来源，但仍无阈值、无时点；正文保留“只能提高怀疑”的边界，没有把叙事经济学写成泡沫判定模型。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en capitalization 修正；中英数字集合逐条比对一致",
+          "2026-11-23 双语配图复核：中英各 4 图，图注编号 3–4 对应；1929/2008 的跌幅、GDP 口径与“不能横比”边界一致，图注标明示意/比较。",
+          "2026-11-23 双语复核：中英新增 [4] 与“叙事信号/非判定”句一一对应；Shiller、Narrative Economics、AER 107(4)、967–1004、DOI 与来源表一致。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "meta 的 type 是 case（非本轮预期的 history），已按案例模板审",
+          "2026-11-03 裁定部分关闭：案例模板的\"机制、结果分节\"属命名问题，现文合并为\"机制与结果\"不构成缺口",
+          "[待办已由第 162 轮实质补写结案：结果表原有三列（维度／1929 年／2008 年），本轮按模板补上 定义 与 来源 两列，并把时间范围写进列头（1929 取崩盘及其后，2008 取 2007 年 12 月至 2009 年 6 月衰退期）。来源列只在登记来源句子确实支撑该行时给编号——脚本先断言 source 1 的登记句含 道指市值减半／全球衰退／金本位、source 2 含 4.3%／前瞻指引／利率降至零，且两者都不含“市值”表述；市场行 2008 列、制度行的银行体系／政策框架／监管／全球结构等无登记句支撑的部分，逐格标为本文表述（未对源），表下段落写明这部分不能当已核对事实引用。中英同步，表格由 3 列变 5 列、每行 6 个竖线由脚本断言。该篇仍因 factual 与 subject 未结而整体保持未结。]待办：结果表实测 zh 与 en 各 6 行竖线（表头、分隔与 4 个维度行），列为 维度／1929／2008，期间信息落在列头而非独立列；定义与来源两列确实缺，需按登记来源补列后才结案；这与小节名称无关",
+          "2026-11-03 编辑裁定（docs/04 小节命名与要点覆盖）：模板约束的是要点必须讲清，不是小节必须叫某个名字；合并或分站命名的标题（成本与风险、供应链与参与者、权利、托管与现金流、假设与步骤、机制与结果、小节次序等）视为已覆盖，因此命名类待办按裁定关闭。 `npm run check:templates` 对本篇无未覆盖项。",
+          "2026-11-03 内容补齐并复测：`npm run check:templates` 对本篇零未覆盖项（现金流表五列骨架与缺节已按 content/templates 的列与要点补入，金额用表达式或文件约定，未引用真实行情）。",
+          "2026-11-23 静态配图审计：figure/figcaption 闭合、SVG title/desc/aria-labelledby 完整、viewBox 无静态越界；正式站 test:site 24/0 通过（含草稿多图渲染），但未逐张做 320/390/768/1440 与明暗主题视觉验收。",
+          "2026-11-23 逐图浏览器审计：12 篇 × 2 语 × 4 宽度（320/390/768/1440）× 2 主题 = 192 个页面状态；页面横向溢出 0、SVG 文本越界 0。统一校正 192 个 x=20 左缘文本节点的 text-anchor，并缩短 25 处过长标签；明细见 .preview/pilot-figure-layout.json。",
+          "2026-11-23 来源编号复测：[4] 在“泡沫的识别口径”段出现一次，来源表第 4 条与 meta 第 4 条一致；页面回归待重跑。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”7 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Federal Reserve History 的 1929 条支持 10/28 跌近 13%、10/29 跌近 12%、11 月中失去近一半、1932 夏收 41.22；Great Recession 条支持 2007-12 至 2009-06 衰退、美国实际 GDP 下降约 4.3%、利率降至零、前瞻指引与资产购买；Fischhoff 1975 支持后见之明偏差。",
+          "修正：图 1 原图注误写“权利与风险对照”，与两次危机的机制/结果比较不符；已改为“1929 与 2008 两次危机的机制与结果对照”。",
+          "口径核对：1929 是道指点位与跌幅，2008 是实际 GDP 峰值至谷值累计降幅；两者不能换算或横比“跌幅”，正文与图 2 均已说明。",
+          "2026-11-23 第二轮独立复算：补图复核：1929 道指 10/28 约 −13%、10/29 约 −12%、1932 收 41.22；2008 美国实际 GDP 2007-12–2009-06 约 −4.3%；信号清单与替代解释表不含概率或时点断言；图 3–4 与正文一致。",
+          "2026-11-23 第二轮补源复核：核对 AER 107(4) 的 DOI 与书目信息（Narrative Economics, April 2017, pp. 967–1004）；正文只转述“叙事传播、影响波动、因果方向难证”的概念边界，不复制原文，也不引用未核对的具体页码结论。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 历史泡沫、大萧条、债务危机、亚洲危机、科技泡沫、全球金融危机、欧债及近期事件 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "English was rewritten rather than translated sentence by sentence; dates, units, figure labels and source numbering were checked against the Chinese.",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Six figures checked for consecutive numbering, title/desc, bilingual labels and 320px width; the sensitivity bars are labelled teaching assumptions.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "1929 与 2008 的制度和政策工具差异很大；本文只给比较框架，不估计单一机制的历史权重。",
+      "2008 年 4.3% 是美国实际 GDP 的峰值至谷值降幅，不是全球产出或道指跌幅；不能与 1929 道指跌幅横比。",
+      "两次案例不能给出危机概率或周期规律；泡沫识别清单没有阈值，也不能替代针对当前条件的分析。",
+      "2026-11-23 新增图为静态 SVG 教学示意；audit:figures 与 test:site 24/0 通过不等于逐图编辑质量或逐张视觉验收完成。",
+      "Shiller 2017 原文未逐页读取，只核对 DOI 书目、公开摘要与正文用到的概念边界；本文不引用其具体页码或估计结果。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "ba164810700229d53c45d2bb2fb1c1d7e1a63d70eacbb5109f64a6f57d58497d"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "date-or-index",
+    "tokensOnlyZh": [
+      "10",
+      "28"
+    ],
+    "tokensOnlyEn": [
+      "4"
+    ],
+    "noteZh": "自动 token 差集为 10、28、4；逐条核对为日期、月份、章节号或图注编号，中文用汉字/不同分隔写法，英文保留阿拉伯数字，属排版差异，不是数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

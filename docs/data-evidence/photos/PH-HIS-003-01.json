@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-003-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Chinese_Writing_on_a_Chu_State_Ant-Nose_Coin.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ancient_Chinese_Writing_on_a_Chu_State_Ant-Nose_Coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Ancient Chinese Writing on a Chu State Ant-Nose Coin.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Gary Todd",
+  "credit": "https://www.flickr.com/photos/101561334@N08/10195053244/",
+  "dateCreated": "2011-12-13 12:23:58",
+  "description": "Chinese Writing Museum, Anyang. Complete indexed photo collection at WorldHistoryPics.com.",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "695d68e81d3d26aff01d691929473bdbf6071ba9a99c0300ccae48e42780ee98"
+}

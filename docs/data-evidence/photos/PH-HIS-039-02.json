@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-039-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Edinburgh_Castle_from_Grass_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Edinburgh Castle from Grass Market.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "George Washington Wilson / Adam Cuerden",
+  "credit": "Edinburgh Castle from the Grass Market , from Cornell University Library",
+  "dateCreated": "between circa 1865 and circa 1885 date QS:P,+1850-00-00T00:00:00Z/7,P1319,+1865-00-00T00:00:00Z/9,P1326,+1885-00-00T00:00:00Z/9,P1480,Q5727902",
+  "description": "Edinburgh Castle from the Grass Market",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "9fc97eada17f0546eec7dad3f3239f213641bf39bf47342b7fbcd3813ab12c8f"
+}

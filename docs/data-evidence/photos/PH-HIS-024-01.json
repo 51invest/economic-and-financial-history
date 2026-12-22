@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-024-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:19291030_Crash_of_%2729_-_New_York_Times.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/19291030_Crash_of_%2729_-_New_York_Times.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:19291030 Crash of '29 - New York Times.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Work for hire of The New York Times",
+  "credit": "\"Times Machine\" of The New York Times",
+  "dateCreated": "1929-10-30",
+  "description": "Part of front page, and part of page 31, of The New York Times on the day after \"Black Tuesday\" U.S. stock market collapse. Link to source: https://timesmachine.nytimes.com/timesmachine/1929/10/30/issue.html \"The term of copyright protection in a work made for hire is 95 years from the date of publication or 120 years from the date of creation, whichever expires first.\" per https://www.copyright.g",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "8005f1f5b696b6a03116770028487bdf022968fd476d43831dcefa1c10a47ef9"
+}

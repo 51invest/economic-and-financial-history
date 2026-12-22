@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-001-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:USA_National_Archives_-_Suitland_Maryland_-_Film_Vault_Fire_-_Building_A_-_December_1978.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/USA_National_Archives_-_Suitland_Maryland_-_Film_Vault_Fire_-_Building_A_-_December_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:USA National Archives - Suitland Maryland - Film Vault Fire - Building A - December 1978.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "https://unwritten-record.blogs.archives.gov/2018/12/04/disaster-strikes-the-national-archives-the-1978-nitrate-vault-fire/",
+  "dateCreated": "December 1978",
+  "description": "USA National Archives in Suitland, Maryland. Building A film vault. December 1978",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "bf868ce876d6b71acfdeec07e39376aeb223179071010459c14e3164f703fe71"
+}

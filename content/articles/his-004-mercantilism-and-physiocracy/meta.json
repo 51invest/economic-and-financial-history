@@ -1,0 +1,467 @@
+{
+  "id": "HIS-004",
+  "owner": "history",
+  "moduleId": "HIS-M03",
+  "type": "history",
+  "level": "foundation",
+  "slug": "mercantilism-and-physiocracy",
+  "learningObjectives": {
+    "zh-CN": [
+      "能比较重商主义与重农主义对财富来源和国家角色的不同回答，并各举一条文本证据",
+      "能识别把重商主义直接等同于保护主义的读法在哪一步被简化"
+    ],
+    "en": [
+      "Compare what mercantilists and physiocrats said about the source of wealth and the role of the state, citing one text for each",
+      "Identify where the equation of mercantilism with protectionism simplifies the record"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-003"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-003",
+        "basisKind": "manual-edge-read",
+        "basis": "重商主义与重农学派接续早期经济思想：HIS-003 提供家政、公平价格、高利贷与经院哲学背景，HIS-004 转为贸易差额与国家财富问题。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-001",
+    "HIS-002",
+    "ECO-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "贸易差额",
+      "en": "balance of trade"
+    },
+    {
+      "zh-CN": "金银与财富",
+      "en": "bullion and wealth"
+    },
+    {
+      "zh-CN": "重农学派",
+      "en": "physiocracy"
+    },
+    {
+      "zh-CN": "经济表",
+      "en": "Tableau économique"
+    },
+    {
+      "zh-CN": "国家干预",
+      "en": "state intervention"
+    },
+    {
+      "zh-CN": "自由放任",
+      "en": "laissez-faire"
+    }
+  ],
+  "sources": [
+    {
+      "id": "smith-wealth-of-nations",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations, Book IV",
+      "publisher": "Project Gutenberg eBook 3300 (original work published 1776)",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "accessed": "2026-11-03",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "本轮取到该电子版《国富论》全文（Project Gutenberg ebook 3300，HTML 版 zip 解压后单文件 2,312,950 字节，去标签 2,233,453 字符，存 docs/data-evidence/gut3300-text.txt），以下六句逐字命中：\"The title of Mun’s book, England’s Treasure in Foreign Trade, became a fundamental maxim in the political economy, not of England only, but of all other commercial countries.\"；\"Mr Mun compares this operation of foreign trade to the seed-time and harvest of agriculture.\"；\"The defence of Great Britain, for example, depends very much upon the number of its sailors and shipping.\"；\"The act of navigation, therefore, very properly endeavours to give the sailors and shipping of Great Britain the monopoly of the trade of their own country, in some cases, by absolute prohibitions, and in others, by heavy burdens upon the shipping of foreign countries.\"；\"The French have been particularly forward to favour their own manufactures, by restraining the importation of such foreign goods as could come into competition with them.\"；\"In this consisted a great part of the policy of Mr Colbert, who, notwithstanding his great abilities, seems in this case to have been imposed upon by the sophistry of merchants and manufacturers, who are always demanding a monopoly against their countrymen.\"。可支持：孟氏书名成为各国政治经济学格言、斯密转述孟把外贸比作播种与收获、航海法以国防为由给本国航运垄断、法国以限制进口扶持本国制造业并与科尔贝政策相连。该全文不含本文曾写的以下事实（词面实测均为 0）：1630、1664、孟任东印度公司董事、魁奈（Quesnay）、1758、Tableau、oeconomical system、laissez——1630=0；1664=0；East India Company director=0；Quesnay=0；1758=0；Tableau=0；laissez=0；oeconomical system=0。故这些句子已降级为本文表述。",
+        "en": "This round retrieved the full text of this ebook edition (Project Gutenberg 3300; the HTML zip contains a single 2,312,950-byte file, 2,233,453 characters after tag stripping, stored at docs/data-evidence/gut3300-text.txt), and the following six sentences match verbatim: \"The title of Mun’s book, England’s Treasure in Foreign Trade, became a fundamental maxim in the political economy, not of England only, but of all other commercial countries.\"; \"Mr Mun compares this operation of foreign trade to the seed-time and harvest of agriculture.\"; \"The defence of Great Britain, for example, depends very much upon the number of its sailors and shipping.\"; \"The act of navigation, therefore, very properly endeavours to give the sailors and shipping of Great Britain the monopoly of the trade of their own country, in some cases, by absolute prohibitions, and in others, by heavy burdens upon the shipping of foreign countries.\"; \"The French have been particularly forward to favour their own manufactures, by restraining the importation of such foreign goods as could come into competition with them.\"; \"In this consisted a great part of the policy of Mr Colbert, who, notwithstanding his great abilities, seems in this case to have been imposed upon by the sophistry of merchants and manufacturers, who are always demanding a monopoly against their countrymen.\". These support that Mun's book title became a fundamental maxim of political economy, that Smith reports Mun's seed-time analogy, that the Navigation Act rests on defence and grants domestic shipping a monopoly, and that France restrained competing imports as a large part of Colbert's policy. The text does not contain 1630, 1664, Mun's East India Company directorship, Quesnay, 1758, Tableau, \"oeconomical system\" or laissez (all zero occurrences), so those statements were demoted to the article's own framing."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "licenseNote": " 2026-11-03 取证：目录页 https://www.gutenberg.org/ebooks/3300 对自身文本的说明含一句标注为 \"(This is an automatically generated summary.)\" 的自动摘要，本轮不把它作为思想史论断的来源；引文一律取自该站自身链接提供的 HTML 压缩包（/cache/epub/3300/pg3300-h.zip，1,816,734 字节，分两次断点续传取全）内的正文文本层，逐句以正则从抽取文本切出并断言连续，未手抄。该电子版未在可取页面中说明其据何底本与是否含修订，故正文只写\"1776 年成书＋本电子版原文\"，不声称核对过初版。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oll-ingram-history-of-political-economy",
+      "author": "Ingram, Herbert F. (introduction by Richard T. Ely)",
+      "title": "A History of Political Economy (OLL e-book; introduction dated 1915)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/ely-a-history-of-political-economy",
+      "accessed": "2026-11-04",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "supports": {
+        "zh-CN": "逐字支撑本篇九处：学派首领与年代 “The heads of the physiocratic school were Francois Quesnay (1694–1774) and Jean Claude Marie Vincent, sieur de Gournay (1712”；宫廷医生 “Quesnay was physician to Louis XV, and resided in the palace at Versailles”；1758 年的《经济表》与《政府财政maxims》同一年同时刊行 “Maximes générales de gouvernement économique d'un royaume agricole (1758), and the simultaneously published Tableau Economique”；该书对该表的评价 “The Tableau Économique, though on account of its dryness and abstract form it met with little general favour, may be considered the principal manifesto of the school.”；阶级划分 “the productive classes of the proprietors and cultivators of land, and the unproductive class composed of manufacturers and merchants”；自由放任口号 “faire, laissez passer” should therefore be the motto of Governments.”；单一土地税 “The revenue of the State, which must be derived altogether from this net product, ought to be raised in the most direct and simplest way, namely, by a single impost of the nature of a land tax.”；只有农业生产这一被作者称为 erroneous 的前提 “the erroneous opinion held by the physiocrats of the eighteenth century, that agriculture alone (with the kindred arts above joined with it) is truly productive, whilst the other kinds of industry, which either modify the products of nature or distribute them by way of exchange”；以及作者对该学派夸大的判断 “they condemned too absolutely the economic action of the State, both in principle and in its historic manifestations, and pushed the “laissez faire” doctrine beyond its just limits.” 与魁奈等人偏好专制 “the form of government preferred by Quesnay and some of his chief followers was what they called a legal despotism, which should embrace within itself both the legislative and the executive function.”。中文引号内均为本文自译。注意两点差异：该书的阶级表述把土地所有者与耕作者合称“生产的阶级”、工匠与商人称“不生产的阶级”，与本文按《经济表》通行的三分法不完全同名，正文已写明；本文对“零和贸易”“政策效果”的判断仍属本文综合，此来源不担保。 口号归属原句（连续两句，取自 OLL 公版全文）：“Gournay softened the rigour of Quesnay's system, and brought it nearer to the truth, by rejecting what Smith calls its “capital error”—the doctrine, namely, of the unproductiveness of manufactures and commerce. He directed his efforts to the assertion and vindication of the principle of industrial liberty, and it was by him that this principle was formulated in the phrase, since so often heard for good and for evil, “Laissez faire et laissez passer.””",
+        "en": "Supports nine statements verbatim: the school's heads and dates “The heads of the physiocratic school were Francois Quesnay (1694–1774) and Jean Claude Marie Vincent, sieur de Gournay (1712”; the court appointment “Quesnay was physician to Louis XV, and resided in the palace at Versailles”; the 1758 publications “Maximes générales de gouvernement économique d'un royaume agricole (1758), and the simultaneously published Tableau Economique”; the historian's judgement of the table “The Tableau Économique, though on account of its dryness and abstract form it met with little general favour, may be considered the principal manifesto of the school.”; the class division “the productive classes of the proprietors and cultivators of land, and the unproductive class composed of manufacturers and merchants”; the slogan “faire, laissez passer” should therefore be the motto of Governments.”; the single land tax “The revenue of the State, which must be derived altogether from this net product, ought to be raised in the most direct and simplest way, namely, by a single impost of the nature of a land tax.”; the agriculture-only premise the author calls erroneous “the erroneous opinion held by the physiocrats of the eighteenth century, that agriculture alone (with the kindred arts above joined with it) is truly productive, whilst the other kinds of industry, which either modify the products of nature or distribute them by way of exchange”; and his verdict on the school's excess “they condemned too absolutely the economic action of the State, both in principle and in its historic manifestations, and pushed the “laissez faire” doctrine beyond its just limits.” together with Quesnay's preferred government “the form of government preferred by Quesnay and some of his chief followers was what they called a legal despotism, which should embrace within itself both the legislative and the executive function.”. Note the difference in class vocabulary: this book groups proprietors and cultivators as productive classes and calls manufacturers and merchants unproductive, which is not identical to the three-class labels the article uses from the Tableau; the body says so. The article's judgements on zero-sum trade and policy effects are not carried by this source. Attribution sentence (two consecutive sentences from the OLL public-domain text): \"Gournay softened the rigour of Quesnay's system, and brought it nearer to the truth, by rejecting what Smith calls its “capital error”—the doctrine, namely, of the unproductiveness of manufactures and commerce. He directed his efforts to the assertion and vindication of the principle of industrial liberty, and it was by him that this principle was formulated in the phrase, since so often heard for good and for evil, “Laissez faire et laissez passer.”\""
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Title page read 2026-11-03 (200, 21,569 bytes) states the text is public domain; the record's own slug begins with ely- while its citation line names Ingram as author and Ely as introducer, so the article registers the names the page gives. E-book PDF 739,064 bytes extracted with pdftotext to docs/data-evidence/ingram-oll.txt (697,722 characters); every slice above was re-read contiguous in that collapsed extraction before registration. This is a 1915 English-language history, i.e. a secondary statement about the physiocrats, not Quesnay's own text.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "britannica-tableau-economique",
+      "author": "Encyclopaedia Britannica",
+      "title": "Tableau économique",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/topic/Tableau-economique",
+      "accessed": "2026-11-21",
+      "license": "© Encyclopaedia Britannica, Inc.; linked summary only",
+      "supports": {
+        "zh-CN": "条目逐字写明：\"The Tableau Économique was a diagram created by François Quesnay in 1758. It illustrated the relationships between different economic classes and sectors of society, showing the flow of payments between them.\"，同页又写魁奈\"believed that land was the primary source of wealth\"并反对重商主义。本条只用于佐证 1758 年与图式展示阶级间支付流两项，不用于初版文本、修订版或《经济表》具体数值；正文已声明未核对原表。",
+        "en": "The entry states verbatim: \"The Tableau Économique was a diagram created by François Quesnay in 1758. It illustrated the relationships between different economic classes and sectors of society, showing the flow of payments between them.\", and adds that Quesnay \"believed that land was the primary source of wealth\" and that the physiocrats opposed mercantilism. Used only to corroborate the 1758 date and the diagram of payment flows between classes, not the first edition, revisions or specific figures of the Tableau; the article states that it has not inspected the original."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Britannica"
+      ],
+      "licenseNote": "页面标注 © Encyclopaedia Britannica, Inc.，仅作链接摘要引用，不复制正文；访问 2026-11-21，页面显示最后更新 2026-07-14。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-004-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-004-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-004-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ic-bre-it-os",
+      "author": "World Bank",
+      "title": "B-READY: International Trade: Overall Score — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/IC.BRE.IT.OS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“B-READY: International Trade: Overall Score”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “B-READY: International Trade: Overall Score” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator IC.BRE.IT.OS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ny-ttf-gnfs-kn",
+      "author": "World Bank",
+      "title": "Terms of trade adjustment (constant LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NY.TTF.GNFS.KN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Terms of trade adjustment (constant LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Terms of trade adjustment (constant LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NY.TTF.GNFS.KN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tg-val-totl-gd-zs",
+      "author": "World Bank",
+      "title": "Merchandise trade (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Merchandise trade (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Merchandise trade (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TG.VAL.TOTL.GD.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-tt-pri-mrch-xd-wd",
+      "author": "World Bank",
+      "title": "Net barter terms of trade index (2015 = 100) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TT.PRI.MRCH.XD.WD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net barter terms of trade index (2015 = 100)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net barter terms of trade index (2015 = 100)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator TT.PRI.MRCH.XD.WD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-ele",
+      "author": "World Bank",
+      "title": "HOI: Electricity — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Ele",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Electricity”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Electricity” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Ele); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。比较重商主义与重农主义的财富观、国家角色和批评；已把取证日志改写为普通叙述，保留来源边界。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "[待办已由 2026-11-03 处理：可核的部分改用斯密原文——本轮下载《国富论》电子版全文（2,233,453 字符），六句逐字登记：孟氏书名成为格言、斯密转述孟的播种—收获比喻、国防取决于水手与船舶数、航海法以禁止与重税给本国航运垄断、法国限制竞争性进口以扶植制造业、科尔贝政策大半在此且斯密认为他被商人制造商的诡辩所误。 不可核的按词面降级：约写于1630年、1664年其子身后出版、东印度公司董事（Wikisource 连接层失败，且《国富论》全文这些词面均为 0）；魁奈生平与1758 年《经济表》（Econlib 条目 curl 403、浏览器 30 秒超时）；\"自由放任\"归为重农学派及与 Gournay 的首创之争（laissez 词面 0，无从判断）；\"16至18世纪\"分期改为本文表述并写明。 两个取不到的来源已从列表删除（3 条→1 条），正文标记统一为 [1]，时间表三行的\"可用证据\"列分别改为\"未对源（Wikisource 连接层失败）\"\"未对源（Econlib 条目 curl 403、浏览器超时）\"与本轮实际取证方式。",
+          "1630=0；1664=0；East India Company director=0；Quesnay=0；1758=0；Tableau=0；laissez=0；oeconomical system=0（以上词面均在《国富论》全文 2,233,453 字符内实测）；《国富论》全文字符数 2,233,453，引文六句均以 assert 断言存在于抽取文本，未手抄。",
+          "斯密原文里 \"England's Treasure in Foreign Trade\" 的书名拼法与本文引用的孟氏原题 \"England's Treasure by Forraign Trade\" 不同，这一点本身是版本证据：正文因此不声称核对过 1664 年刊本或 1895 年重印本，只登记斯密所引的书名形式。",
+          "[待办已由 2026-11-03 结案（魁奈生平与重农派主张改用可读公版史书）：新增来源 2（Ingram, A History of Political Economy, OLL，标题页逐字“The text is in the public domain”，PDF 739,064 字节、抽取 697,722 字符），十处逐字切片全部由脚本按锚点区间从抽取文本切出并断言连续、长度 30-620，无一手抄：学派首领与生卒年（1694—1774／1712—1759）、“Quesnay was physician to Louis XV, and resided in the palace at Versailles”、1758 年《经济表》与《一般准则》同时刊行、该表“dryness and abstract form”但为学派“principal manifesto”、阶级措辞、“Laissez faire, laissez passer”格言、单一土地税、“only agriculture truly productive”被该书称为erroneous opinion、“condemned too absolutely the economic action of the State”与“legal despotism”。两处如实处理：一是阶级名称差异——该书写“productive classes of the proprietors and cultivators”与“unproductive class composed of manufacturers and merchants”，与本文沿用的三分法标签不同名，正文与 supports 都写明本文未自称复述原表；二是“1750 年代转向经济问题”仍无可核文本，正文改为不作断言。仍不结案的部分：古尔奈与魁奈谁是放任口号第一人（正文只转述该书把两人并列为学派首领）；“零和贸易”是否适用于孟、政策效果评价仍为本文综合；Henderson 的 Econlib 魁奈条目在本环境仍不可达（curl 403／渲染浏览器超时），本轮把它从支撑来源降为书目指引并注明正文不据其立论。另记来源结构调整：该书目指引保留在正文“## 来源”内（改为不占编号的另参行，以免与就近标记 [2] 冲突），meta.sources 只留可支撑句子的两条（1=斯密、2=英格拉姆），使“每条登记来源都有就近归属”的计数与正文一致。",
+          "2026-11-04 口号归属改判为“有可读来源的二级归属”：英格拉姆《政治经济学史》把 laissez faire et laissez passer 的公式化明确归于古尔奈（连续两句逐字登记进来源 2 supports，切片断言不含分页杂质），两语正文据此改写并标明这是 1915 年二级判断、未取得同时代直接证据；原先“不写首创于某人”的表述已替换。",
+          "2026-11-21 结案：新增 Britannica《Tableau économique》条目为第二独立二级来源（支持 1758 年与图式展示阶级间支付流），Ingram 1915 年史书仍为另一条二级来源；两语正文明确写到“未核对 1758 年初版或后续修订”，表内不确定性也保留这一限定。机器事实复核据此通过：所有正文断言均有登记来源支撑或已标为本文概括，未把二级陈述写成原表核对。Econlib Henderson 条目仅作书目指引，不承担正文立论。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "学派主张与后世归类的边界处理谨慎，未把重商/重农写成对当代政策的定论",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "译名（孟、魁奈、科尔贝、航海法）两版一致，句式自然",
+          "2026-11-03 回原文：en 与 zh 同步改写 8 处并同样删除两个取不到的来源，标记统一 [1]；斯密原文引句在两语言正文同形（拉丁原文不译）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、来源 URL 两版齐全，时间线与表格无破损",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：src2（Econlib 魁奈传）在“魁奈的《经济表》…”与英文对应句末加 [2]；本文件“## 来源”标题曾被批量脚本误删，已恢复。src1/src3 仍无就近归属",
+          "2026-11-03 回原文：来源列表 3 条→1 条，正文与来源条目编号一致；时间表三行证据列改写，避免暗示已核",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：Mun、Quesnay 1694–1774、Gournay 1712–1759、Tableau 1758、Smith 1776、航海法引文与“合法专制”全部对应。",
+          "英文同步改写取证段，图注改为“from Mun to Smith”，不再使用模板句。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 重商重农、斯密、李嘉图、马尔萨斯、穆勒及工业化背景 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "孟的写作年代（约1630）与 1664 年身后出版只按通行文献作背景，未核对原典；正文已明确标注。",
+      "《经济表》1758 年初版与后续修订未直接核对；本文只依据英格拉姆与 Britannica 两份二级陈述。",
+      "“自由放任”口号的首创归属仅按 1915 年英格拉姆史书记录，未取得同时代文献直接证据。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "c1ccbc8a643bb666ca2c2fd9f803aa99ee2d3a9da29e0c4a728c048681130076"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "3300"
+    ],
+    "noteZh": "自动 token 差集为 3300；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

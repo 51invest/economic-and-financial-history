@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-030-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Title_page_for_The_New_Housekeeper%27s_Manual,_1873,_by_Catherine_E._Beecher_and_Harriet_Beecher_Stowe_LCCN2006682528.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Title_page_for_The_New_Housekeeper%27s_Manual%2C_1873%2C_by_Catherine_E._Beecher_and_Harriet_Beecher_Stowe_LCCN2006682528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Title page for The New Housekeeper's Manual, 1873, by Catherine E. Beecher and Harriet Beecher Stowe LCCN2006682528.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2006682528 Image download: https://cdn.loc.gov/service/pnp/cph/3b00000/3b00000/3b00800/3b00868r.jpg Original url: https://www.loc.gov/pictures/item/2006682528/",
+  "dateCreated": "1873",
+  "description": "Title: Title page for The New Housekeeper's Manual, 1873, by Catherine E. Beecher and Harriet Beecher Stowe Abstract/medium: 1 print.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "71514f5e2cc6b881f56a09a4cd962df9e2979dca5510012e5b14ff539a0a308a"
+}

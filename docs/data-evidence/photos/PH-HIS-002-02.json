@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-002-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:National_Film_and_Sound_Archive_of_Australia_building.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/National_Film_and_Sound_Archive_of_Australia_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:National Film and Sound Archive of Australia building.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "NFSA",
+  "credit": "I am an employee of the NFSA tasked to update these images to the most recent versions.",
+  "dateCreated": "2025-11-01",
+  "description": "The National Film and Sound Archive of Australia building in Acton, Canberra",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "7b09e4bc7defda7708e07b31afba3648a44f38013d0a74e942710c881b2462ad"
+}

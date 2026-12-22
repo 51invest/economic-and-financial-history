@@ -1,0 +1,28 @@
+{
+  "photoId": "PH-HIS-025-03",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Archive_de_la_revue_%22Teny_Soa%22,_mus%C3%A9e_de_l%27express_de_Madagascar.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Archive_de_la_revue_%22Teny_Soa%22%2C_mus%C3%A9e_de_l%27express_de_Madagascar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Archive de la revue \"Teny Soa\", musée de l'express de Madagascar.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Fitax212",
+  "credit": "Own work",
+  "dateCreated": "18 May 2026 (according to Exif data)",
+  "description": "Archive de la revue \"Teny Soa\", musée de l'express de Madagascar",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "downloadedVariant": "1280px thumbnail",
+  "downloadedSha256": "15cfc82ec067d4de6c44bbe23b9695442eb50b7f933735dfb7578fca3bdc4778",
+  "rightsNotes": [
+    "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (retrieved 2026-12-21); replacement of a docs/72 §3 flagged photo on 2026-12-21.",
+    "Title and description screened for third-party works, trademarks, currency and identifiable people; source page and licence metadata saved in the evidence file."
+  ],
+  "sha256Original": "15cfc82ec067d4de6c44bbe23b9695442eb50b7f933735dfb7578fca3bdc4778",
+  "replacementNote": "Replaced on 2026-12-21 from the docs/72 §3 flagged-photo priority list with a documentary photograph matched to the article theme; same photo ID kept for placement stability."
+}

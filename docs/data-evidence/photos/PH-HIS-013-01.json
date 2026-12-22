@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-013-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:American_marines_holding_up_a_Japanese_patrol_in_Shanghai,_1930s.png",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/American_marines_holding_up_a_Japanese_patrol_in_Shanghai%2C_1930s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:American marines holding up a Japanese patrol in Shanghai, 1930s.png",
+  "institution": "Wikimedia Commons",
+  "author": "unknown",
+  "credit": "https://www.britishnewspaperarchive.co.uk/viewer/bl/0001861/19380430/026/0019",
+  "dateCreated": "1930s",
+  "description": "American marines holding up a Japanese patrol in Shanghai, 1930s",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "695f4644697a5506c25a4c04152c59c538de009de22b02e955e6557c1e10670f"
+}

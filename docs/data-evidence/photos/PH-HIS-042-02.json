@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-042-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:York_City_and_County_Bank_(2).JPG",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/York_City_and_County_Bank_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:York City and County Bank (2).JPG",
+  "institution": "Wikimedia Commons",
+  "author": "Storye book",
+  "credit": "Own work",
+  "dateCreated": "2019-08-08",
+  "description": "Stone carving on the former York City and County Bank, Park Row, Leeds, West Yorkshire, England. It was designed by Stephen Ernest Smith (1845–1925) and John Tweedale (1853–1905), and completed in 1892. All exterior stone carving was credited to John Wormald Appleyard.",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 4.0\"; UsageTerms = \"Creative Commons Attribution-Share Alike 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "2d66608f262bd484a84bde16271b8f59c8b17a6a0e13e6b865c4d757ddc358e7"
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-035-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Curb_brokers_in_Wall_Street,_New_York_City,_1920.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Curb_brokers_in_Wall_Street%2C_New_York_City%2C_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Curb brokers in Wall Street, New York City, 1920.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Bain News Service",
+  "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3b40299 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+  "dateCreated": "1920-10-02",
+  "description": "A crowd of curb brokers in Wall Street, New York City.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "012e5d2596ef29f1a822a922ca40cc7ed5d79ce40d09dbea57d72ec35c388b81"
+}

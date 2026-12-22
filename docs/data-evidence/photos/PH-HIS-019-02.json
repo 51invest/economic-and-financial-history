@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-019-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Annapolis_Old_Treasury_Building_from_1735_by_Don_Ramey_Logan.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Annapolis_Old_Treasury_Building_from_1735_by_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Annapolis Old Treasury Building from 1735 by Don Ramey Logan.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Don Ramey Logan",
+  "credit": "Own work",
+  "dateCreated": "Taken on 3 June 2015, 08:29:42",
+  "description": "Annapolis Old Treasury Building from 1735 by Don Ramey Logan",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "7220e467d188dc4316c6d749f506c8ddeccf537013ff4c31aa69b407c18041bb"
+}

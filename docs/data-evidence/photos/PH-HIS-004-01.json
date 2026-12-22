@@ -1,0 +1,17 @@
+{
+  "photoId": "PH-HIS-004-01",
+  "checkedAt": "2026-12-19",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:University_building_at_Universite_Laval.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/University_building_at_Universite_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:University building at Universite Laval.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wilfredo Rodríguez (Wilfredor)",
+  "credit": "CC0",
+  "dateCreated": "2021-03-10 13:00:34",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (Category:CC-Zero)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-19)",
+  "sha256Original": "52181da51b7cc6c502cda120882e6314e5e80cb92880396aad194936ef7266ea",
+  "note": "CC0 replacement applied 2026-12-19 to lift Tier A share to >=60%; captions updated to the replacement image theme."
+}

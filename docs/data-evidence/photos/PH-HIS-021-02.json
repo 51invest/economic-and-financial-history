@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-021-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:F._Ohmann_design_for_a_Stock_Exchange_Amsterdam.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/F._Ohmann_design_for_a_Stock_Exchange_Amsterdam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:F. Ohmann design for a Stock Exchange Amsterdam.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Friedrich Ohmann",
+  "credit": "http://libserv.tudelft.nl/tresor/books/Architectuur/De_Opmerker/dvd1/jrg20/mm0_008e.jpg",
+  "dateCreated": "1885-06",
+  "description": "Design for a Stock Exchange, Amsterdam, perspective. Motto: 'In hoc Signo floresco'.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "e65af1f7b9c9bd21665ab897a6984a96cfeda28c51366e39dd38fd488a05118d"
+}

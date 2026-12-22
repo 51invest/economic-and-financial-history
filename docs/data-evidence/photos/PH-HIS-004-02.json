@@ -1,0 +1,17 @@
+{
+  "photoId": "PH-HIS-004-02",
+  "checkedAt": "2026-12-19",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:University_Academic_Building.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/University_Academic_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:University Academic Building.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Noble'Believer",
+  "credit": "CC0",
+  "dateCreated": "2026-01-13",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (Category:CC-Zero)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-19)",
+  "sha256Original": "afd33bb1bb4254191917142fcfeaf963486a1ea0d9ad4621e34a112b789f3e56",
+  "note": "CC0 replacement applied 2026-12-19 to lift Tier A share to >=60%; captions updated to the replacement image theme."
+}

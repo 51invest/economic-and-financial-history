@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-014-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_cruiser_Izumo_in_Shanghai.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Japanese_cruiser_Izumo_in_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Japanese cruiser Izumo in Shanghai.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "Book:Nippon Junyokanshi, 1991",
+  "dateCreated": "1937",
+  "description": "IJN Izumo at Shanghai",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "cf569a3d088c88596484184cd8cc3bca76dfabeb4f0089710f679fe8d126dae8"
+}

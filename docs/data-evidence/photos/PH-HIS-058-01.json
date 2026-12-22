@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-058-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Karl-Marx-Stra%C3%9Fe_23,_Potsdam.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Karl-Marx-Stra%C3%9Fe_23%2C_Potsdam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Karl-Marx-Straße 23, Potsdam.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Daniel Naber",
+  "credit": "Own work",
+  "dateCreated": "2012-09-27 13:16:56",
+  "description": "„Landhaus Schnabel“, Karl-Marx-Straße 23 in Potsdam-Babelsberg. This is a picture of the Brandenburger Baudenkmal ( cultural heritage monument ) with the ID 09156768 ( Wikidata )",
+  "licenseName": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY-SA 3.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": true,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "4d01827b3ae386726a981b9c765f7702489b46425186747e0e2ffe36c4ccc90e"
+}

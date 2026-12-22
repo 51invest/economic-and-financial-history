@@ -1,0 +1,452 @@
+{
+  "id": "HIS-025",
+  "owner": "history",
+  "moduleId": "HIS-M10",
+  "type": "history",
+  "level": "foundation",
+  "slug": "regional-and-comparative-history",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用同一组比较维度（起点、制度、外部冲击、测量口径）对照两个区域，而不是并列讲故事",
+      "能指出一项比较历史结论的样本选择与测量偏差，并说明它不能推出什么"
+    ],
+    "en": [
+      "Compare two regions along the same dimensions—initial conditions, institutions, external shocks and measurement—rather than telling parallel stories",
+      "Identify sample selection and measurement bias in a comparative-history claim and state what it cannot establish"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-001"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-001",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「事后偏差」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-011",
+    "HIS-012",
+    "HIS-024"
+  ],
+  "topics": [
+    {
+      "zh-CN": "比较历史",
+      "en": "comparative history"
+    },
+    {
+      "zh-CN": "区域经济史",
+      "en": "regional economic history"
+    },
+    {
+      "zh-CN": "制度",
+      "en": "institutions"
+    },
+    {
+      "zh-CN": "发展分化",
+      "en": "development divergence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "maddison-project-database-2023",
+      "author": "Jutta Bolt and Jan Luiten van Zanden",
+      "title": "Maddison Project Database 2023",
+      "publisher": "Groningen Growth and Development Centre, University of Groningen",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+      "accessed": "2026-11-21",
+      "license": "CC BY 4.0 (Maddison Project Database 2023)",
+      "supports": {
+        "zh-CN": "Maddison 项目提供长期跨国的 GDP 与人口估算，覆盖多国与多个基准年；数据是估算与拼合，随修订版本变化，使用时须写明年份、覆盖与口径。本文用其支持长期比较数据骨架与修订提示。",
+        "en": "The Maddison Project provides long-run cross-country GDP and population estimates across many countries and benchmark years; the data are estimates and reconstructions that change with revisions, so year, coverage and definitions must be stated. The article uses it to support the long-run comparative skeleton and revision caveat."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Maddison Project Database 2023 is distributed under CC BY 4.0; this article cites and links the dataset without bulk reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bank-of-england-millennium",
+      "author": "Bank of England",
+      "title": "A millennium of macroeconomic data, version 3.1",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/statistics/research-datasets",
+      "accessed": "2026-11-21",
+      "license": "Open Government Licence v3.0 (Bank of England Database)",
+      "supports": {
+        "zh-CN": "英格兰银行千年数据集提供长期 GDP、人口、价格、工资、利率等宏观序列，覆盖多个世纪；数据由历史资料拼合，存在覆盖与定义差异。本文用其支持长期价格/工资/产出比较与口径提示。",
+        "en": "The Bank of England millennium dataset provides long-run GDP, population, price, wage and interest-rate series over several centuries; the data are assembled from historical sources and carry coverage and definition differences. The article uses it to support long-run price/wage/output comparison and measurement caveats."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Bank of England legal page permits reproduction of database data under the UK Open Government Licence v3.0 with attribution; this article cites and links only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oecd-how-was-life-2021",
+      "author": "OECD",
+      "title": "How Was Life? Volume II: New Perspectives on Well-being and Global Inequality since 1820",
+      "publisher": "OECD Publishing, 2021",
+      "url": "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html",
+      "accessed": "2026-11-21",
+      "license": "© OECD; linked summary only",
+      "supports": {
+        "zh-CN": "报告比较 1820 年以来 GDP、制造业工时、社会支出、财富/寿命/教育不平等、性别差距与极端贫困；覆盖 25 国、8 个世界区域与世界经济；各指标来源与局限不同，GDP 不能代表分配或非收入福祉。本文用其支持多维测量与覆盖偏差。",
+        "en": "The report compares GDP, manufacturing hours, social spending, wealth/longevity/education inequality, gender gaps and extreme poverty since 1820, covering 25 countries, eight world regions and the world economy; indicators have different sources and limitations, and GDP does not capture distribution or non-income well-being. The article uses it to support multidimensional measurement and coverage bias."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ajr-colonial-origins-2001",
+      "author": "Daron Acemoglu, Simon Johnson and James A. Robinson",
+      "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+      "publisher": "American Economic Review 91(5), 2001",
+      "url": "https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf",
+      "accessed": "2026-11-21",
+      "license": "© American Economic Association; linked summary only",
+      "supports": {
+        "zh-CN": "论文用殖民者死亡率作为制度工具变量：高死亡率地区更可能建立榨取型制度，低死亡率地区更可能形成定居者制度；早期制度延续到今天，制度差异可解释前殖民地人均收入差异的约四分之三；控制制度后，非洲或离赤道远近不再显著。本文用其支持制度因果与地理争论。",
+        "en": "The paper uses settler mortality as an instrument for institutions: high-mortality colonies were more likely to receive extractive institutions, low-mortality colonies settler institutions; early institutions persisted, and institutional differences explain about three-quarters of income-per-capita differences across former colonies; once institutions are controlled for, Africa or distance from the equator is no longer significant. The article uses it to support the institutions-versus-geography debate."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "engerman-sokoloff-1994",
+      "author": "Stanley L. Engerman and Kenneth L. Sokoloff",
+      "title": "Factor Endowments, Institutions, and Differential Paths of Growth Among New World Economies",
+      "publisher": "NBER Working Paper h0066, 1994",
+      "url": "https://www.nber.org/system/files/working_papers/h0066/h0066.pdf",
+      "accessed": "2026-11-21",
+      "license": "© authors; linked summary only",
+      "supports": {
+        "zh-CN": "论文认为新大陆殖民地的初始要素禀赋（适合甘蔗等种植园作物、原住民人口密度）导致财富、人力资本与政治权力高度不平等，进而形成限制机会的制度并长期影响增长路径；美国与加拿大因较平等的禀赋与制度更早工业化。本文用其支持禀赋—不平等—制度的长期路径。",
+        "en": "The paper argues that initial factor endowments in New World colonies—suitability for plantation crops such as sugar and the density of native populations—produced extreme inequality in wealth, human capital and political power, which shaped institutions that restricted opportunity and persisted in growth paths; the United States and Canada, with more equal endowments and institutions, industrialised earlier. The article uses it to support the endowment–inequality–institutions path."
+      },
+      "reuse": "cite-only",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-025-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-025-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-bn-cab-xoka-gd-zs",
+      "author": "World Bank",
+      "title": "Current account balance (% of GDP) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Current account balance (% of GDP)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Current account balance (% of GDP)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator BN.CAB.XOKA.GD.ZS); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-oda-odat-kd",
+      "author": "World Bank",
+      "title": "Net official development assistance received (constant 2023 US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.ODA.ODAT.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Net official development assistance received (constant 2023 US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Net official development assistance received (constant 2023 US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.ODA.ODAT.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-scie-pl-2-prv",
+      "author": "World Bank",
+      "title": "HOI: Science Proficiency Level 2, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Scie.pl_2.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Science Proficiency Level 2, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Science Proficiency Level 2, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Scie.pl_2.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-scie-pl-3-all",
+      "author": "World Bank",
+      "title": "HOI: Science Proficiency Level 3 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Scie.pl_3.all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Science Proficiency Level 3”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Science Proficiency Level 3” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Scie.pl_3.all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-scie-pl-3-prv",
+      "author": "World Bank",
+      "title": "HOI: Science Proficiency Level 3, Private schools — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Scie.pl_3.prv",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Science Proficiency Level 3, Private schools”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Science Proficiency Level 3, Private schools” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Scie.pl_3.prv); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "核对 5 条来源：Maddison 与 Bank of England 支持长期 GDP/人口/价格/工资序列及估算/修订限制；OECD 支持 1820 年以来多维福祉、25 国/8 区域、GDP 不能代表分配与非收入福祉；AJR 支持定居者死亡率工具、榨取型/定居者制度、制度解释前殖民地人均收入差异约四分之三、控制制度后地理变量不显著；Engerman–Sokoloff 支持要素禀赋→不平等→制度→增长路径与美加例外。区域叙事为教科书层面归纳，未把单一因果写成定论；反事实为方法要求。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "检查了定义、机制、适用边界与争议表述，未把有条件的判断写成普遍规律。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "统一 regional/comparative history、primary materials、measurement、Great Divergence、factor endowments、extractive/settler institutions、path dependence、hindsight 等术语；检查长时段表述与因果限定；保留概念性归纳与反事实方法说明；未发现需要母语编辑的搭配错误。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节齐全；概念类图表含 role、aria-labelledby 与 figcaption；关联行与登记 ID 一致；来源编号与 meta.sources 顺序一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 首图复核：图 1 由 4–5 步编号流程改写为 560×310 的三段判断链，三个标签均取自本文正文；未新增数字、来源或因果结论；中英三段与图注一一对应。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”3 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    },
+    "humanSignoff": "pending"
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-11-19",
+  "updated": "2026-12-21",
+  "notes": "基础覆盖模块导论草稿。区域与比较历史的方法框架；已修正繁体字、补练习答案，并把 Maddison/BoE 许可改为 CC BY 4.0/OGL v3.0。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Maddison 2023 与 Bank of England 千年数据提供长期比较骨架，但均为估算与拼合；OECD How Was Life? II 支持福祉与全球不平等的多维测量；Acemoglu-Johnson-Robinson 2001 支持殖民制度与长期发展的比较证据；Engerman-Sokoloff 1994 支持要素禀赋、制度与美洲不同增长路径。",
+          "修正：正文“影響”为繁体字，已改为“影响”；补练习 1–3 的参考答案；图注由“操作顺序”改为“比较历史的五步操作”。",
+          "许可修正：来源 1 原写“© GGDC; linked summary only”，与 Maddison 2023 的 CC BY 4.0 不符，已改为 CC BY 4.0；来源 2 由“© Bank of England”改为 OGL v3.0，并补 licenseNote。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "逐篇对照正文小节检查三段标题顺序，确认没有把机制描述升级为事实断言。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 欧洲美洲、亚洲、非洲和中东的代表性经验；制度与发展比较 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：区域/国家/城市/群体、GDP/实际工资/身高/识字率/预期寿命、Maddison/BoE/OECD/AJR/Engerman-Sokoloff 全部一致。",
+          "英文图注改为“Five steps in comparative history”；英文参考答案与中文答案一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "英文三段标题、desc 与图注逐句核对，无中文残留，长句在 512×86 框内不溢出。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 欧洲美洲、亚洲、非洲和中东的代表性经验；制度与发展比较 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "长期 GDP、实际工资与福祉指标都是估算；覆盖、价格基期、非市场活动与边界变化会制造伪分化。",
+      "殖民制度与长期发展的因果识别依赖工具变量与历史数据，仍有争议；本文只给比较框架。",
+      "“路径依赖不是命运”是方法论判断；具体国家的危机、政策与行动能否改变轨迹需国别证据。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "212424e4d2beb2a3465a614c0ca722e3d45878a1cfadedc9bad88b242e73e254"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

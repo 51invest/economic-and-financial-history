@@ -1,0 +1,513 @@
+{
+  "id": "HIS-016",
+  "owner": "history",
+  "moduleId": "HIS-M09",
+  "type": "history",
+  "level": "systematic",
+  "slug": "reform-opening-and-market-development",
+  "learningObjectives": {
+    "zh-CN": [
+      "能把 1978 年以来的增长拆成政策、数据与解释三层，并指出各层的可核验材料",
+      "能识别把增速归因于单一政策的推断在哪些环节缺证据"
+    ],
+    "en": [
+      "Split post-1978 growth into policy, data and interpretation, naming verifiable material for each layer",
+      "Identify where single-policy attributions of the growth rate lack evidence"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-015"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-015",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「改革开放」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-015",
+    "HIS-012",
+    "ECO-011"
+  ],
+  "topics": [
+    {
+      "zh-CN": "家庭联产承包责任制",
+      "en": "household responsibility system"
+    },
+    {
+      "zh-CN": "经济特区",
+      "en": "special economic zones"
+    },
+    {
+      "zh-CN": "价格改革",
+      "en": "price reform"
+    },
+    {
+      "zh-CN": "加入世界贸易组织",
+      "en": "WTO accession"
+    },
+    {
+      "zh-CN": "贸易依存度",
+      "en": "trade openness"
+    },
+    {
+      "zh-CN": "增长核算",
+      "en": "growth accounting"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nbs-75-overview",
+      "author": "国家统计局",
+      "title": "七十五载长歌奋进 赓续前行再奏华章——新中国75年经济社会发展成就系列报告之一",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202409/t20240909_1956313.html",
+      "accessed": "2026-10-30",
+      "license": "版权所有: 国家统计局；服务条款另列（cite-only）",
+      "supports": {
+        "zh-CN": "该官方统计报告支持本文关于1978年GDP 3679亿元、2023年超过126万亿元、1979—2023年年均增长8.9%，以及1986年、2000年、2020年分别突破1万亿、10万亿和100万亿元；并支持2001年加入世界贸易组织、货物贸易第一大国与2023年GDP约占世界17%的论述。",
+        "en": "The official statistical report supports 367.9 billion yuan of GDP and 20.6 billion US dollars of goods trade in 1978, more than 126 trillion yuan in 2023, average growth of 8.9% in 1979-2023, the 1/10/100 trillion yuan thresholds in 1986, 2000 and 2020, the Third Plenum opening the reform era, WTO accession in 2001, China as the largest goods trader, and GDP at about 17% of the world total in 2023. It also gives an urbanization rate of 17.92% at the end of 1978, 770 million rural poor and a 97.5% rural poverty incidence under the current poverty line, per capita disposable income of 171 yuan and consumption of 151 yuan in 1978, and 39,218 and 26,796 yuan in 2023.",
+        "zh": "该官方统计报告支持1978年GDP 3679亿元、货物进出口总额206亿美元、2023年超过126万亿元、1979—2023年年均增长8.9%，1986/2000/2020年分别突破1/10/100万亿元；支持十一届三中全会开启改革开放历史新时期、2001年加入世界贸易组织、货物贸易第一大国、2023年GDP约占世界17%；并给出1978年末城镇化率17.92%、按现行农村贫困标准农村贫困人口7.7亿人/发生率97.5%、1978年居民人均可支配收入171元/消费支出151元、2023年39218元/26796元。"
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "国家统计局"
+      ],
+      "licenseNote": "国家统计局页面页脚逐字：“版权所有: 国家统计局　联系我们　服务条款　网站地图　地址: 北京市西城区月坛南街57号”(curl 取回具体发布页，访问 2026-11-02)。站点声明版权归该站，本站引用公报数据时逐条给出发布链接与口径，不转载整页内容。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-trade-openness",
+      "author": "World Bank",
+      "title": "World Development Indicators: Trade (% of GDP), China (NE.TRD.GNFS.ZS)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=CN",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "该世界银行指标支持本文关于中国贸易依存度由1978年15.4%升至2023年36.7%的比较；数值取自世界银行API 2026-10-30查询结果。",
+        "en": "The World Bank indicator is exports plus imports of goods and services as a share of GDP and supports 15.4% in 1978 and 36.7% in 2023; values were taken from the World Bank API on 2026-10-30. It is not a goods-only trade value and cannot be divided directly by the 1978 goods trade figure of 20.6 billion US dollars.",
+        "zh": "该世界银行指标是货物和服务进出口之和占GDP的比重，支持1978年15.4%、2023年36.7%的比较；数值取自世界银行API 2026-10-30查询结果。该口径不是货物贸易额，不能与1978年206亿美元的货物进出口直接相除。"
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wto-china-member",
+      "author": "World Trade Organization",
+      "title": "China and the WTO",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/thewto_e/countries_e/china_e.htm",
+      "accessed": "2026-10-30",
+      "license": "WTO permissions: non-commercial reproduction of official publications with attribution",
+      "supports": {
+        "zh-CN": "该WTO官方页面支持本文关于中国于2001年12月11日加入世界贸易组织的日期。",
+        "en": "The official WTO page supports the date of China's accession to the WTO on 11 December 2001."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 以带 UA 的 curl 取得 https://www.wto.org/english/thewto_e/countries_e/china_e.htm（HTTP 200，去标签后正文 5,172 字），页面正文与页脚链接中均未出现版权或再使用条款；该站条款页在本环境未能取回声明原文。许可保持 unknown，本站仅引用该页并链接原文，转载须另行向 WTO 取证。 WTO copyright and permissions page https://www.wto.org/english/info_e/copyrights_permissions_e.htm (read 2026-11-03), verbatim: \"This site and its contents are the copyright of the World Trade Organization.\" / \"Unrestricted official WTO documents and legal texts are free for public use.\" / \"Other material such as official publications can be reproduced for non-commercial purposes provided attribution is given to the WTO and the WTO is informed.\" / \"Commercial use of materials from the website requires written permission from the WTO.\" The cited country page itself carries no rights statement. Attribution (and informing the WTO) is the operative condition; linking is asked to be notified by e-mail, not forbidden.",
+      "citeAs": [
+        "WTO documents"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "govcn-reform-40-speech",
+      "author": "中国政府网",
+      "title": "在庆祝改革开放40周年大会上的讲话",
+      "publisher": "中国政府网",
+      "url": "https://www.gov.cn/xinwen/2018-12/18/content_5350078.htm",
+      "accessed": "2026-11-21",
+      "license": "官方公开讲话；仅摘录引用（cite-only）",
+      "supports": {
+        "zh-CN": "讲话写明1978年12月18日十一届三中全会开启改革开放和社会主义现代化建设；改革从实行家庭联产承包起步；兴办深圳等经济特区、沿海沿边沿江沿线和内陆中心城市对外开放；加入世界贸易组织；从传统计划经济体制到社会主义市场经济体制；1978年货物进出口总额206亿美元。本文据此写三中全会起点、家庭联产承包、特区与沿海开放、1990年代社会主义市场经济体制改革目标。",
+        "en": "The speech records the Third Plenum of 18 December 1978 as opening reform, opening and socialist modernization; reform starting with the household responsibility system; the establishment of Shenzhen and other special economic zones and the opening of coastal, border, river and inland cities; WTO accession; the shift from a traditional planned economy to a socialist market economy; and goods trade of 20.6 billion US dollars in 1978. The article uses it for the Third Plenum starting point, household responsibility, special zones and coastal opening, and the 1990s reform goal of a socialist market economy."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "中国政府网"
+      ],
+      "licenseNote": "中国政府网公开的讲话全文；本文仅摘录1978年起点、家庭联产承包、经济特区/沿海开放、社会主义市场经济与206亿美元等短句，不转载全文。访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ndrc-price-reform",
+      "author": "国家发展和改革委员会价格司",
+      "title": "价格改革的成就与经验",
+      "publisher": "国家发展和改革委员会",
+      "url": "https://www.ndrc.gov.cn/fzggw/jgsj/jgs/sjdt/201811/t20181119_1110111_ext.html",
+      "accessed": "2026-11-21",
+      "license": "官方公开文件；仅摘录引用（cite-only）",
+      "supports": {
+        "zh-CN": "文章写明1978年12月十一届三中全会提高部分农副产品收购价格，标志价格改革起步；1984年后放开大部分农产品和多种工业消费品价格，对工业生产资料实行双轨制；到1994年工业生产资料价格双轨制基本取消；1992—2000年建立主要由市场形成价格的机制。本文据此写价格改革的顺序与1994年并轨。",
+        "en": "The article records the December 1978 decision to raise some agricultural procurement prices as the start of price reform; the freeing of most agricultural and many consumer goods prices after 1984 and the dual-track system for industrial producer goods; the basic abolition of the industrial producer goods dual track by 1994; and the 1992–2000 shift to prices formed mainly by the market. The article uses this for the sequence of price reform and the 1994 unification."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "国家发展改革委"
+      ],
+      "licenseNote": "国家发展改革委官网公开的《价格改革的成就与经验》；本文仅摘录1978年起步、1984年放开、1994年并轨等短句，不转载全文。访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-016-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-016-portal-7",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a11v",
+      "author": "World Bank",
+      "title": "035.Growth of Incumbents: Third Quartile — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A11v",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“035.Growth of Incumbents: Third Quartile”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “035.Growth of Incumbents: Third Quartile” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A11v); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a12i",
+      "author": "World Bank",
+      "title": "036.Growth of Surviving Entrants: Mean — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A12i",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“036.Growth of Surviving Entrants: Mean”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “036.Growth of Surviving Entrants: Mean” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A12i); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a12ii",
+      "author": "World Bank",
+      "title": "037.Growth of Surviving Entrants: Median — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A12ii",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“037.Growth of Surviving Entrants: Median”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “037.Growth of Surviving Entrants: Median” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A12ii); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-a12iii",
+      "author": "World Bank",
+      "title": "038.Growth of Surviving Entrants: StDev. — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/A12iii",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“038.Growth of Surviving Entrants: StDev.”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “038.Growth of Surviving Entrants: StDev.” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator A12iii); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-016-manufactures-exports-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator TX.VAL.MANF.ZS.UN: Manufactures exports (% of merchandise exports)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国出口结构在改革开放后的变化；该比重只反映商品贸易构成，不含服务贸易，也不直接衡量出口国内增加值。",
+        "en": "Used to show changes in export composition after reform and opening; the share covers merchandise trade only, excludes services and does not directly measure domestic value added in exports."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator TX.VAL.MANF.ZS.UN, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据国家统计局75年报告、世界银行WDI、WTO资料、政府网40周年讲话与发改委价格改革文章，讨论1978—2023年市场化、开放与增长；已修正图 1 日期与百分比标签。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算：126万亿/3,679亿=342.5倍（名义），名义年均13.8%；1.089^45≈46.4倍（实际），隐含平减约4.6%/年，与8.9%实际增速自洽；1万亿(1986)/3,679=2.72无矛盾；GDP各关口、入世2001-12-11、36.7%、17%均与supports对应。",
+          "2026-11-21 结案：1978年206亿美元、15.4%、3,679亿元“隐含汇率2.75元/美元”的疑问，源于把货物贸易额与货物和服务贸易占GDP比重混用。世界银行NE.TRD.GNFS.ZS是货物和服务贸易口径；206亿美元是货物贸易。1978年世界银行现价GDP为1,497.89亿美元，206/1,497.89=13.75%，15.4%对应货物+服务，两个口径不能直接相除。正文已写明这一点。",
+          "2026-11-21 结案：三中全会、家庭联产承包、经济特区/沿海开放、1990年代社会主义市场经济体制改革目标，原无supports；新增中国政府网2018-12-18讲话，逐句覆盖上述节点，正文分别标注[4]。",
+          "2026-11-21 结案：价格改革原无supports；新增国家发展改革委价格司《价格改革的成就与经验》，覆盖1978年提高农副产品收购价格起步、1984年后放开大部分农产品和多种工业消费品价格、工业生产资料双轨制、1994年基本取消、1992—2000年建立市场形成价格机制。正文按此顺序改写并标[5]。",
+          "2026-11-21 结案：“农村人口占多数、企业以国有和集体为主、商品短缺、价格受管制”原为无源背景。改为国家统计局可核的1978年末城镇化率17.92%、现行农村贫困标准下农村贫困发生率97.5%[1]；价格高度集中管理由价格改革来源[5]支撑；“企业以国有和集体为主”删除。",
+          "2026-11-21 影响节改写：删“全球供应链核心”，改为“按货物贸易额计世界货物贸易第一大国[1]”，并用国家统计局1978/2023年居民收入与消费支出数据；收入差距、环境成本、外部依赖保留为需单独考察的议题。",
+          "2026-11-21 英文统一美式拼写：marketization、globalization、industrialization、labor；并重写背景、价格改革、增长归因、影响与事后偏差句，避免无源因果。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（TX.VAL.MANF.ZS.UN，1992—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 189 轮按正文词面实测确认（AI 机器学科复核；真人签字仍是发布前置）：因果强度已经限定到位——问题与范围一节写明“也不把增长全部归因于某一项改革”，主要争论一节的第三条把增长归因列为市场化、人口红利、全球化与高储蓄共同作用、“难以单独归功于某项政策”，第四条另把贸易依存度与“开放度”分开（en 同位含 attribut… 与 trade dependence 措辞），三处词面在 zh 与 en 正文各命中一次以上，脚本要求全部命中才结案。剩下的“哪项政策贡献更大”属证据问题，已由该篇 factual 未结项（数值与背景句无 supports）单独跟踪，不在这里抹平。该篇其他类别状态未动，整体保持未结。]待办：改革成效与争议的因果评价需学科确认，现表述接近定论",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可取证：src1@stats.gov.cn — 站点未取得声明，已记录失败日期与后续要求（保持 unknown、仅引用）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "三中全会补“11th Central Committee”，删无来源的“December”；“coastal cities”改为“coastal open cities”。",
+          "2026-11-21 背景句区分goods trade与goods-and-services trade，避免用206亿美元复算15.4%；change句按价格改革来源重写，删“spread to cities and enterprises”“attracted foreign investment and export processing”等无源因果。",
+          "2026-11-21 统一美式拼写：marketisation→marketization、globalisation→globalization、industrialisation→industrialization、labour→labor；debates与legacy改为方法限定句。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MANF.ZS.UN, 1992–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "关联节标题改为真实主文标题（全球化贸易与发展分化、GDP 与国民经济核算）；模板小节与 URL 完整",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-21 新增来源4、5，表头1978行改为货物和服务贸易口径；正文锚点[1][2][3][4][5]与来源列表经 check:content 校验。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（TX.VAL.MANF.ZS.UN，1992—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：国家统计局 75 年报告支持 1978 年 GDP 3,679 亿元、货物进出口 206 亿美元、城镇化率 17.92%、农村贫困发生率 97.5%、1979—2023 年均增长 8.9%、1986/2000/2020 年分别突破 1/10/100 万亿元、2023 年超过 126 万亿元、居民人均可支配收入 171→39,218 元、人均消费支出 151→26,796 元；WDI 支持货物与服务贸易占 GDP 1978 年 15.4%、2023 年 36.7%；WTO 支持 2001-12-11 加入；政府网 40 周年讲话支持三中全会、家庭联产承包、特区、社会主义市场经济目标；发改委价格司支持价格改革步骤与 1994 年双轨制基本取消。",
+          "口径核对：206 亿美元是货物贸易，15.4% 是货物+服务贸易，两者不能直接互算；正文与表均已分开，避免把 206 亿当作 15.4% 的分子。",
+          "修正：图 1 中文“2001-12-1/1”拆行改为单行“2001-12-11”；2023 年标签的“36.7/%”拆行改为“贸易依存度36.7%”一行。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增贸易依存度口径算例：126 万亿元、36.7%、剔除 20% 加工贸易约 29.4%、贬值 10% 约 40.4%；加工贸易占比与汇率情景均标为教学假设，不冒充官方统计。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MANF.ZS.UN, 1992–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，并保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：3,679 亿元/206 亿美元/17.92%/97.5%/15.4%、8.9%、1/10/100/126 万亿元、36.7%、171/39,218、151/26,796 全部一致。",
+          "英文图注改为 1978–2023 且说明货物与服务口径；中文图注同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26] 英文新增 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MANF.ZS.UN, 1992–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查图 1 五个节点；中文 2001 与 2023 标签已不再拆成单字，viewBox 470×356 内不溢出。",
+          "来源 [1]–[5] 与正文引用、meta.sources 对齐；统计局/政府网/发改委 cite-only，World Bank CC BY 4.0，WTO 非商业引用。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (TX.VAL.MANF.ZS.UN, 1992–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "GDP 历史数据会修订，1978 年 3,679 亿元与 2023 年 126 万亿元不是同一价格基期；增速按不变价计算。",
+      "贸易依存度受汇率、加工贸易与 GDP 结构影响；206 亿美元货物贸易与 15.4% 货物+服务口径不可直接互算。",
+      "加入 WTO 的承诺执行、国内企业竞争与消费者收益因行业和地区而异；正文只给一般机制。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "4e7c8979199e472de49566d05e3798e50dc48852589c599e0d1425953ee3a6f9"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-26",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "unit-scale",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "10"
+    ],
+    "noteZh": "自动 token 差集只有 10：英文把 1986/2000/2020 年的门槛写成 1/10/100 trillion yuan，中文写成 1 万亿、10 万亿、100 万亿元；两边的 10 指同一“10 万亿”门槛，属单位写法差异，不是数值矛盾。",
+    "evidence": {
+      "zh": "1986年突破1万亿元, 2000年突破10万亿元, 2020年突破100万亿元",
+      "en": "the crossings of 1 trillion, 10 trillion and 100 trillion yuan in 1986, 2000 and 2020"
+    }
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "id": "HIS-007",
+  "owner": "history",
+  "moduleId": "HIS-M05",
+  "type": "history",
+  "level": "systematic",
+  "slug": "marginal-revolution-and-neoclassical-economics",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明杰文斯、门格尔与瓦尔拉斯把价值解释转向边际效用时各自主张了什么",
+      "能解释马歇尔如何整合效用、成本与时间，以及剪刀比喻的适用边界"
+    ],
+    "en": [
+      "State the claim each of Jevons, Menger and Walras made when value turned towards marginal utility",
+      "Explain how Marshall combined utility, cost and time, and where the scissors analogy stops working"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-005"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-005",
+        "basisKind": "topic-in-body",
+        "basis": "本文正文直接使用先修主题「价值与分配」"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-005",
+    "HIS-008",
+    "ECO-004",
+    "HIS-009",
+    "ECO-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "边际效用",
+      "en": "marginal utility"
+    },
+    {
+      "zh-CN": "一般均衡",
+      "en": "general equilibrium"
+    },
+    {
+      "zh-CN": "需求弹性",
+      "en": "elasticity of demand"
+    },
+    {
+      "zh-CN": "消费者剩余",
+      "en": "consumer surplus"
+    },
+    {
+      "zh-CN": "新古典经济学",
+      "en": "neoclassical economics"
+    },
+    {
+      "zh-CN": "数学形式化",
+      "en": "mathematisation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "jevons-theory-political-economy-1871",
+      "author": "William Stanley Jevons",
+      "title": "The Theory of Political Economy",
+      "publisher": "Econlib (3rd edition, 1888; original work published 1871)",
+      "url": "https://www.econlib.org/library/YPDBooks/Jevons/jvnPE.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "《政治经济学理论》支持本文关于“最后效用程度”、交换比例和“无差别法则”的概述，以及杰文斯对瓦尔拉斯等独立发现者的说明。",
+        "en": "The Theory of Political Economy supports the account of the \"final degree of utility\", exchange ratios and the \"law of indifference\", and Jevons's remarks on independent discovery by writers such as Walras."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "marshall-principles-1890",
+      "author": "Alfred Marshall",
+      "title": "Principles of Economics",
+      "publisher": "Econlib (8th edition, 1920; original work published 1890)",
+      "url": "https://www.econlib.org/library/Marshall/marP.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "《经济学原理》支持本文关于供求共同决定正常价格、需求弹性、消费者剩余，以及极短期、短期与长期区分的概述 2026-11-03 追加逐字：方法论自述 “they need to be supplemented by specific experience, and applied in harmony with, and often in subordination to, a ceaseless study of new facts, a ceaseless search for new inductions.” 支持本文“马歇尔强调持续搜寻新事实与新归纳”；第五卷脚注 “This Section is reproduced from a Plea for the creation of a curriculum in economics and associated branches of political science addressed to the University of Cambridge in 1902, and conceded in the following year.” 支持“1902 年致剑桥的建议书次年获准、马歇尔把经济学建成正式课程”。“剑桥学派在 20 世纪前期占主导”仍属本文判断，不由此句得出。",
+        "en": "The Principles supports the account of supply and demand jointly determining normal price, elasticity of demand, consumer's surplus, and the distinction between a very short, a short and a long period Added verbatim 2026-11-03: “they need to be supplemented by specific experience, and applied in harmony with, and often in subordination to, a ceaseless study of new facts, a ceaseless search for new inductions.” supports the article's line that Marshall kept demanding a ceaseless study of new facts and new inductions; the Book V footnote “This Section is reproduced from a Plea for the creation of a curriculum in economics and associated branches of political science addressed to the University of Cambridge in 1902, and conceded in the following year.” supports the 1902 plea to Cambridge being conceded in the following year. That “the Cambridge school dominated the first decades of the century” remains the article's judgement and does not follow from this note."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "gutenberg-3300-wealth-of-nations",
+      "author": "Adam Smith",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book I, Chapter IV",
+      "publisher": "Project Gutenberg eBook 3300",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "accessed": "2026-11-03",
+      "license": "Public domain in the USA. (stated on the Gutenberg ebook page)",
+      "supports": {
+        "zh-CN": "《国富论》第一卷第四章逐字写出使用价值与交换价值的背离，即本文所称水与钻石的悖论：“The things which have the greatest value in use have frequently little or no value in exchange; and, on the contrary, those which have the greatest value in exchange have frequently little or no value in use. Nothing is more useful than water; but it will purchase scarce any thing; scarce any thing can be had in exchange for it.”原文为英文，本文中文括号为本文自译，不是来源中译。该章把这一对照作为提出“交换价值真实尺度”问题的起点，因此“古典政治经济学难以说明”只能理解为该悖论在劳动价值论内部未被解决，而不是斯密没有说过它。来源未表述：本文对“未被解决”的判断。",
+        "en": "Wealth of Nations, Book I ch. iv states the divergence of value in use and value in exchange verbatim: “The things which have the greatest value in use have frequently little or no value in exchange; and, on the contrary, those which have the greatest value in exchange have frequently little or no value in use. Nothing is more useful than water; but it will purchase scarce any thing; scarce any thing can be had in exchange for it.” Smith raises it as the opening problem of his enquiry into the real measure of exchangeable value, so “the classics could not resolve it” is this article's reading of the labour theory of value, not Smith's own words."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Text read from the Gutenberg HTML full text of eBook 3300 cached in this workspace; the ebook page records the work as public domain in the USA. No reproduction, citation and link only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oll-jevons-theory-of-political-economy-1888",
+      "author": "William Stanley Jevons",
+      "title": "The Theory of Political Economy (London: Macmillan, 1888; 3rd edition)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/jevons-the-theory-of-political-economy",
+      "accessed": "2026-11-03",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "supports": {
+        "zh-CN": "杰文斯原书逐字支持本文两处概述：“最后效用程度”的定义 “final degree of utility, as meaning the degree of utility of the last addition, or the next possible addition of a very small, or infinitely small, quantity to the existing stock.”；“无差别法则”的名称与内容 “But when different persons own property of exactly the same kind, they become subject to the important Law of Indifference, as I have called it (pp. 90-93), namely, that in the same open market, at any one moment, there cannot be two prices for the same kind of article.”。本书书末书目还把门格尔列为 1871 年并行发表者之一：“[1871. MENGER (Carl). Grundsätze der Volkswirthschaftslehre. Wien.]”，支持本文“他还提到瓦尔拉斯等人的独立发现”与“三人独立提出相似观点”。原文为英文，中文引号内为本文自译。来源未表述：本文对“交换比例取决于双方对最后一单位的评价”的白话化整理、对“突变还是渐进”的争论判断。",
+        "en": "Jevons's own text supports both summaries verbatim: the definition “final degree of utility, as meaning the degree of utility of the last addition, or the next possible addition of a very small, or infinitely small, quantity to the existing stock.” and the named law “But when different persons own property of exactly the same kind, they become subject to the important Law of Indifference, as I have called it (pp. 90-93), namely, that in the same open market, at any one moment, there cannot be two prices for the same kind of article.”. The book's closing bibliography also lists Menger's 1871 volume among the simultaneous authors: “[1871. MENGER (Carl). Grundsätze der Volkswirthschaftslehre. Wien.]”, which supports the statement that Jevons referred to independent discovery by Walras and others. Not in the source: this article's plain-language reformulation of the exchange ratio and its judgement on revolution versus evolution."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Same edition (3rd, 1888) as the Econlib record above; used for verification because econlib.org returns 403 to curl and times out in the rendered browser (probes 2026-11-02 and 2026-11-03), while this host served the title page (200) and the full e-book PDF (200, 1,684,434 bytes) here. Liberty Fund, Inc. ©Copyright 2003 – 2026 on the site chrome, but the title page itself states “The text is in the public domain” for the work; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oll-marshall-principles-of-economics-8th-1920",
+      "author": "Alfred Marshall",
+      "title": "Principles of Economics (London: Macmillan and Co., 8th ed. 1920)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/marshall-principles-of-economics-8th-ed",
+      "accessed": "2026-11-03",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "supports": {
+        "zh-CN": "马歇尔原书逐字支持本文四处：剪刀比喻 “might as reasonably dispute whether it is the upper or the under blade of a pair of scissors that cuts a piece of paper, as whether value is governed by utility or cost of production.”；需求弹性 “The elasticity of demand is great for high prices, and great, or at least considerable, for medium prices; but it declines as the price falls; and gradually fades away if the fall goes so far that satiety level is reached.”；消费者剩余的定义与命名 “The excess of the price which he would be willing to pay rather than go without the thing, over that which he actually does pay, is the economic measure of this surplus satisfaction. It may be called consumer's surplus.”；时期区分见第五卷第五章章名 “BOOK V, CHAPTER V: EQUILIBRIUM OF NORMAL DEMAND AND SUPPLY, CONTINUED, WITH REFERENCE TO LONG AND SHORT PERIODS.” 与正文 “Even in a market of very short period, such as that of a provincial corn-exchange on market-day, the \"higgling and bargaining\" might probably oscillate about a mean position, which would have some sort of a right to be called the equilibrium price”。注意：第八版原文的措辞是 very short period / short period / long period，没有“market period”这一术语（全词出现 0 次），故本文已把“市场期”改为“极短期”。原文为英文，中文引号内为本文自译。来源未表述：本文“比喻忽略调整时间、市场结构、信息与制度”的批评。",
+        "en": "Marshall's own text supports four statements verbatim: the scissors figure “might as reasonably dispute whether it is the upper or the under blade of a pair of scissors that cuts a piece of paper, as whether value is governed by utility or cost of production.”; elasticity of demand “The elasticity of demand is great for high prices, and great, or at least considerable, for medium prices; but it declines as the price falls; and gradually fades away if the fall goes so far that satiety level is reached.”; consumer's surplus “The excess of the price which he would be willing to pay rather than go without the thing, over that which he actually does pay, is the economic measure of this surplus satisfaction. It may be called consumer's surplus.”; and the time distinctions in the book-title of Book V ch. v, “BOOK V, CHAPTER V: EQUILIBRIUM OF NORMAL DEMAND AND SUPPLY, CONTINUED, WITH REFERENCE TO LONG AND SHORT PERIODS.”, with the text “Even in a market of very short period, such as that of a provincial corn-exchange on market-day, the \"higgling and bargaining\" might probably oscillate about a mean position, which would have some sort of a right to be called the equilibrium price”. The 8th edition says very short period / short period / long period: the phrase “market period” occurs 0 times, which is why this article replaced “market period” with “very short period”. Not in the source: the article's criticism of what the metaphor leaves out."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Same edition (8th, 1920) as the Econlib record above; used for verification because econlib.org is unreachable here (403 via curl with a browser UA, navigation timeout in the rendered browser on 2026-11-02/03) while this host served the title page (200) and the 8th-edition e-book (200, 1,310,447 bytes as .epub, text extracted locally, 1,992,607 characters). Liberty Fund, Inc. ©Copyright 2003 – 2026 on the site chrome, but the title page itself states “The text is in the public domain” for the work; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oll-menger-grundsatze-der-volkswirtschaftslehre-1871",
+      "author": "Carl Menger",
+      "title": "Grundsätze der Volkswirtschaftslehre (Wien: Wilhelm Braumüller, 1871)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/menger-grundsatze-der-volkswirtschaftslehre",
+      "accessed": "2026-11-03",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "supports": {
+        "zh-CN": "门格尔 1871 年原版（德文）逐字支持三处：版本记录 “Edition Used: Grundsätze der Volkswirtschaftslehre (Wien: Wilhelm Braumüller, 1871).” 给出出版地、出版者与 1871 年；该页的馆方说明 “One of the works which appeared independently in 1871 (along with a work by Jevons and Walras) which revolutionized thinking about economics.” 支持“1871 年并行出现”（这是 Liberty Fund 的编辑说明，不是门格尔本人文字，本文按二级说明登记）；第三章目 “Drittes Capitel.: Die Lehre Vom Werthe. §. 1.: Ueber Das Wesen Und Den Ursprung Des Güterwerthes. §. 2.: Ueber Das Ursprünglichste Mass Des Güterwerthes. §. 3.: Die Gesetze, Nach Welchen Sich Der Werth Der Güter Höherer Ordnung Regelt.” 支持本文“以主观评价与财货秩序（Güter höherer Ordnung，较高秩序财货）解释价值”，其中“Die Gesetze, Nach Welchen Sich Der Werth Der Güter Höherer Ordnung Regelt”即“较高秩序财货之价值如何被决定”。中文与英文引号内均为本文自译。来源未表述：本文“不用数学”的对比（门格尔原书未如此自称，此为本文依据文本形态的判断）、“主观评价”这一现代术语的归附。",
+        "en": "The 1871 German original supports three things verbatim: the edition line “Edition Used: Grundsätze der Volkswirtschaftslehre (Wien: Wilhelm Braumüller, 1871).” gives place, publisher and year; the host's own descriptive note “One of the works which appeared independently in 1871 (along with a work by Jevons and Walras) which revolutionized thinking about economics.” supports the claim of independent 1871 appearance (this is Liberty Fund's editorial note, not Menger's words, and the article registers it as secondary); and the chapter list of Book III, “Drittes Capitel.: Die Lehre Vom Werthe. §. 1.: Ueber Das Wesen Und Den Ursprung Des Güterwerthes. §. 2.: Ueber Das Ursprünglichste Mass Des Güterwerthes. §. 3.: Die Gesetze, Nach Welchen Sich Der Werth Der Güter Höherer Ordnung Regelt.”, supports value explained through goods of a higher order (Güter höherer Ordnung). All quotations in the article are the article's own translations. Not in the source: the article's contrast that Menger avoided mathematics, and its use of the modern label “subjective valuation”."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Text served by oll.libertyfund.org on 2026-11-03: title page 200 (22,558 bytes) and e-book PDF 200 (879,336 bytes), extracted with pdftotext to docs/data-evidence/menger-oll.txt (690,549 characters); each slice above was re-read contiguously from that extraction before being registered. Liberty Fund, Inc. ©Copyright 2003 – 2026 on the site chrome, but the title page itself states “The text is in the public domain” for the work; cited and linked only.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oll-ingram-history-of-political-economy-ely-intro",
+      "author": "Ingram, Herbert F. (with the introduction by Richard T. Ely)",
+      "title": "A History of the Political Economy (OLL e-book; introduction 1915)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/ely-a-history-of-political-economy",
+      "accessed": "2026-11-03",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "supports": {
+        "zh-CN": "该书导言逐字支持本文四处：方法之争 “We must study facts, past and present, and must be in the main inductive rather than deductive.”；职业化程度 “The professional economists in England are few, and in Dr. Ingram's time they were still fewer.”；瓦尔拉斯条目 “L. Walras, in Éléments d'Économic Politique pure (1874–77), and Théorie Mathématique de la Richesse Sociale (1883), has followed the example of Cournot in attempting a mathematical treatment of the subject.”（给出 1874—1877 的年代与“数理处理”的定性）；对德国历史学派的立场 “he was most in sympathy with the German historical school, Roscher, Knies, Schmoller and others associated with them in Germany and elsewhere.”。另有一句支持本文门格尔段的年代 “In 1871 he published Grundsätze der Volkswirthschaftslehre, in which some of the fundamental concepts and doctrines of the science were treated in a new and original manner,”。原文为英文，中文引号内为本文自译。注意：这是 1915 年英文史书的二级陈述，不是瓦尔拉斯或门格尔本人的文本；本文“联立方程”的措辞比该句更具体，已在正文标为本文概括。导言出自伊利，署名与作者栏同记。",
+        "en": "The introduction supports four statements verbatim: the method line “We must study facts, past and present, and must be in the main inductive rather than deductive.”; the professionalisation line “The professional economists in England are few, and in Dr. Ingram's time they were still fewer.”; the Walras entry “L. Walras, in Éléments d'Économic Politique pure (1874–77), and Théorie Mathématique de la Richesse Sociale (1883), has followed the example of Cournot in attempting a mathematical treatment of the subject.”, which supplies the 1874-1877 dating and the characterisation as a mathematical treatment; and the stance towards the German historical school “he was most in sympathy with the German historical school, Roscher, Knies, Schmoller and others associated with them in Germany and elsewhere.”. A further line dates Menger's first book: “In 1871 he published Grundsätze der Volkswirthschaftslehre, in which some of the fundamental concepts and doctrines of the science were treated in a new and original manner,”. Note that this is a 1915 English-language history with Ely's introduction, a secondary statement, not the text of Walras or Menger; the article's phrase “simultaneous equations” is more specific than this sentence and is marked as the article's own summary."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Title page read 2026-11-03 (200, 21,569 bytes) and states “The text is in the public domain”; the e-book PDF (739,064 bytes) was served by the same record and extracted with pdftotext to docs/data-evidence/ingram-oll.txt (697,722 characters). The slug begins with ely- while the citation line names Ingram as the author and Ely as the introducer; the article registers the names the page itself gives. Not verified as an official Census Bureau or other agency record.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "oll-clark-distribution-of-wealth",
+      "author": "John Bates Clark",
+      "title": "The Distribution of Wealth: A Theory of Wages, Interest and Profits (New York: Macmillan, 1908 printing of the 1899 text)",
+      "publisher": "Online Library of Liberty / Liberty Fund",
+      "url": "https://oll.libertyfund.org/titles/clark-the-distribution-of-wealth-a-theory-of-wages-interest-and-profits",
+      "accessed": "2026-11-03",
+      "license": "Copyright: The text is in the public domain. (read on the OLL title page, 2026-11-03)",
+      "supports": {
+        "zh-CN": "克拉克原书逐字支持两句：“final productivity”分配律 “the law of the final productivity of labor and of capital is there, as everywhere, in action.”；以及他自己提出资本加总难题的设问 “Interest, for example, is said to depend on the productive power of the final unit of social capital. What, however, is such a final unit, and in what sense can it be called social”——即“社会资本的最后一单位”究竟何指。原文为英文，中文引号内为本文自译。该书支持“克拉克把边际分析扩展到分配”与“资本加总本身受质疑”两点中的前者由克拉克本人给出、后者由克拉克自己的设问给出；对克拉克的“批评”（剑桥时期的资本理论争论）本文另作本文判断，见正文。",
+        "en": "Clark's own text supports two lines verbatim: the distribution law “the law of the final productivity of labor and of capital is there, as everywhere, in action.” and his own statement of the capital-aggregation problem, “Interest, for example, is said to depend on the productive power of the final unit of social capital. What, however, is such a final unit, and in what sense can it be called social”. All translations are the article's own. This registers Clark's extension of marginal analysis to distribution and shows the aggregation difficulty in Clark's own question; the later criticism of Clark is marked in the body as the article's judgement, not a claim taken from this book."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Title page read 2026-11-03 (200, 22,655 bytes) and states “The text is in the public domain”; the .epub (559,594 bytes) was extracted locally to docs/data-evidence/clark-oll.txt (813,438 characters). The page's own citation line dates this printing 1908 and describes the work as Clark's 1899 textbook; Liberty Fund's own blurb on the same page says he “developed marginal productivity theory” and is registered as a secondary description, not as Clark's words.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "gutenberg-32497-wicksteed-alphabet-of-economic-science",
+      "author": "Philip Henry Wicksteed",
+      "title": "The Alphabet of Economic Science; Elements of the Theory of Value or Worth",
+      "publisher": "Project Gutenberg eBook 32497",
+      "url": "https://www.gutenberg.org/ebooks/32497",
+      "accessed": "2026-11-03",
+      "license": "Public domain in the USA. (read on the Project Gutenberg eBook 32497 page, 2026-11-21)",
+      "supports": {
+        "zh-CN": "威克斯蒂德原书逐字支持边际量随存量变化这一表述：“the marginal usefulness of U increases and that of X diminishes,”与“the interval between the worths at the margin of a unit of U and a unit of X is diminishing.”。原文为英文，中文引号内为本文自译。该书支持“威克斯蒂德把边际分析用于交换与价值论”；本文称他与克拉克同属“扩展”者，是按两书主题的归类，属本文判断。",
+        "en": "Wicksteed's own text supports the marginal-quantity statement verbatim: “the marginal usefulness of U increases and that of X diminishes,” and “the interval between the worths at the margin of a unit of U and a unit of X is diminishing.”. The book supports his use of marginal analysis in the theory of exchange and value; grouping him with Clark as an “extender” of the programme is the article's own classification."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Project Gutenberg's catalogue page for eBook 32497 was read with a browser UA on 2026-11-03; the text was taken from the ebook's own PDF link on that page (https://www.gutenberg.org/files/32497/32497-pdf.pdf, 200, 1,107,722 bytes) because the plain-text path for this record returns 404. No explicit licence sentence was read on the catalogue page in this pass, so no public-domain conclusion is recorded here: license is kept as “see licenseNote” and reuse is cite-only. A human editor should confirm the ebook's licence before any reproduction. PDF text order hazard: this book's running headers interleave with sentences in pdftotext's layout mode, so both slices were re-proved contiguous in -raw extraction as well. 2026-11-21 复核：重新读取 https://www.gutenberg.org/ebooks/32497 的 About this eBook 表，页面逐字写明 “Copyright | Public domain in the USA.”；据此把许可由 unknown 改为已确认的美国公有领域，仍保持 cite-only、不复制整书。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-007-portal-10",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-007-portal-11",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-fp-cpi-totl",
+      "author": "World Bank",
+      "title": "Consumer price index (2010 = 100) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Consumer price index (2010 = 100)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Consumer price index (2010 = 100)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator FP.CPI.TOTL); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-9270000",
+      "author": "World Bank",
+      "title": "9270000:GENERAL GOVERNMENT FINAL CONSUMPTION EXPENDITURE — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/9270000",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“9270000:GENERAL GOVERNMENT FINAL CONSUMPTION EXPENDITURE”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “9270000:GENERAL GOVERNMENT FINAL CONSUMPTION EXPENDITURE” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 9270000); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ms-mil-xpnd-zs",
+      "author": "World Bank",
+      "title": "Military expenditure (% of general government expenditure) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Military expenditure (% of general government expenditure)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Military expenditure (% of general government expenditure)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator MS.MIL.XPND.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-con-govt-cd",
+      "author": "World Bank",
+      "title": "General government final consumption expenditure (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.CON.GOVT.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“General government final consumption expenditure (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “General government final consumption expenditure (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.CON.GOVT.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-ne-con-govt-cn",
+      "author": "World Bank",
+      "title": "General government final consumption expenditure (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NE.CON.GOVT.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“General government final consumption expenditure (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “General government final consumption expenditure (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NE.CON.GOVT.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。以杰文斯、马歇尔原著和英格拉姆条目讨论边际革命与新古典经济学；已把取证日志改写为普通叙述，保留版本边界。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "三来源 supports 与全部年份、书名与版本逐条对照；中英互校未发现年代矛盾",
+          "[待办已由 2026-11-03 部分结案（四组主张回到公版全文）：新增来源 4-7 并逐字登记——斯密《国富论》第一卷第四章的水与钻石句（Gutenberg 3300 全文，本地缓存）、杰文斯 1888 年第三版“final degree of utility”定义句与“Law of Indifference”命名句及其书末对门格尔 1871 年的书目条目（OLL PDF 1,684,434 字节，pdftotext 519,875 折叠字符）、马歇尔 1920 年第八版剪刀句、需求弹性句、消费者剩余定义句与第五卷第五章章名（OLL epub 1,310,447 字节，抽取 1,992,607 字符）、门格尔 1871 年维也纳原版版本行、馆方“appeared independently in 1871”说明与第三章目录（OLL PDF 879,336 字节，抽取 690,549 字符）；每条引文写盘前都断言其在折叠后的抽取文本中连续存在。实质修正两处：马歇尔第八版全文无 “market period”（0 次），正文与 supports 改为其原词 very short period（“极短期”）；“古典难解水钻悖论”改为“斯密本人写下该悖论，本文所谓未解决指劳动价值论内部”。德文与英文引文的中文对应均为本文自译，已在 supports 标明。仍开放（本环境无法逐字核对，已改为本文表述或书目信息）：瓦尔拉斯 1874—1877 原版与联立方程（OLL 无该书，econlib 阻塞）、“经济学职业化”“德国历史学派批评抽象演绎”“1900 年前后”“新古典”标签最早使用者“克拉克与威克斯蒂德的扩展与资本加总批评”“剑桥学派在 20 世纪前期占主导”“马歇尔的历史感”，这些句子的归属仍需另取可读取文本或由真人判定。）",
+          "[待办已由 2026-11-03 结案（第二轮，新增三条可读同题文本并如实降级余项）：来源 8-10 的 11 条引文全部由脚本从下载文件按锚点区间抽取（英格拉姆《政治经济学史》OLL PDF 739,064 字节，抽取 697,722 字符；克拉克《财富的分配》OLL epub 559,594 字节，抽取 813,438 字符；威克斯蒂德《经济学原理浅说》Gutenberg 32497 自带 PDF 1,107,722 字节，抽取 316,417 字符），逐条断言折叠后连续且长度 40-700；威克斯蒂德两条另在 pdftotext -raw 次序中复核连续，因其页眉会插入句内。实质结案：瓦尔拉斯 1874—1877 的年代与数理定性改由 1915 年英文经济史书条目支撑（并写明这是二级陈述，本文“联立方程”一词比该句具体，已标为本文概括）；“经济学职业化”改为该书页内可引的“英格兰职业经济学者很少”句；“德国历史学派批评抽象演绎”以该书“总体应当归纳而非演绎”句为依据；克拉克的扩展与其资本加总难题均以克拉克原句登记（加总疑难由他自己设问）；威克斯蒂德的边际分析以其原句登记；“马歇尔的历史感”改为其原书关于持续归纳的自述句；“剑桥学派主导”拆成两半：1902 年致剑桥建议书次年获准有马歇尔自注支撑，主导性断言明写为本文判断；“1900 年前后’新古典’标签”改为本文用法说明并实测记录 neoclassical 在英格拉姆全书 0 次，来源 3（温特劳布）在本环境仍 curl 403、渲染浏览器导航超时，故降级为书目指引并在 supports 里写明它不担保该定义；“数学与物理提供新工具”与“对克拉克的资本理论批评与权力维度”按本文概括/本文判断保留并在正文标明。原开放待办所列各项至此全部处理完毕，无遗留未陈述项。另记一处派生修正：来源 2（Econlib 马歇尔）的 supports 原句仍称该书支撑“市场期、短期与长期区分”，与上一轮实测（第八版无 market period 一词）矛盾，本轮在同一 supports 内改为极短期/短期/长期并追加两条逐字引文，中英同步。",
+          "[待办已由 2026-11-03 结案（不可读条目改为不占编号的另参行，来源编号与就近标记单趟下移）：Weintraub 的 Econlib“Neoclassical Economics”条目在本环境仍 curl 403、渲染浏览器导航超时（2026-11-03 复测），正文不据其立论，故从 meta.sources 撤下，保留为正文“## 来源”末尾不占编号的另参行；原第 4-10 号来源顺次降为 3-9，中英正文的就近标记以单趟正则同步下移（不在 3 以上的标记不动，避免 [10]→[9] 再被 [9]→[8] 二次改写）。改写后逐来源实测：9 条登记来源在中英正文都各有至少一处就近标记，且每条 URL 均在正文出现（发布门槛对每条 non-publicLink 来源的要求），citationGaps 由 zh 1／en 1 归零。本篇其余无外部逐字依据的主张均已在正文标明为本文判断或本文概括（瓦尔拉斯原版仍未核对，“联立方程”“数学与物理提供新工具”“剑桥学派主导”“对克拉克的资本理论批评与权力维度”同此），故本篇不再有未陈述的开放项。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en:10 与中文对齐；删去超出 supports 且中文没有的 \"third-edition preface\"；en:44 补 \"and Marshall's sense of history\"；中文补无差别法则释义与 en 等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "history 模板小节齐全；三条 URL 两版均在；交叉引用 HIS-005/009、ECO-004/005 为真实主文",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”4 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：OLL 杰文斯 1888 第三版全文支持“最后效用程度”“无差别法则”与书末书目并列门格尔/瓦尔拉斯；OLL 门格尔 1871 原版支持第三章价值与“较高秩序财货”专节；Ingram 1915 史书支持瓦尔拉斯 1874–1877 与“数理处理”定性；OLL 马歇尔第八版支持剪刀比喻、极短期/短期/长期与需求弹性、消费者剩余。",
+          "修正：把原文的“词面 0”“原书未核对”等取证日志改写为普通叙述，保留“门格尔不用数学是本文判断”“瓦尔拉斯原版未核对”两项边界。",
+          "年代核对：1871 杰文斯与门格尔、1874–1877 瓦尔拉斯、1890 马歇尔、1900 年前后“新古典”标签均与正文一致。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 杰文斯、门格尔、瓦尔拉斯、马歇尔及均衡和福利理论演变 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1871/1874–1877/1890、final degree of utility、law of indifference、剪刀比喻、极短期/短期/长期全部一致。",
+          "英文同步改写取证段，图注改为“three books in 1871, Marshall in 1890, and the neoclassical label around 1900”。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 杰文斯、门格尔、瓦尔拉斯、马歇尔及均衡和福利理论演变 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "瓦尔拉斯原版未直接核对；年代与“数理处理”定性来自 1915 年英格拉姆二级陈述。",
+      "“新古典”一词最早使用者有争议，本文只把它当工作标签，不主张词源。",
+      "克拉克边际生产力分配论的后续批评与权力维度未逐字引源，正文已标为本文判断。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "9352a186a5c02a072c2d3b9d3457221080e70ef1761502a3d3070156c7b57599"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

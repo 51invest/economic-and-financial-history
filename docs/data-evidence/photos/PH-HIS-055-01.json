@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-055-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Lowell,_Massachusetts.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Lowell%2C_Massachusetts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Lowell, Massachusetts.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Quintin Soloviev",
+  "credit": "Own work",
+  "dateCreated": "2026-04-11 10:39:26",
+  "description": "Aerial view of downtown Lowell, Massachusetts (pop. 115,554). In the 1800's the city became known as the cradle of the American Industrial Revolution because of its textile mills and factories.",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 4.0\"; UsageTerms = \"Creative Commons Attribution 4.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "47afca7fad8145650a7eba48fa804d869c87370e2ca7e011c17968ca60dfb470"
+}

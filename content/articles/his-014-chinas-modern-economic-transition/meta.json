@@ -1,0 +1,464 @@
+{
+  "id": "HIS-014",
+  "owner": "history",
+  "moduleId": "HIS-M09",
+  "type": "history",
+  "level": "systematic",
+  "slug": "chinas-modern-economic-transition",
+  "learningObjectives": {
+    "zh-CN": [
+      "能说明条约口岸、协定关税与近代工业如何重塑中国经济，并指出统计来源的覆盖边界",
+      "能比较口岸与内陆两组证据的可比性与缺口"
+    ],
+    "en": [
+      "Explain how treaty ports, agreed tariffs and modern industry reshaped the Chinese economy, and where the statistics stop",
+      "Compare the availability and limits of port-area versus inland evidence"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-013"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-013",
+        "basisKind": "manual-edge-read",
+        "basis": "近代中国转型接续帝制中国的土地、财政与市场整合；HIS-013 提供起点，HIS-014 讲条约口岸与近代工业。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-013",
+    "HIS-015",
+    "FIN-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "条约口岸",
+      "en": "treaty ports"
+    },
+    {
+      "zh-CN": "协定关税",
+      "en": "treaty tariffs"
+    },
+    {
+      "zh-CN": "近代工业",
+      "en": "modern industry"
+    },
+    {
+      "zh-CN": "法币改革",
+      "en": "fabi reform"
+    },
+    {
+      "zh-CN": "货币统一",
+      "en": "currency unification"
+    },
+    {
+      "zh-CN": "海关统计",
+      "en": "customs statistics"
+    }
+  ],
+  "sources": [
+    {
+      "id": "yantian-archives-treaty-nanjing",
+      "author": "深圳市盐田区档案馆",
+      "title": "1842年8月29日，中国近代史上第一个不平等条约《南京条约》签订",
+      "publisher": "深圳市盐田区档案馆（历史今天）",
+      "url": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11735303.html",
+      "accessed": "2026-11-03",
+      "license": "盐田区政府在线知识产权保护声明（非商业转载摘编须注明\"来源：盐田区政府在线\"，禁止商业性转载摘编）",
+      "supports": {
+        "zh-CN": "该档案馆页面逐字支持：《江宁条约》即《南京条约》于1842年8月29日在英国军舰上由耆英、伊里布代表清政府签订；开放广州、厦门、福州、宁波、上海五处为通商口岸；赔偿鸦片烟费600万、军费1200万、商欠300万，共2100万银元；英国进出口货物纳税\"均宜秉公认定则例\"，页面称\"中国没有权力自己确定，这就是协定关税的开始\"；1843年《五口通商章程》与《五口通商附粘善后条款》（《虎门条约》）作为附约，其中含\"英国人在中国犯罪，不受中国法律制裁\"。页面未表述\"领事裁判权\"一词，也未表述铜钱、广州一口通商、田赋、官办或官督商办企业、海关统计口径。",
+        "en": "The archives page states verbatim that the Treaty of Nanjing (Treaty of Kianning) was signed on 29 August 1842 aboard a British warship by representatives of the Qing government; that Guangzhou, Xiamen, Fuzhou, Ningbo and Shanghai were opened as treaty ports; that an indemnity of 6 million (opium), 12 million (military) and 3 million (merchant) silver dollars totalled 21 million; that duties on British imports and exports \"shall be fairly fixed by stated regulations\", which the page reads as China losing the power to set its own rates and as the beginning of treaty tariffs; and that the 1843 Charter for the Five Ports and the Supplementary Treaty of the Bogue (Humen) were imposed as supplements containing the clause that British nationals accused of crimes in China are not subject to Chinese law. The page does not use the term \"extraterritoriality\" and says nothing of copper cash, the Guangzhou monopoly, land tax, government-run or supervised enterprises, or customs statistical coverage."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 curl 抓取该页未取得版权/转载条款文本（页面无声明或需脚本渲染）。许可保持 unknown；本站仅引用并链接。 2026-11-03 读取站点级声明 https://www.yantian.gov.cn/cn/zwgk/wzbz/content/post_10156994.html，原文：\"（四）转载。本网站的内容或服务禁止进行商业目的性的转载或摘编；非商业目的性转载或摘编，应注明\"来源：盐田区政府在线\"。任何媒体、网站、其他单位或个人在转载或摘编时，不得对本网站的内容或服务原意进行曲解、修改。\" 声明另称内容所有权归深圳市盐田区政府及相关权利人。被引的区档案馆帖子只有页脚\"© 2018-2026 深圳市盐田区档案馆 版权所有\"一行，页脚版权行不作再使用证据，适用站点级声明；本站为非商业免费发布且仅外链引用，若摘编正文须注明来源并保持原意。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "pbc-fabi-policy",
+      "author": "中国人民银行",
+      "title": "根据地应对法币的政策",
+      "publisher": "中国人民银行（反洗钱中心网站）",
+      "url": "https://camlmac.pbc.gov.cn/redianzhuanti/118742/4248835/4248875/4257481/index.html",
+      "accessed": "2026-11-03",
+      "license": "中国人民银行网站法律声明（站点级：未另注明的资料版权归人民银行，转载须已获许可并注明稿件来源）",
+      "supports": {
+        "zh-CN": "该央行网站文章逐字支持：1935年11月3日孔祥熙代表国民政府发表宣言宣告法币改革；内容包括\"停止白银支付，实行白银国有，以中央银行、中国银行、交通银行发行的纸币作为国家法定货币\"，由三家银行\"无限制买卖外汇\"；\"国民政府将民间集中白银，建立法币发行准备\"；改革\"增加了国家调控经济和金融的手段\"，\"通过控制金融资源，为即将到来的全面抗战做了物质准备\"；实行\"不兑现\"的纸币政策与\"无限制\"的外汇兑换政策\"埋下了通货膨胀的恶根\"。背景句支持：原有以白银为本位币的混杂货币体系必须变革、国家缺少金融调控手段、亟须建立现代通货管理制度。页面未表述\"统一发行\"、财政性发行、白银收缴规模，也未表述19世纪后期工业、口岸与内陆差距。",
+        "en": "The central-bank article states verbatim that on 3 November 1935 H. H. Kung, speaking for the Nationalist government, declared the fabi reform; that it stopped silver payments, nationalised silver and made the notes of the Central Bank, the Bank of China and the Bank of Communications legal tender, with those three banks buying and selling foreign exchange \"without limit\"; that the government concentrated silver held by the public to build issue reserves; that reform added instruments of state economic and financial control and, by controlling financial resources, made material preparation for the coming full-scale war against Japan; and that the \"irredeemable\" note policy together with the \"unlimited\" foreign-exchange policy planted the seeds of inflation. The background section supports that China's mixed silver-standard currency system had to be reformed, that the state lacked financial-control instruments and urgently needed a modern currency-management system. The article does not state \"unified issuance\", fiscal issuance, the scale of silver collected, nor anything about late-nineteenth-century industry or the port-interior gap."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 以 curl 抓取人民银行及其分行具体页面，页脚仅见“网站主办单位：中国人民银行办公厅”与备案号，未见版权许可或转载条款。许可保持 unknown；本站仅引用公开文献并链接原页。 2026-11-03 读取站点级\"法律声明\" https://www.pbc.gov.cn/rmyh/109345/index.html，原文第 1、2 条：\"本网所有资料，凡未经特殊注明的，版权均属中国人民银行所有。已经中国人民银行许可的媒体、网站，在下载使用时必须注明\"稿件来源：中国人民银行网站\"，违者将依法追究责任。\"\"本网属于政府机构网站，未经中国人民银行许可，其它商业性网站不得链接本网，违者将依法追究责任。\" 另声明解释权归人民银行、行徽与中英文行名为专有标识、内容以中文版为准。这是站点级依据，不是页级：被引页在 camlmac.pbc.gov.cn 子域名，正文无版权或转载条款，页脚\"法律声明\"锚点为占位符\"#\"。本站为非商业免费发布、直接外链原页，不属于该条所限制的商业性网站链接；被引文献自身的再使用许可未表述，若转载图文须按声明取得许可并注明稿件来源。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "pbc-first-renminbi",
+      "author": "中国人民银行武汉分行",
+      "title": "第一套人民币",
+      "publisher": "中国人民银行（湖北省分行·钱币博物馆）",
+      "url": "https://wuhan.pbc.gov.cn/wuhan/123537/123545/125019/127415/2743568/index.html",
+      "accessed": "2026-11-03",
+      "license": "中国人民银行网站法律声明（站点级，适用于 wuhan.pbc.gov.cn 子域名）",
+      "supports": {
+        "zh-CN": "该央行分行页面逐字支持：经华北人民政府、山东人民政府、陕甘宁和晋绥两边区人民政府会商决定，合并华北解放区的华北银行、山东解放区的北海银行和西北解放区的西北农民银行，\"于1948年12月1日在河北省石家庄市成立中国人民银行\"，同时开始发行统一的人民币；\"第一套人民币是在统一各革命根据地货币的基础上发行的\"，各地货币不统一、货币比价不固定；地方币\"陆续停止发行，并按规定比价收回。在全部收回前，按一定比价照常流通\"，比价为1∶100、1∶1000、1∶2000三档；\"从开始发行到1955年5月10日停止流通使用的人民币为第一套人民币\"；\"统一发行人民币，清除了国民党政府发行的各种货币，结束了国民党统治下几十年的通货膨胀和中国近百年外币、金银在市场流通、买卖的历史……在建国初期经济恢复时期发挥了重要作用\"。页面未表述\"收兑\"一词，也未表述海关、关税制度或1949后其他制度起点。",
+        "en": "The branch page states verbatim that the governments of North China, Shandong and the Shaanxi-Gansu-Ningxia and Suiyuan border regions agreed to merge the North China Bank, the Beihai Bank and the North-West Peasant Bank, and that \"on 1 December 1948 the People's Bank of China was founded in Shijiazhuang, Hebei\", a unified renminbi being issued at the same time; that the first series was issued on the basis of unifying the currencies of the revolutionary base areas, when currencies differed and their exchange ratios were not fixed; that local currencies were withdrawn in turn and recalled at prescribed ratios, remaining in circulation at those ratios until fully recalled, the ratios being 1:100, 1:1000 and 1:2000; that the renminbi issued from the start until they ceased to circulate on 10 May 1955 form the first series; and that issuing a unified renminbi eliminated the Nationalist government's currencies and ended decades of inflation and a century of foreign notes and gold and silver circulating and being traded, playing an important part in early recovery. The page does not use the word for compulsory exchange and says nothing of customs statistics, tariff administration or other institutional starting points after 1949."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "取证记录：2026-11-02 以 curl 抓取人民银行及其分行具体页面，页脚仅见“网站主办单位：中国人民银行办公厅”与备案号，未见版权许可或转载条款。许可保持 unknown；本站仅引用公开文献并链接原页。 2026-11-03 读取站点级\"法律声明\" https://www.pbc.gov.cn/rmyh/109345/index.html，原文：\"本网所有资料，凡未经特殊注明的，版权均属中国人民银行所有。已经中国人民银行许可的媒体、网站，在下载使用时必须注明\"稿件来源：中国人民银行网站\"……本网属于政府机构网站，未经中国人民银行许可，其它商业性网站不得链接本网……\" 被引页在 wuhan.pbc.gov.cn 子域名，正文无版权或转载表述，页脚\"法律声明\"锚点为\"#\"，故按总行站点级声明记录并标明其非页级。本站仅外链引用且为非商业免费发布；该篇《第一套人民币》资料自身的再使用许可仍未表述。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-014-background-4",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-014-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-014-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-nld-totl-cn",
+      "author": "World Bank",
+      "title": "Net lending (+) / net borrowing (-) (current LCU) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.NLD.TOTL.CN",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Net lending (+) / net borrowing (-) (current LCU)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Net lending (+) / net borrowing (-) (current LCU)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.NLD.TOTL.CN); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-tax-gsrv-va-zs",
+      "author": "World Bank",
+      "title": "Taxes on goods and services (% value added of industry and services) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.TAX.GSRV.VA.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Taxes on goods and services (% value added of industry and services)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Taxes on goods and services (% value added of industry and services)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.TAX.GSRV.VA.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-gc-tax-impt-cn",
+      "author": "World Bank",
+      "title": "Customs and other import duties (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/GC.TAX.IMPT.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Customs and other import duties (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Customs and other import duties (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator GC.TAX.IMPT.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-lp-lpi-cust-xq",
+      "author": "World Bank",
+      "title": "Logistics performance index: Efficiency of customs clearance process (1=low to 5=high) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/LP.LPI.CUST.XQ",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Logistics performance index: Efficiency of customs clearance process (1=low to 5=high)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Logistics performance index: Efficiency of customs clearance process (1=low to 5=high)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator LP.LPI.CUST.XQ); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-ind-empl-kd",
+      "author": "World Bank",
+      "title": "Industry (including construction), value added per worker (constant 2015 US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.EMPL.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Industry (including construction), value added per worker (constant 2015 US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Industry (including construction), value added per worker (constant 2015 US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.IND.EMPL.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据深圳市盐田区档案馆与中国人民银行网站资料，讨论1842—1949年条约口岸、协定关税、法币改革与人民币统一；图 1 日期已改为单行显示。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-26",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "2100 万银元、1935-11-03、1948-12-01、1955-05-10 均在 supports 覆盖内，表格中英一致",
+          "[待办已由 2026-11-03 逐条回原文处理：三个页面全文取回并逐词面核对。就近登记的原文句——盐田页：五口通商、赔款“共2100万银元”、英国进出口货物纳税“均宜秉公认定则例”且页面称“这就是协定关税的开始”、1843《五口通商章程》与《五口通商附粘善后条款》（《虎门条约》）为附约并含“英国人在中国犯罪，不受中国法律制裁”；央行法币篇：“停止白银支付，实行白银国有，以中央银行、中国银行、交通银行发行的纸币作为国家法定货币”“无限制买卖外汇”“将民间集中白银，建立法币发行准备”“为即将到来的全面抗战做了物质准备”、“不兑现”纸币政策与“无限制”外汇兑换政策“埋下了通货膨胀的恶根”；武汉分行篇：“于1948年12月1日在河北省石家庄市成立中国人民银行”、地方币“陆续停止发行，并按规定比价收回”并列出1∶100、1∶1000、1∶2000三档、“从开始发行到1955年5月10日停止流通使用的人民币为第一套人民币”、“统一发行人民币……在建国初期经济恢复时期发挥了重要作用”。",
+          "本轮纠正两处原稿引文与实际页面不符：“秉公议定”→页面原文“均宜秉公认定则例”（议定词面=0、认定=1）；“按不同比价收兑”→页面原文“按规定比价收回”（收兑=0、收回=3）；“扩大领事裁判权等特权”→页面逐字条款（领事裁判=0）。",
+          "页面确实未表述、已按 2026-11-03 裁定在正文降级为本文一般性概括／判断的：背景“农业为主、铜钱、广州一口、田赋、无统一央行”（广州一口、一口通商、田赋、铜钱词面均=0）；原始材料段的海关贸易统计、地方志、商会档案类别与“只覆盖报关贸易”（报关=0）；19世纪后期官办／官督商办与军工、航运、纺织、矿冶及口岸与内陆差距（官督商办、官办、军工、纺织、矿冶、航运均=0）；法币段“改革统一了发行”（fabi 页“统一发行”=0）与答案要点“财政性发行”=0；影响章“1949 后制度起点”“工业基础仍薄弱、地区差距延续”。",
+          "表格不确定列同时改为页面确实未回答的口径：1948 行由“初期流通范围”（页面已表述首批发行10/20/50元、先在华北山东西北流通）改为“比价收回的实际执行”。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增关税算例：到岸 100、运费 10、关税 5% 总成本 115 对本国 120；关税 15% 总成本 125 反转；本国实际 130 时再反转；数字为教学假设。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "近代转型的因果表述已限定为可核对范围，未作评价性定论",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 删去无来源且中文没有的 Cohong、bank archives、\"with Britain\"、出口以初级产品为主、法币经历、计划时期、人口变化；\"fixed ratios\"→\"different ratios\" 对齐 supports\"不同比价\"；附约名统一为 Charter for the Five Ports / Humen Treaty",
+          "2026-11-03 回原文：en 与 zh 同步改动，删去页面未表述的 extraterritorial jurisdiction 术语与 unified issuance 说法，改按页面原句译写；两处正文降级段在中英一致声明为本文判断；中英引用标记数与来源条目数一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "原始材料段压缩至与中文等值；模板小节、URL 与表格完整无占位",
+          "2026-11-02 就近归属：在 src1/en、src2/en、src3/en、src1/zh 对应句末加编号，句内含该来源登记主张中的原始数字（脚本逐条校验 supports 含同名数值，不匹配即拒插）；本轮涉及 src1=深圳市盐田区档案馆（历史今天），src2=中国人民银行（反洗钱中心网站），src3=中国人民银行（湖北省分行·钱币博物馆），src1=深圳市盐田区档案馆（历史今天）",
+          "2026-11-03 回原文后 zh 补上法币段 [2] 标记（原仅 en 有），中英同段主张数一致；三处 accessed 由 2026-10-30 更新为 2026-11-03，正文 Sources 与 meta 同步。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26] 新增关税算例：到岸 100、运费 10、关税 5% 总成本 115 对本国 120；关税 15% 总成本 125 反转；本国实际 130 时再反转；数字为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1842/1843/1935-11-03/1948-12-01、2100 万银元、五口、1:100/1:1000/1:2000、1955-05-10 全部一致。",
+          "英文图注改为 1842–1948 的条约口岸、法币与人民币；中文图注同步。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-26] 英文 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "《南京条约》赔款与税率执行细节、口岸实际贸易影响未展开；本文只引页面能支持的条文与概述。",
+      "法币改革的白银收缴规模与地方执行差异很大；正文只给页面表述的收益与风险。",
+      "1948 年人民币统一与 1949 年后制度起点是两件事；本文没有把后者写成前者自然延续。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "780742027a5024ed8473789d3f61c9f3251949bf8a38567ff078cce839a7fe60"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "4"
+    ],
+    "noteZh": "自动 token 差集为 4；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

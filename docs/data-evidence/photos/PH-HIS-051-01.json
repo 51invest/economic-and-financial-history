@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-051-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Wall-street-vic-200916.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Wall-street-vic-200916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Wall-street-vic-200916.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Bain News Service; Additional digital editing by Tim Davenport for Wikipedia, no copyright claimed.",
+  "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID 3b14989u . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+  "dateCreated": "Taken on 16 September 1920",
+  "description": "Aftermath of the Sept. 16, 1920 Wall Street bombing",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "67a198151e2170b0dbd73022fdb9c8e81650c54162c639b0811c894c8bcd6b36"
+}

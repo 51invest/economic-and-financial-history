@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-002-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:National_Archives_Building.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/National_Archives_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:National Archives Building.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "",
+  "dateCreated": "",
+  "description": "",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "db0f98e8f6df555d11de9d18872e7b80ca5a0a1c3b3053b3205da5b1c7b922da"
+}

@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-009-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:University_of_Melbourne,_Old_Arts_Building.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/University_of_Melbourne%2C_Old_Arts_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:University of Melbourne, Old Arts Building.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Unknown author Unknown author",
+  "credit": "Pixabay",
+  "dateCreated": "2020-07-29",
+  "description": "University of Melbourne, Old Arts Building",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "71e349203a1f60aea82ace10285d8bb7af0d1c3669b9969e49115de062f0f56f"
+}

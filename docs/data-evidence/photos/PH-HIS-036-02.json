@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-036-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Chinese_cash_coins_a.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Chinese_cash_coins_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Chinese cash coins a.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "5snake5",
+  "credit": "Own work",
+  "dateCreated": "2019-11-12 12:02:00",
+  "description": "Ancient Chinese coins or reproductions of unknown origin.",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "d1ec425533c418945611df9a566dddf257496e6ad74278b3c982cd8ed6c1bf78"
+}

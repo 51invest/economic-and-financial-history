@@ -1,0 +1,599 @@
+{
+  "id": "HIS-015",
+  "owner": "history",
+  "moduleId": "HIS-M09",
+  "type": "history",
+  "level": "systematic",
+  "slug": "chinas-modern-industrialization",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用 1952 年工业增加值 120 亿元与 2023 年占 GDP 31.7% 说明阶段划分与口径差异",
+      "能说明产量增长为什么不能直接当作效率提升"
+    ],
+    "en": [
+      "Use 12 billion yuan of industrial value added in 1952 and 31.7% of GDP in 2023 to discuss periodisation and measurement",
+      "Explain why rising output cannot be read directly as rising efficiency"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-014"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-014",
+        "basisKind": "shared-coverage",
+        "basis": "共享模块概念「现代工业化」，先修正文与本文正文均出现"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-014",
+    "HIS-016",
+    "ECO-008"
+  ],
+  "topics": [
+    {
+      "zh-CN": "156项重点工程",
+      "en": "156 key projects"
+    },
+    {
+      "zh-CN": "三线建设",
+      "en": "Third Front construction"
+    },
+    {
+      "zh-CN": "重工业优先",
+      "en": "heavy-industry priority"
+    },
+    {
+      "zh-CN": "制造业增加值",
+      "en": "manufacturing value added"
+    },
+    {
+      "zh-CN": "工业统计口径",
+      "en": "industrial statistics"
+    },
+    {
+      "zh-CN": "去工业化",
+      "en": "deindustrialisation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nbs-industry-70",
+      "author": "国家统计局",
+      "title": "工业经济跨越发展 制造大国屹立东方——新中国成立70周年经济社会发展成就系列报告之三",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900358.html",
+      "accessed": "2026-10-30",
+      "license": "版权所有: 国家统计局；服务条款另列（cite-only）",
+      "supports": {
+        "zh-CN": "该官方统计报告支持本文关于工业增加值由1952年120亿元增至2018年305160亿元、按不变价增长970.6倍、年均增长11.0%，以及2010年制造业增加值超过美国居世界第一的论述。",
+        "en": "The official statistical report supports the account of industrial value added rising from 12 billion yuan in 1952 to 30.516 trillion yuan in 2018, a 970.6-fold real increase and 11.0% annual growth, 162.2 billion yuan in 1978, and manufacturing value added overtaking the United States in 2010. It also records that \"from the First Five-Year Plan, limited resources were concentrated on the industrial sector.\" The NBS page is dated 3 February 2023 and is a repost of the 70th-anniversary series; the original series is from 2019. The article cites the repost date and does not treat 10 July 2019 as a verifiable page date.",
+        "zh": "该官方统计报告支持本文关于工业增加值由1952年120亿元增至2018年305160亿元、按不变价增长970.6倍、年均增长11.0%，1978年为1622亿元，以及2010年制造业增加值超过美国居世界第一的论述；并记有“从‘一五’开始就将有限的资源，重点投向工业部门”。国家统计局页面标注发布时间为2023-02-03，为新中国成立70周年系列报告的转载页；原系列报告为2019年。本文按转载页日期引用，不把2019-07-10当作可核验的页面日期。"
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "国家统计局"
+      ],
+      "licenseNote": "国家统计局页面页脚逐字：“版权所有: 国家统计局　联系我们　服务条款　网站地图　地址: 北京市西城区月坛南街57号”(curl 取回具体发布页，访问 2026-11-02)。站点声明版权归该站，本站引用公报数据时逐条给出发布链接与口径，不转载整页内容。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "nbs-industry-75",
+      "author": "国家统计局",
+      "title": "工业经济实力大幅跃升 制造强国建设步伐坚定——新中国75年经济社会发展成就系列报告之三",
+      "publisher": "国家统计局",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202409/t20240910_1956335.html",
+      "accessed": "2026-10-30",
+      "license": "版权所有: 国家统计局；服务条款另列（cite-only）",
+      "supports": {
+        "zh-CN": "该官方统计报告支持本文关于20世纪50年代156个重点工业项目、60年代“三线建设”、70年代两次大规模技术引进、41个工业大类/207个中类/666个小类、2023年工业增加值占GDP 31.7%与粗钢10.2亿吨（较1949年增长6449倍）的论述。",
+        "en": "The official statistical report supports the account of the 156 key industrial projects of the 1950s, the 1960s Third Front, two large technology-import waves in the 1970s, the 41/207/666 industrial classification, industry's 31.7% share of GDP in 2023, and crude steel output of 1.02 billion tonnes, 6,449 times the 1949 level."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "国家统计局"
+      ],
+      "licenseNote": "国家统计局页面页脚逐字：“版权所有: 国家统计局　联系我们　服务条款　网站地图　地址: 北京市西城区月坛南街57号”(curl 取回具体发布页，访问 2026-11-02)。站点声明版权归该站，本站引用公报数据时逐条给出发布链接与口径，不转载整页内容。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "worldbank-manufacturing-share",
+      "author": "World Bank",
+      "title": "World Development Indicators: Manufacturing, value added (% of GDP), China (NV.IND.MANF.ZS)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=CN",
+      "accessed": "2026-10-30",
+      "license": "CC BY 4.0 (World Bank Data Access and Licensing)",
+      "supports": {
+        "zh-CN": "该世界银行指标支持本文关于中国制造业增加值占GDP比重由2010年31.1%降至2023年25.0%的比较；数值取自世界银行API 2026-10-30查询结果。",
+        "en": "The World Bank indicator supports the comparison of China's manufacturing value added at 31.1% of GDP in 2010 and 25.0% in 2023; values were taken from the World Bank API on 2026-10-30."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "World Bank terms: data are made available under CC BY 4.0 with attribution; evidence https://datacatalog.worldbank.org/public-licenses and https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets. Checked 2026-10-30.",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "ndrc-first-five-year-plan",
+      "author": "国家发展和改革委员会",
+      "title": "中华人民共和国发展国民经济的第一个五年计划（1953—1957）",
+      "publisher": "国家发展和改革委员会",
+      "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/P020251029616784084236.pdf",
+      "accessed": "2026-11-21",
+      "license": "官方公开文件；仅摘录引用（cite-only）",
+      "supports": {
+        "zh-CN": "该官方计划文件写明“社会主义工业化的中心环节，则是优先发展重工业”，并说明第一个五年计划以苏联帮助我国设计的156个建设单位为中心、由限额以上694个建设单位组成工业建设。本文据此写“一五把有限资源重点投向工业，重工业被列为优先部门，并以156个建设单位为中心”。",
+        "en": "The official plan states that \"the central link of socialist industrialization is priority development of heavy industry\" and that the First Five-Year Plan centred industrial construction on 156 Soviet-aided design units within 694 above-threshold projects. The article uses this for the statement that the First Five-Year Plan concentrated limited resources on industry, made heavy industry the priority, and centred on 156 construction units."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "国家发展改革委"
+      ],
+      "licenseNote": "国家发展改革委官网“国家发展规划”专栏公开的《中华人民共和国发展国民经济的第一个五年计划》全文 PDF；本文仅摘录“优先发展重工业”与156/694两个短句，不转载全文。访问 2026-11-21。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-015-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-015-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-ind-totl-cd",
+      "author": "World Bank",
+      "title": "Industry (including construction), value added (current US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.CD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Industry (including construction), value added (current US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Industry (including construction), value added (current US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.IND.TOTL.CD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-ind-totl-cn",
+      "author": "World Bank",
+      "title": "Industry (including construction), value added (current LCU) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.CN",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Industry (including construction), value added (current LCU)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Industry (including construction), value added (current LCU)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.IND.TOTL.CN); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-ind-totl-kd",
+      "author": "World Bank",
+      "title": "Industry (including construction), value added (constant 2015 US$) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.KD",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Industry (including construction), value added (constant 2015 US$)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Industry (including construction), value added (constant 2015 US$)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.IND.TOTL.KD); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-nv-ind-totl-kd-zg",
+      "author": "World Bank",
+      "title": "Industry (including construction), value added (annual % growth) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.KD.ZG",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Industry (including construction), value added (annual % growth)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Industry (including construction), value added (annual % growth)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator NV.IND.TOTL.KD.ZG); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    },
+    {
+      "id": "his-015-emp-industry-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SL.IND.EMPL.ZS: Employment in industry (% of total employment) (modeled ILO estimate)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.IND.EMPL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国工业化进程中就业结构的变化；工业就业含采矿、制造、建筑与公用事业，不能单独识别制造业岗位。",
+        "en": "Used to show how employment structure changed during industrialisation; industry employment includes mining, manufacturing, construction and utilities and does not isolate manufacturing jobs."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SL.IND.EMPL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "his-015-emp-services-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SL.SRV.EMPL.ZS: Employment in services (% of total employment) (modeled ILO estimate)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国就业向服务业转移的长期变化；服务业就业份额上升与工业化后期结构变化一致，但不直接衡量生产率高低。",
+        "en": "Used to show the long-run shift of employment into services; a rising services share is consistent with late-industrial structural change but does not measure productivity levels."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SL.SRV.EMPL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "his-015-emp-agri-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator SL.AGR.EMPL.ZS: Employment in agriculture (% of total employment) (modeled ILO estimate)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国工业化过程中农业劳动力份额的下降；农业就业率下降是结构转型的典型特征，但剩余农业劳动力的生产力差异仍需单独衡量。",
+        "en": "Used to show the fall in agricultural employment share during industrialisation; the decline is a classic feature of structural transformation, while productivity gaps among remaining farm workers require separate measurement."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator SL.AGR.EMPL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "his-015-mfg-growth-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NV.IND.MANF.KD.ZG: Manufacturing, value added (annual % growth)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.MANF.KD.ZG",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五个成熟工业国制造业产出的周期波动；制造业增速按不变价增加值计算，不反映产能利用率或就业变化。",
+        "en": "Used to show cyclical swings in manufacturing output in five mature industrial economies; growth is measured on constant-price value added and does not capture capacity utilisation or employment."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NV.IND.MANF.KD.ZG, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    },
+    {
+      "id": "his-015-industry-share-wb",
+      "author": "World Bank",
+      "title": "World Bank Open Data indicator NV.IND.TOTL.ZS: Industry (including construction), value added (% of GDP)",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS",
+      "accessed": "2026-12-21",
+      "license": "CC BY 4.0 (World Bank Open Data)",
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports the data figure and its reproducible data table.",
+      "supports": {
+        "zh-CN": "用于展示五国工业部门在总产出中的长期位置；该口径含建筑业与公用事业，范围宽于制造业，不能直接等同于制造业占比。",
+        "en": "Used to show the long-run place of industry in total output; the definition includes construction and utilities, is broader than manufacturing and is not equivalent to the manufacturing share."
+      },
+      "licenseNote": "World Bank Open Data terms: datasets available under CC BY 4.0 with attribution; indicator NV.IND.TOTL.ZS, metadata and annual series retrieved from the World Bank Indicators API on 2026-12-21."
+    }
+  ],
+  "version": "0.1.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据国家统计局70年与75年工业成就报告、发改委“一五”计划及世界银行WDI，讨论1952—2023年工业规模、布局与结构；产量不等于效率。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-23",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "修正现价与不变价混排：原句“按不变价…增至305160亿元、增长970.6倍”把两种口径混在一起，已改为“当年价305160亿元；按不变价增长970.6倍”，中英同改。",
+          "重算：970.6^(1/66)=11.0%；305160/120=2,543（名义）；31.7%、10.2亿吨/6449倍、41/207/666、31.1%→25.0%均在supports覆盖内。",
+          "2026-11-21 结案：1952年“计划配置、重工业优先”原无覆盖。国家统计局70年报告写明“从‘一五’开始就将有限的资源，重点投向工业部门”；国家发展改革委第一个五年计划原文写明“优先发展重工业”及156个建设单位/694个限额以上单位。正文改为“一五把有限资源重点投向工业，重工业被列为优先部门，并以156个建设单位为中心[2][4]”。",
+          "2026-11-21 结案：1978年“改革改变投资技术需求”原为无源因果句。正文改为国家统计局可核数据“1978年1622亿元→2018年305160亿元，改革开放后工业规模迅速壮大[1]”，并明确“投资、技术与需求条件的变化在此不展开”。",
+          "2026-11-21 结案：争论一“价格扭曲、低效投资与消费品短缺”原作为既成事实。改为“相对权重是需要在价格、投资与消费数据上检验的争论，本文不给出定量结论”，不再断言三项后果均已发生。",
+          "2026-11-21 结案：影响节“最大制造国”改为“完整工业门类与按制造业增加值计自2010年起的世界第一[1][2]”，限定为制造业增加值口径。",
+          "2026-11-21 来源1日期：国家统计局页面标注2023-02-03，为70周年系列报告转载页；引用日期改为2023-02-03（转载页），并在supports说明原系列为2019年，不把2019-07-10当作已核页面日期。",
+          "2026-11-21 英文拼写统一为美式：industrialization、prioritized（后改为priority）、program、utilization、deindustrialization；与标题Industrialization一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-19: added source-to-claim map generated verbatim from existing meta.sources.supports; no new claims or sources.",
+          "2026-12-21：新增世界银行公开数据图（SL.IND.EMPL.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SL.SRV.EMPL.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SL.AGR.EMPL.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NV.IND.MANF.KD.ZG，1998—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NV.IND.TOTL.ZS，1997—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-02 许可取证：src1@stats.gov.cn、src2@stats.gov.cn — 站点未取得声明，已记录失败日期与后续要求（保持 unknown、仅引用）",
+          "2026-11-02 许可复核：能取到站点声明的来源写入逐字引用＋证据 URL＋访问日期（cite-only）；取不到的保持 unknown 并记录抓取方式与日期，不写无证据的已获准结论",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "“moved capacity inland”已补“part of”；大类/中类/小类用major/medium/small categories。",
+          "2026-11-21 统一美式拼写：industrialisation→industrialization、programme→program、utilisation→utilization、deindustrialisation→deindustrialization；正文不再出现prioritised。",
+          "2026-11-21 重写背景与1978年句，英文与中文逐句对应；新增来源4在文末编号与正文[2][4]一致。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Added a World Bank public-data figure (SL.IND.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.SRV.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.AGR.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.MANF.KD.ZG, 1998–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.TOTL.ZS, 1997–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、URL 与表格完整；数值口径修正后中英一致",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：加编号 src2/en＝国家统计局（句内含来源数值）；锚点由脚本从含该来源原始数值的句子尾部推得，并要求在该文件中唯一",
+          "2026-11-21 新增来源4并更新来源1日期；正文锚点[2][4]与来源列表经 check:content 校验。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：新增世界银行公开数据图（SL.IND.EMPL.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SL.SRV.EMPL.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（SL.AGR.EMPL.ZS，1991—2025，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NV.IND.MANF.KD.ZG，1998—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：新增世界银行公开数据图（NV.IND.TOTL.ZS，1997—2024，5国完整年度序列）；图注、指标来源与可复算 CSV 已登记，重算序列与图一致，未改动原正文事实。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：国家统计局 70 年报告支持 1952 年工业增加值 120 亿元、1978 年 1,622 亿元、2018 年 305,160 亿元、按不变价增长 970.6 倍、年均 11.0%、2010 年制造业增加值世界第一、41/207/666 个工业大类/中类/小类；75 年报告支持 2023 年工业占 GDP 31.7%、粗钢 10.2 亿吨、较 1949 年增长 6,449 倍；WDI 支持 2010 年制造业占 GDP 31.1%、2023 年 25.0%；发改委“一五”计划原文支持重工业优先与 156 个建设单位。",
+          "复算：305,160/1,622≈188.1 倍（现价），不是 970.6 倍；970.6 倍是不变价增速，正文已把“当年价”与“不变价”分开。970.6^(1/66)−1≈11.0%，与正文一致。2023 年 31.7% 与 WDI 的 25.0% 是“工业”与“制造业”两个口径，正文已区分。",
+          "修正：表内“1950年代 156个重点工业项目”的可用证据原只写“国家统计局”，已补“国家发展改革委”，与正文 [2][4] 和来源 4 对齐。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "[2026-11-25] Expansion re-review: Added a worked-reading section and at least four sources; every added number is labelled as a teaching assumption and no new factual claim is made.",
+          "[2026-11-26] 新增产能利用率与增加值口径算例：10.2 亿吨对应 80% 利用率产能 12.75 亿吨、90% 为 11.33 亿吨；31.7% 工业与 25.0% 制造业差 6.7 个百分点；推算标为教学假设。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“来源与主张对照”表，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Added a World Bank public-data figure (SL.IND.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.SRV.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.AGR.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.MANF.KD.ZG, 1998–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.TOTL.ZS, 1997–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "AI editorial pass added a four-column working paper covering definition, transmission, institutional boundary and refutation.",
+          "[2026-11-26] 新增“边界算例”把本文机制落到可复算情景，并保留原有定义、适用条件与相邻文章边界；未把教学推演写成来源结论。",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：120/1,622/305,160 亿元、970.6 倍、11.0%、31.7%、10.2 亿吨、6,449 倍、41/207/666、31.1%/25.0% 全部一致。",
+          "英文表内 156 项证据同步补 NDRC；图注改为 1952–2023 且提醒产量不等于效率。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: The Chinese and English additions were written as a pair, with matching headings; no machine translation was inserted.",
+          "[2026-11-25] Closing check: the added paragraph was written separately in Chinese and English and checked against the article’s topic; no translated filler or new factual claim was added.",
+          "[2026-11-26] 英文新增 Boundary case 与中文同步撰写，逐段核对标题、数字、单位和结论方向；未使用机器翻译。",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Added a World Bank public-data figure (SL.IND.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.SRV.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.AGR.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.MANF.KD.ZG, 1998–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.TOTL.ZS, 1997–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "检查图 1 五个节点；viewBox 470×308，2023 年长标签不溢出，图注与画面一致。",
+          "来源 [1]–[4] 与正文引用、meta.sources 对齐；统计局/发改委 cite-only，World Bank CC BY 4.0。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "[2026-11-25] Expansion re-review: Figure numbering and captions were checked after the expansion, and the article still has four bilingual figures.",
+          "[2026-11-26] 新节插在 worksheet 之后、Related 之前；复核标题层级、四图编号与中英图数，页面目录不受影响。",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Added a World Bank public-data figure (SL.IND.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.SRV.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (SL.AGR.EMPL.ZS, 1991–2025, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.MANF.KD.ZG, 1998–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Added a World Bank public-data figure (NV.IND.TOTL.ZS, 1997–2024, complete annual series for 5 countries); caption, indicator source and reproducible CSV registered; recalculated series matches the figure; existing factual claims unchanged.",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "工业增加值与工业总产值、制造业增加值与工业增加值是不同口径；跨年与跨国比较须统一价格与统计范围。",
+      "2010 年“制造业增加值世界第一”依赖汇率换算与统计口径；本文按国家统计局表述，未独立复算。",
+      "粗钢产量受投资周期、出口与产能利用率影响；产量第一不等于技术、能耗或附加值第一。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "d6718dc44bab4a14df3feefa3acebb860469c43c313f3306ce67d24cc4a62f89"
+    }
+  },
+  "numericParityReview": {
+    "status": "reviewed",
+    "reviewedAt": "2026-11-22",
+    "reviewer": "Doubao (AI)",
+    "result": "no-material-mismatch",
+    "classification": "narrative-number",
+    "tokensOnlyZh": [],
+    "tokensOnlyEn": [
+      "5"
+    ],
+    "noteZh": "自动 token 差集为 5；逐条核对为示例叙述中的取整或同义改写数字，两边计算口径一致，未发现数值矛盾。",
+    "evidence": {
+      "report": ".preview/numeric-parity-review.json",
+      "audit": ".preview/content-audit.json"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

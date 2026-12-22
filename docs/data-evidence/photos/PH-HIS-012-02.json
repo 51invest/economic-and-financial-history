@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-012-02",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Factory_of_the_American_Hair_Cloth_Co.,_Central_Falls_RI_1897.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Factory_of_the_American_Hair_Cloth_Co.%2C_Central_Falls_RI_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Factory of the American Hair Cloth Co., Central Falls RI 1897.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Source: An Illustrated History of Pawtucket, Central Falls, and Vicinity, by Robert Grieve, 1897.",
+  "credit": "Source: An Illustrated History of Pawtucket, Central Falls, and Vicinity, by Robert Grieve, 1897.",
+  "dateCreated": "1897",
+  "description": "American Hair Cloth Co, Pawtucket, RI. Source: An Illustrated History of Pawtucket, Central Falls, and Vicinity, by Robert Grieve, 1897.",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "b977fef7e985b403fef78f66a54824350f1006b773617dc879f5eb7e067d4c21"
+}

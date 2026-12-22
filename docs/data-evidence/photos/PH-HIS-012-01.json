@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-012-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:LOSSING(1876)_p150_OSWEGO_STARCH_FACTORY,_OSWEGO,_NY_(T._KINGSFORD_%26_SONS).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/LOSSING%281876%29_p150_OSWEGO_STARCH_FACTORY%2C_OSWEGO%2C_NY_%28T._KINGSFORD_%26_SONS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:LOSSING(1876) p150 OSWEGO STARCH FACTORY, OSWEGO, NY (T. KINGSFORD & SONS).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all images from book View catalogue entry for book .",
+  "dateCreated": "1876 date QS:P571,+1876-00-00T00:00:00Z/9",
+  "description": "",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "e92b16609f3c614447b3aa6c2e63e9c2e0d58ba746e3e247c84d09c0b2d7cbbc"
+}

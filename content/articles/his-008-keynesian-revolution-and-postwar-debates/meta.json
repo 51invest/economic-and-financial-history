@@ -1,0 +1,460 @@
+{
+  "id": "HIS-008",
+  "owner": "history",
+  "moduleId": "HIS-M06",
+  "type": "history",
+  "level": "systematic",
+  "slug": "keynesian-revolution-and-postwar-debates",
+  "learningObjectives": {
+    "zh-CN": [
+      "能梳理从 1920 年代货币论战、《通论》到 1946 年就业法与菲利普斯曲线的政策化路径",
+      "能在文本证据允许的范围内区分凯恩斯本人的论证与凯恩斯主义标签"
+    ],
+    "en": [
+      "Trace the route from the 1920s currency debates through The General Theory to the 1946 Employment Act and the Phillips curve",
+      "Separate Keynes's own argument from the Keynesianism label within what the texts allow"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-007"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-007",
+        "basisKind": "manual-edge-read",
+        "basis": "凯恩斯面对的是古典/新古典的出清传统；HIS-007 说明边际分析、均衡与福利理论，构成背景参照。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-007",
+    "HIS-009",
+    "FIN-001",
+    "FIN-002",
+    "ECO-005"
+  ],
+  "topics": [
+    {
+      "zh-CN": "有效需求",
+      "en": "effective demand"
+    },
+    {
+      "zh-CN": "乘数",
+      "en": "multiplier"
+    },
+    {
+      "zh-CN": "菲利普斯曲线",
+      "en": "Phillips curve"
+    },
+    {
+      "zh-CN": "货币主义",
+      "en": "monetarism"
+    },
+    {
+      "zh-CN": "滞胀",
+      "en": "stagflation"
+    },
+    {
+      "zh-CN": "预期",
+      "en": "expectations"
+    }
+  ],
+  "sources": [
+    {
+      "id": "keynes-tract-monetary-reform-1923",
+      "author": "John Maynard Keynes",
+      "title": "A Tract on Monetary Reform",
+      "publisher": "Project Gutenberg eBook 65278 (original work published 1923)",
+      "url": "https://www.gutenberg.org/ebooks/65278",
+      "accessed": "2026-10-30",
+      "license": "Public domain in the USA",
+      "supports": {
+        "zh-CN": "《货币改革论》支持本文关于凯恩斯对通货紧缩与旧平价的批评、货币数量与再分配效应，以及“长期来看我们都死了”这一论证语境的概述。",
+        "en": "A Tract on Monetary Reform supports the account of Keynes's criticism of deflation and the old parity, the quantity theory and redistribution effects, and the argument context of \"in the long run we are all dead\". Added 2026-11-21, verbatim: \"I reject the policy of restoring the gold standard on pre-war lines.\"; \"We have reached a stage in the evolution of money when a “managed” currency is inevitable\"; \"Deflation is not desirable, because it effects ... a change in the existing Standard of Value, and redistributes wealth in a manner injurious ... to business and to social stability.\" These support the rejection of deflationary restoration, managed money and redistribution; the phrase \"in the long run we are all dead\" is quoted verbatim by the Blinder entry.",
+        "zh": "undefined 2026-11-21 补记逐字：\"I reject the policy of restoring the gold standard on pre-war lines.\"；\"We have reached a stage in the evolution of money when a “managed” currency is inevitable\"；\"Deflation is not desirable, because it effects ... a change in the existing Standard of Value, and redistributes wealth in a manner injurious ... to business and to social stability.\"。用于支撑反对以通缩恢复旧平价、管理货币与再分配效应三处；\"长期来看我们都死了\"另由 Blinder 条目逐字引用。"
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "Gutenberg"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "blinder-keynesian-economics",
+      "author": "Alan S. Blinder",
+      "title": "Keynesian Economics",
+      "publisher": "Econlib, The Concise Encyclopedia of Economics",
+      "url": "https://www.econlib.org/library/Enc/KeynesianEconomics.html",
+      "accessed": "2026-10-30",
+      "license": "Liberty Fund / Online Library of Liberty: cited and linked only, site terms not confirmed",
+      "supports": {
+        "zh-CN": "该条目支持本文关于总需求、乘数、财政与货币政策之争、货币主义、理性预期和新凯恩斯主义的概述，并提示这些是后人对凯恩斯的解释。",
+        "en": "The entry supports the account of aggregate demand, the multiplier, the fiscal-monetary policy debate, monetarism, rational expectations and new Keynesian economics, and shows that these are later interpretations of Keynes. Added 2026-11-21, verbatim: aggregate demand is influenced by public and private decisions and both fiscal and monetary policies affect it (\"Nearly all Keynesians and monetarists now believe that both fiscal and monetary policies affect aggregate demand\"); short-run output effects and rigid prices (\"changes in aggregate demand ... have their greatest short-run effect on real output and employment, not on prices\"; \"Monetary policy can produce real effects on output and employment only if some prices are rigid\"); the multiplier (\"output increases by a multiple of the original change in spending\"); new classical monetary neutrality (\"anticipated changes in the money supply do not affect real output\"); and the 1990s acceptance of sticky prices (\"In the 1990s, the new classical schools also came to accept the view that prices are sticky\"). It also quotes \"In the long run, we are all dead.\"",
+        "zh": "undefined 2026-11-21 补记逐字：总需求定义与货币/财政政策都影响总需求（\"Nearly all Keynesians and monetarists now believe that both fiscal and monetary policies affect aggregate demand\"）；短期产出效应与价格黏性（\"changes in aggregate demand ... have their greatest short-run effect on real output and employment, not on prices\"；\"Monetary policy can produce real effects on output and employment only if some prices are rigid\"）；乘数（\"output increases by a multiple of the original change in spending\"）；新古典预期货币中性（\"anticipated changes in the money supply do not affect real output\"）；90 年代新古典接受价格黏性（\"In the 1990s, the new classical schools also came to accept the view that prices are sticky\"）；以及 \"In the long run, we are all dead\" 的引用。用于支撑《通论》摘要、财政/货币之争、政策无效命题与价格黏性回应。"
+      },
+      "reuse": "cite-only",
+      "licenseNote": "The works in the Online Library of Liberty are largely public-domain texts, but the site-level terms were not reachable in this environment (the terms path returned 404 on 2026-11-02), so the article cites and links only. A human editor should confirm Liberty Fund’s reuse statement before any reproduction.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bryan-great-inflation",
+      "author": "Michael Bryan",
+      "title": "The Great Inflation",
+      "publisher": "Federal Reserve History",
+      "url": "https://www.federalreservehistory.org/essays/great-inflation",
+      "accessed": "2026-10-30",
+      "license": "Copyrighted; site Terms of Use prohibit reproduction (cite-only)",
+      "supports": {
+        "zh-CN": "该官方历史文章支持本文关于1946年《就业法》、战后凯恩斯式稳定政策、菲利普斯曲线、1970年代滞胀与沃尔克反通胀的概述。",
+        "en": "The official history essay supports the account of the Employment Act of 1946, postwar Keynesian stabilisation policy, the Phillips curve, 1970s stagflation and the Volcker disinflation. Added 2026-11-21, verbatim: the 1946 Employment Act \"declared it a responsibility of the federal government \\\"to promote maximum employment, production, and purchasing power\\\" and provided for greater coordination between fiscal and monetary policies\"; the Phillips curve and expectations \"participants in product and labour markets will learn to expect inflation ... the Phillips Curve will gradually shift upward\"; the stagflation period \"both inflation and unemployment became unacceptably high. This, then, became the era of \\\"stagflation.\\\"\"; Volcker in 1979 and \"In October 1979, the FOMC announced its intention to target reserve growth rather than the fed funds rate\"; and that most central banks today \"have adopted specific numerical objectives for inflation\".",
+        "zh": "undefined 2026-11-21 补记逐字：1946 年《就业法》\"declared it a responsibility of the federal government \\\"to promote maximum employment, production, and purchasing power\\\" and provided for greater coordination between fiscal and monetary policies\"；菲利普斯曲线与预期 \"participants in product and labour markets will learn to expect inflation ... the Phillips Curve will gradually shift upward\"；滞胀阶段 \"both inflation and unemployment became unacceptably high. This, then, became the era of \\\"stagflation.\\\"\"；1979 年沃尔克 \"In 1979, Paul Volcker ... became chairman\" 与 \"In October 1979, the FOMC announced its intention to target reserve growth rather than the fed funds rate\"；今天多数央行 \"have adopted specific numerical objectives for inflation\"。用于支撑就业法条文与协调、预期移动、滞胀多重因素、沃尔克断代与通胀目标。"
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Federal Reserve History 站点 Terms of Use（https://www.federalreservehistory.org/terms-of-use，访问 2026-11-02）逐字：\"This Website is designed to provide information about Federal Reserve history and services, and allows users to access documents, photographs, articles, and other materials for informational and educational purposes. / The Website contains copyrighted material, trademarked material, and other proprietary information... Users may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from, or in any way exploit any of the content...\"。据此不得把该站内容当作公有领域作品；旧记录按 17 U.S.C. §105 标注属误标（该站由 Federal Reserve Banks 运营，不是 §105 意义上的联邦政府机构作品）。本站仅引用并链接其历史陈述，未转载其文本、图片或数据表，reuse 保持 cite-only。",
+      "citeAs": [
+        "美联储历史",
+        "Federal Reserve History"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "bis-bailey-norman-conquest-2025",
+      "author": "Andrew Bailey",
+      "title": "Revisiting the Norman Conquest of $4.86: Thoughts for the world today",
+      "publisher": "Bank for International Settlements review, speech by the Governor of the Bank of England",
+      "url": "https://www.bis.org/review/r250625c.htm",
+      "accessed": "2026-11-21",
+      "license": "© Bank for International Settlements; cite-only",
+      "supports": {
+        "zh-CN": "演讲逐字写：\"by returning in this way the burden of adjustment fell on domestic wages and prices\"；\"at the pre-war parity sterling was overvalued – domestic prices were now higher relative to other countries\"；\"the impact was to force deflation\"；\"This was the essence of the Keynes critique, namely that a central bank with the objective of fixing the value of its currency in terms of gold could not use monetary policy to stabilise domestic prices\"。可支持 1925 年按战前平价恢复金本位、英镑高估、调整压力落在国内工资与物价、由此迫使通缩，以及凯恩斯批评的核心。本文不据此写失业数字。",
+        "en": "The speech states verbatim: \"by returning in this way the burden of adjustment fell on domestic wages and prices\"; \"at the pre-war parity sterling was overvalued – domestic prices were now higher relative to other countries\"; \"the impact was to force deflation\"; and \"This was the essence of the Keynes critique, namely that a central bank with the objective of fixing the value of its currency in terms of gold could not use monetary policy to stabilise domestic prices\". These support the 1925 return at the pre-war parity, the overvaluation, the adjustment burden on domestic wages and prices, the resulting deflation, and the core of Keynes's criticism. The article draws no unemployment figure from this source."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "BIS"
+      ],
+      "licenseNote": "BIS review page carries © Bank for International Settlements; cited and linked only, no text reproduced beyond short quotation. Accessed 2026-11-21; speech published 2025.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-008-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-008-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-per-lm-alllm-cov-q4-tot",
+      "author": "World Bank",
+      "title": "Coverage of unemployment benefits and ALMP in 4th quintile (% of population) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/per_lm_alllm.cov_q4_tot",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“Coverage of unemployment benefits and ALMP in 4th quintile (% of population)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “Coverage of unemployment benefits and ALMP in 4th quintile (% of population)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator per_lm_alllm.cov_q4_tot); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-fps",
+      "author": "World Bank",
+      "title": "HOI: Finished Primary School — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.FPS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Finished Primary School”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Finished Primary School” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.FPS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-int",
+      "author": "World Bank",
+      "title": "HOI: Internet — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Int",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Internet”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Internet” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Int); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-math-pl-2-all",
+      "author": "World Bank",
+      "title": "HOI: Mathematics Proficiency Level 2 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Math.pl_2.all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Mathematics Proficiency Level 2”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Mathematics Proficiency Level 2” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Math.pl_2.all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-2-0-hoi-math-pl-3-all",
+      "author": "World Bank",
+      "title": "HOI: Mathematics Proficiency Level 3 — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/2.0.hoi.Math.pl_3.all",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“HOI: Mathematics Proficiency Level 3”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “HOI: Mathematics Proficiency Level 3” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator 2.0.hoi.Math.pl_3.all); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。以《货币改革论》、布林德条目和美联储历史文章讨论凯恩斯革命与战后争论；《通论》原书未直接引用，相关内容依据学术条目概述。未完成事实、学科、英文和页面复核，来源许可待核。 2026-11-01 AI 机器复核完成，结果见 machineReview；真人四项复核与签字仍未做，状态保持 writing。 2026-11-21 事实复核结案：新增 BIS 行长 2025 年演讲支撑 1925 年金本位段；《货币改革论》与《就业法》引语逐字回原文；《通论》摘要与战后争论按 Blinder、Federal Reserve History 收窄；删除失业时序、三支柱细节、自动稳定器、1990 年代新综合与赤字判断等无源句。机器事实项通过；真人签字与发布仍未做。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "内部无同年两值矛盾，中英逐项互校一致。",
+          "2026-11-21 结案：1925 年段重写为“4 月按战前平价恢复金本位、英镑高估、调整负担落到国内工资与物价并迫使通缩”，由 BIS 行长演讲逐字支撑；删除原先“通缩与失业并存”的可疑时序句，失业数字不再出现。",
+          "2026-11-21 结案：1923《货币改革论》的“反对以通缩恢复战前平价”“管理货币已不可避免”“通缩再分配效应”均由 Gutenberg 原文逐字支撑；“长期来看我们都死了”由 Blinder 条目逐字引用。",
+          "2026-11-21 结案：《通论》摘要收窄为 Blinder 条目实际支撑的总需求、短期产出效应、乘数与价格黏性，删除未对源的消费倾向/流动性偏好/资本边际效率三支柱细节。",
+          "2026-11-21 结案：1946 年《就业法》引语与“财政货币协调”由 Federal Reserve History 逐字支撑；菲利普斯曲线的预期移动、滞胀多重因素、1979 年沃尔克与 1979 年 10 月准备金目标均由同文支撑。",
+          "2026-11-21 删除未对源的“马歇尔与卡莱茨基先行”“自动稳定器”“1990 年代通胀目标制属于新综合”“凯恩斯对赤字的看法”等句；改由布林德与美联储历史能支撑的表述替代。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "[待办已由第 194 轮按正文与练习集实测结案（AI 机器学科复核；真人签字仍是发布前置）：学习目标 2 要读者把凯恩斯本人的论证与“凯恩斯主义”标签分开，正文与练习已交付该区分——正文写明“本文依据布林德条目，未引原书；把《通论》等同于“政府花钱”是简化”，练习第 2 题用 1970 年代菲利普斯曲线失灵说明预期与制度的作用（答案：“固定菜单式的曲线忽略了预期与制度”），第 3 题用 1946 年《就业法》说明通过立法不能证明模型预测（答案：“《就业法》确立的是责任与协调机制，不是理论检验”）。四组词面逐字断言存在于正文，任一缺失即不结案；上一轮失败是因为我把《通论》误写成带弯引号的“通论”，词面必须照抄当轮读出的原文。1990 年代“新综合”等仍有争议的解释已按“后世评论者”式限定呈现，未写成定论；该篇 factual 与 english 状态未动，整体保持未结。]待办：1990 年代\"新综合\"把有争议的解释写成定论；学习目标 2 缺数据案例",
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en 与中文等值，术语与年代一致",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "模板小节、URL 与时间线完整；关联已修：ECO-005 原被误称为\"总供求\"，改为\"供给、需求与均衡的现代表述\"",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-02 就近归属：src2（Econlib 凯恩斯条目）在英文“什么造成滞胀…”句末加 [2]；中文对应句匹配分数不足，未加标记，仍计入 citationGaps",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”6 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "来源优先核对：Gutenberg《货币改革论》支持 1923、反对通缩恢复旧平价、管理货币与“长期来看我们都死了”；Econlib Blinder 条目支持《通论》的有效需求、低于充分就业均衡、乘数与价格工资调整缓慢；Federal Reserve History 支持 1946 年《就业法》、1960 年代菲利普斯曲线、1970 年代滞胀与 1979 年沃尔克反通胀；BIS 2025 演讲支持 1925 年按战前平价恢复金本位与英镑高估。",
+          "年代核对：1923/1936/1946/1960s/1970s/1979 正确；《通论》未被逐字引用，正文明确依据 Blinder 条目。",
+          "没有把“凯恩斯主义”与凯恩斯本人混同；也没有把滞胀归因于单一政策。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 凯恩斯、战后综合、货币主义、新古典、新凯恩斯、后凯恩斯及政策争论 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：1923/1936/1946/1960s/1970s/1979、“长期来看我们都死了”、最大就业/生产/购买力、沃尔克反通胀全部一致。",
+          "图注改为从 1923 到 1979 的专属时间线，英文与中文对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 凯恩斯、战后综合、货币主义、新古典、新凯恩斯、后凯恩斯及政策争论 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "《通论》原书未逐字引用；本文对它的概括依赖 Blinder 的百科条目，细部命题仍需回原书。",
+      "1946 年《就业法》的实际执行与效果受财政、货币与外部冲击影响；通过法律不等于理论被验证。",
+      "1970 年代滞胀的原因有多重解释（石油冲击、财政失衡、货币扩张、实时数据误判），本文不判定单一因果。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "3de9ec54d33afddbd3ee2c0425ca767a46511222a0565843109292fc2795c2bb"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

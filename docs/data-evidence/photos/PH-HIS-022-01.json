@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-022-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:(King1893NYC)_pg699_WALL_STREET,_FROM_THE_ASSAY_OFFICE_TO_TRINITY_CHURCH.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%28King1893NYC%29_pg699_WALL_STREET%2C_FROM_THE_ASSAY_OFFICE_TO_TRINITY_CHURCH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:(King1893NYC) pg699 WALL STREET, FROM THE ASSAY OFFICE TO TRINITY CHURCH.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Wikimedia Commons contributor",
+  "credit": "This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright books and released to Flickr Commons by the British Library in London, England. View image on Flickr View all images from book View catalogue entry for book .",
+  "dateCreated": "1893 date QS:P571,+1893-00-00T00:00:00Z/9",
+  "description": "",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "b152ca8e83ec58c712f7636406d556613bb181af95e5795dcef617d4ecb66c89"
+}

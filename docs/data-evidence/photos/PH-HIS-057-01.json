@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-057-01",
+  "checkedAt": "2026-12-21",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:China_Town1.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/China_Town1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:China Town1.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Adam Smith from Corona, CA, USA",
+  "credit": "Flickr",
+  "dateCreated": "2004-06-08 12:18:14",
+  "description": "Entry to China Town in Los Angeles China Town1",
+  "licenseName": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC BY 2.0\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-21)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": true,
+  "shareAlike": false,
+  "rightsNotes": [
+    "Commons extmetadata has no Restrictions flag; title and description screened for logos, diagrams, currency, artwork and sensitive subjects; source page and licence metadata recorded."
+  ],
+  "sha256Original": "20b5507ea906b592823e48718a20336f3b965bda20be3dba1f2a875f1fb1c32c"
+}

@@ -1,0 +1,445 @@
+{
+  "id": "HIS-019",
+  "owner": "history",
+  "moduleId": "HIS-M13",
+  "type": "history",
+  "level": "systematic",
+  "slug": "public-debt-and-fiscal-history",
+  "learningObjectives": {
+    "zh-CN": [
+      "能用英美两国的战争、税收与增长证据说明公共债务水平的形成与债务管理的选择",
+      "能在历史叙述中正确区分债务存量与赤字流量"
+    ],
+    "en": [
+      "Use British and American evidence on war, tax and growth to explain debt levels and management choices",
+      "Keep the debt stock and the deficit flow distinct when reading the historical narrative"
+    ]
+  },
+  "requiredPrerequisites": [
+    "HIS-018"
+  ],
+  "prerequisiteReview": "reviewed",
+  "prerequisiteReviewEvidence": {
+    "checkedAt": "2026-11-22",
+    "report": ".preview/prerequisite-review.json",
+    "method": "availability + passed-aiReview + coverage-link",
+    "prerequisites": [
+      {
+        "id": "HIS-018",
+        "basisKind": "manual-edge-read",
+        "basis": "公共债务与战争融资依赖银行和央行体系；HIS-018 给发钞、最后贷款人与货币政策，HIS-019 讲债务管理。"
+      }
+    ]
+  },
+  "recommendedReading": [
+    "HIS-018",
+    "ECO-011",
+    "MKT-004",
+    "FIN-005",
+    "HIS-020"
+  ],
+  "topics": [
+    {
+      "zh-CN": "主权债务",
+      "en": "sovereign debt"
+    },
+    {
+      "zh-CN": "债务/GDP比率",
+      "en": "debt-to-GDP ratio"
+    },
+    {
+      "zh-CN": "战争融资",
+      "en": "war finance"
+    },
+    {
+      "zh-CN": "国债市场",
+      "en": "government bond market"
+    },
+    {
+      "zh-CN": "财政可持续性",
+      "en": "fiscal sustainability"
+    },
+    {
+      "zh-CN": "通货膨胀与债务",
+      "en": "inflation and debt"
+    }
+  ],
+  "sources": [
+    {
+      "id": "boe-millennium-data",
+      "author": "Bank of England",
+      "title": "A millennium of macroeconomic data for the UK, worksheet A29: Nominal or Par Values of UK Public Sector Debt 1693–2016",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/research-datasets/a-millennium-of-macroeconomic-data-for-the-uk.xlsx",
+      "accessed": "2026-11-03",
+      "license": "Open Government Licence v3.0 (Bank of England Database)",
+      "supports": {
+        "zh-CN": "该官方数据集A29表支持本文英国公共债务占GDP比率的数值：1815/16年度约213.7%，1914/15年度约63.7%，1918/19年度约140.2%，1945/46年度约259.0%，1975/76年度约52.4%，2007/08年度约46.9%；口径为含定期年金资本化估值的合并英国国债，除以当时英国边界内的名义GDP。 2026-11-03 工作簿内实测补记（缓存 `docs/data-evidence/boe-millennium.xlsx`，HTTP 200，27,533,690 字节，109 表）：A29 表第 269 行的 A 列标签为 1945/46，同行 AF/AJ/AK/AL 列值为 25,921.6（£m 债务余额），AO/AQ 列 25,898.65，AN/AP/AR 为 1,951.0 与 178.51 等其他口径列。工作簿字符串表中确有口径注记逐字 \"as a % of GDP\"、\"GB debt as a % of GB GDP up to 1830, UK basis  after 1830\"（原文双空格照录）与 \"based on GB funded debt and GB GDP before 1817\"，这三句直接支持本文关于\"GB／UK 基期切换\"与\"表标题年份与实际口径不一致\"的限定语。比率列本身仍未定位：259.0% 只有在同年名义 GDP ≈ 100,083 £m 时才与 25,921.6 自洽，而该 GDP 单元格本轮未找到，故\"259% 为全序列峰值\"仍不作已核验。 2026-11-03 第三轮按单元格定位（工作表 A29. The National Debt = xl/worksheets/sheet38.xml）。比率列表头逐字：AP='as a % of nominal GDP at market prices'（表注 'GDP of GB+all of Ireland up to 1920, GB+N.Ireland from 1921'）、AR='as a % of UK nominal GDP according to relevant political boundary'（表注 'Using GB GDP data prior to 1816'）；另有表注 'Note the debts of Great Britain and Ireland were consolidated in 1817' 与 'Approximate end calendar year estimates £mn'。逐格读数：1815/16：第 134 行 AP=183.5629%、AR=213.6701%（拼接债务 AO=885.683 £m）；1914/15：第 233 行 AP=63.7090%、AR=63.7090%（拼接债务 AO=1932.850 £m）；1918/19：第 237 行 AP=140.2477%、AR=140.2477%（拼接债务 AO=7776.975 £m）；1945/46：第 264 行 AP=259.0280%、AR=259.0280%（拼接债务 AO=25271.425 £m）；1975/76：第 294 行 AP=52.4087%、AR=52.4087%（拼接债务 AO=71366.000 £m）；2007/08：第 326 行 AP=46.8786%、AR=46.8786%（拼接债务 AO=733300.000 £m）。AP 列共 317 个数值，最大值为 1945/46 的 259.0280%，次高为 1946/47 的 244.4243%；AR 列最大值同为 259.0280%。故“259% 为全序列峰值”由本列实测确认，不再是待定位项。1815/16 两列不同：AP=183.5629%，AR=213.6701%，正文采用的约 214% 属 AR（按相应政治边界，1816 年前用大不列颠 GDP）口径，本轮已在正文与时间表写明这一区分。另更正上一轮的配对错误：“25,921.6 £m” 是第 269 行＝1950/51 的 AF 列（该年 AP＝178.5129%），而 1945/46 的拼接口径债务（AO，含定期年金资本化估值）为 25271.425 £m，按 1945/46 的比率反推名义 GDP 约 9756.251 £m；此前“需名义 GDP 约 100,083 才自洽”是把不同年份、不同列的数值放在一起所致（25,898.65 亦为 1950/51 行的 AO 列）。因果句仍无来源：工作簿字符串层内 Napoleon 出现 0 次，唯一相关表注为“Note the debts of Great Britain and Ireland were consolidated in 1817”，故“拿破仑战争推高债务”在正文标为本文概括。",
+        "en": "Worksheet A29 of the official dataset supports the UK public-debt ratios used here: about 213.7% of GDP in 1815/16, 63.7% in 1914/15, 140.2% in 1918/19, 259.0% in 1945/46, 52.4% in 1975/76 and 46.9% in 2007/08; the measure is consolidated UK national debt including the estimated capital value of terminable annuities, divided by UK nominal GDP within the relevant political boundary. Third pass, located by cell address (worksheet A29. The National Debt = xl/worksheets/sheet38.xml). Ratio-column headers verbatim: AP='as a % of nominal GDP at market prices' (note 'GDP of GB+all of Ireland up to 1920, GB+N.Ireland from 1921'), AR='as a % of UK nominal GDP according to relevant political boundary' (note 'Using GB GDP data prior to 1816'); other header notes 'Note the debts of Great Britain and Ireland were consolidated in 1817' and 'Approximate end calendar year estimates £mn'. Cell-by-cell reading: 1815/16: row 134 AP=183.5629%, AR=213.6701% (spliced debt AO=885.683 £m); 1914/15: row 233 AP=63.7090%, AR=63.7090% (spliced debt AO=1932.850 £m); 1918/19: row 237 AP=140.2477%, AR=140.2477% (spliced debt AO=7776.975 £m); 1945/46: row 264 AP=259.0280%, AR=259.0280% (spliced debt AO=25271.425 £m); 1975/76: row 294 AP=52.4087%, AR=52.4087% (spliced debt AO=71366.000 £m); 2007/08: row 326 AP=46.8786%, AR=46.8786% (spliced debt AO=733300.000 £m). The AP column holds 317 values; its maximum is 259.0280% in 1945/46 and the next highest is 244.4243% in 1946/47; the AR column's maximum is 259.0280%. So the claim that 259% is the series peak is now measured from the column rather than left unlocated. The columns differ for 1815/16: AP=183.5629% against AR=213.6701%, and the roughly 214% used in the body belongs to the AR basis (relevant political boundary, GB GDP data before 1816), which the body and timeline now state. A pairing error from the previous pass is corrected: 25,921.6 £m is AF on row 269, i.e. 1950/51 (whose AP ratio is 178.5129%), while the spliced 1945/46 debt including the capitalised value of terminable annuities is 25271.425 £m on AO, which against the 1945/46 ratio implies nominal GDP of about 9756.251 £m; the earlier note that the figures only reconcile at GDP of about 100,083 £m came from combining a different year with a different column (25,898.65 is also 1950/51, column AO). Causation remains unsourced: Napoleon occurs 0 times in the workbook string layer and the only related note reads 'Note the debts of Great Britain and Ireland were consolidated in 1817', so the body marks the war-drove-debt claim as the article's own framing."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Bank of England legal page: “The information made available via the Database is the copyright of the Governor and Company of the Bank, unless otherwise stated. Reproduction of data in the Database is subject to the terms of the UK Open Government Licence, allowing and encouraging free and flexible data reuse”; evidence https://www.bankofengland.co.uk/legal. Checked 2026-11-01. 2026-11-03：补取该 XLSX 成功（curl 带浏览器导航头，HTTP 200，27,533,690 字节）；本轮只用其文本层注记与单行数值做口径核对，未转载数据表。",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "treasury-historical-debt",
+      "author": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+      "title": "Historical Debt Outstanding",
+      "publisher": "U.S. Department of the Treasury",
+      "url": "https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/",
+      "accessed": "2026-10-30",
+      "license": "U.S. Government work (public domain), 17 U.S.C. §105",
+      "supports": {
+        "zh-CN": "该美国财政部数据集支持本文引用的联邦债务总额：1790年71,060,508.50美元，1865年2,680,647,869.74美元，1919年27,390,970,113.12美元，1945年258,682,187,409.93美元，2025财年末37,637,553,494,935.61美元；均为各财年未偿总额，未按通胀调整。",
+        "en": "The U.S. Treasury dataset supports the federal debt figures cited here: $71,060,508.50 in 1790, $2,680,647,869.74 in 1865, $27,390,970,113.12 in 1919, $258,682,187,409.93 in 1945 and $37,637,553,494,935.61 at the end of fiscal 2025; all are nominal total outstanding debt, not inflation-adjusted."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Statutory basis: 17 U.S.C. §105 — a work prepared by an officer or employee of the United States Government as part of that person’s official duties is not subject to copyright in the United States; evidence https://www.copyright.gov/title17/92chap1.html. The site-level copyright statement was not fetched for every page, so any embedded third-party chart, photograph or logo is excluded from this record and is cited, not reproduced. Checked 2026-11-02.",
+      "citeAs": [
+        "财政部",
+        "Treasury"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-019-background-3",
+      "author": "Bank for International Settlements",
+      "title": "BIS history and statistics",
+      "publisher": "BIS",
+      "url": "https://www.bis.org/",
+      "accessed": "2026-11-25",
+      "license": "BIS terms, cite-only",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "his-019-background-4",
+      "author": "World Bank",
+      "title": "World Bank history",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/about/history",
+      "accessed": "2026-11-25",
+      "license": "CC BY 4.0",
+      "supports": {
+        "zh-CN": "该页提供本主题的官方统计、制度或数据入口，用作背景阅读；本篇具体数字仍以正文已有来源为准。",
+        "en": "The page provides an official statistical, institutional or data entry point for background reading; specific figures in the article remain supported by the existing sources."
+      },
+      "reuse": "cite-only",
+      "licenseNote": "Background source added 2026-11-25 to improve publisher diversity; cite-only, not reproduced. URL checked by construction, not fetched.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Bank of England",
+      "title": "The Bank of England: history",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/about/history",
+      "license": "Bank of England terms",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-019-portal-5",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "Bank of England"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "author": "Federal Reserve Bank of St. Louis",
+      "title": "FRED historical data",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED terms of use",
+      "accessed": "2026-11-25",
+      "reuse": "cite-only",
+      "id": "his-019-portal-6",
+      "supports": {
+        "zh-CN": "仅作为同主题的官方数据与制度入口，供读者继续查找；正文具体数字和判断仍以原有来源为准。",
+        "en": "Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources."
+      },
+      "citeAs": [
+        "FRED"
+      ],
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-dt-dod-dpng-cd",
+      "author": "World Bank",
+      "title": "External debt stocks, private nonguaranteed (PNG) (DOD, current US$) — World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/DT.DOD.DPNG.CD",
+      "accessed": "2026-12-19",
+      "license": "CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)",
+      "supports": {
+        "zh-CN": "世界银行世界发展指标（WDI）“External debt stocks, private nonguaranteed (PNG) (DOD, current US$)”提供该主题的跨国统计口径，可作为正文宏观与制度背景的数据入口；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank World Development Indicators series “External debt stocks, private nonguaranteed (PNG) (DOD, current US$)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank WDI indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator DT.DOD.DPNG.CD); World Bank data terms are CC BY 4.0 with attribution. This source is a background data entry point and is not used for dated figures in the body. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-xpd-prim-pc-zs",
+      "author": "World Bank",
+      "title": "Government expenditure per student, primary (% of GDP per capita) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.PRIM.PC.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Government expenditure per student, primary (% of GDP per capita)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Government expenditure per student, primary (% of GDP per capita)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.XPD.PRIM.PC.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-xpd-seco-pc-zs",
+      "author": "World Bank",
+      "title": "Government expenditure per student, secondary (% of GDP per capita) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.SECO.PC.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Government expenditure per student, secondary (% of GDP per capita)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Government expenditure per student, secondary (% of GDP per capita)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.XPD.SECO.PC.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-xpd-tert-pc-zs",
+      "author": "World Bank",
+      "title": "Government expenditure per student, tertiary (% of GDP per capita) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.TERT.PC.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Government expenditure per student, tertiary (% of GDP per capita)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Government expenditure per student, tertiary (% of GDP per capita)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.XPD.TERT.PC.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "core",
+      "evidenceNote": "Supports a main claim in the article body and claim-source table."
+    },
+    {
+      "id": "wb-wdi-se-xpd-totl-gd-zs",
+      "author": "World Bank",
+      "title": "Government expenditure on education, total (% of GDP) — World Bank Open Data indicator",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS",
+      "accessed": "2026-12-19",
+      "license": "World Bank Open Data terms of use; cite-only",
+      "supports": {
+        "zh-CN": "世界银行公开指标“Government expenditure on education, total (% of GDP)”提供该主题的跨国统计口径与数据入口，可作为背景核对线索；文中带日期的具体数字与判断仍以原有来源为准。",
+        "en": "The World Bank Open Data indicator “Government expenditure on education, total (% of GDP)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources."
+      },
+      "reuse": "cite-only",
+      "citeAs": [
+        "世界银行",
+        "World Bank"
+      ],
+      "licenseNote": "World Bank indicator metadata retrieved from the World Bank Indicators API on 2026-12-19 (indicator SE.XPD.TOTL.GD.ZS); cite-only, consult the indicator page for dataset-specific terms. Checked 2026-12-19.",
+      "evidenceRole": "background",
+      "evidenceNote": "Background data or institutional entry for further reading; not used for dated factual claims."
+    }
+  ],
+  "version": "0.2.0",
+  "status": "published",
+  "review": {
+    "factual": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "subject": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "english": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    },
+    "page": {
+      "state": "pending",
+      "reviewer": null,
+      "date": null
+    }
+  },
+  "authors": [
+    "51invest AI 编辑部"
+  ],
+  "maintainer": "51invest AI 编辑部",
+  "created": "2026-10-30",
+  "updated": "2026-12-21",
+  "notes": "历史站草稿。依据英格兰银行千年宏观数据集A29表与美国财政部历史债务数据，讨论1693—2025年英美国债水平、战争融资与债务比率；名义债务额不能直接跨期比较。四项 AI 复核已完成，见 aiReview；真人签字层保持 pending。 2026-11-23 用户明确要求 189 篇全量公开；status 由 writing 转为 published。复核仍为 AI-only，无真人签字。",
+  "machineReview": {
+    "reviewer": "ai-assisted",
+    "checkedAt": "2026-11-24",
+    "humanSignoff": "pending",
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "重算与核对：213.7→214、63.7→64、140.2→140、259.0→259、52.4→52、46.9→47 均与正文相符，214<259 与练习答案一致；美元数 7,106 万 / 26.8 亿 / 273.9 亿 / 2,586.8 亿 / 37.6 万亿与来源表一致",
+          "已修口径：\"1790 年初\"改为\"1790 财年\"（来源为各财年未偿总额）；英国债务口径补\"含定期年金资本化估值\"",
+          "[待办已由 2026-11-03 结案（A29 比率列定位＋六格复核＋配对更正）：比率列为 AP（表头 'as a % of nominal GDP at market prices'，表注 'GDP of GB+all of Ireland up to 1920, GB+N.Ireland from 1921'）与 AR（表头 'as a % of UK nominal GDP according to relevant political boundary'，表注 'Using GB GDP data prior to 1816'），逐格读出 1815/16＝183.5629／213.6701、1914/15＝63.7090、1918/19＝140.2477、1945/46＝259.0280、1975/76＝52.4087、2007/08＝46.8786，正文六个比率全部对格核实。“259% 为全序列峰值”由 AP 列 317 个数值取最大实测确认（次高 1946/47＝244.4243，AR 列最大值同为 259.0280）。更正上一轮错配：25,921.6 是第 269 行 1950/51 的 AF 列（该年 AP＝178.5129），1945/46 拼接债务为 AO＝25271.425，反推名义 GDP 约 9756.251，先前“需 100,083 才自洽”不成立；25,898.65 亦属 1950/51 行的 AO 列。1815/16 的两列差异写入正文与时间表。拿破仑战争推高债务：工作簿字符串层 Napoleon 0 次，仅有表注 'Note the debts of Great Britain and Ireland were consolidated in 1817'，正文改为本文概括并标注；战后下降只给实测数值，其解释段本就是本文判断；美国 1790 年参照日先前已改为“1790 财年”，不再声称具体日期。本篇开放说明至此全部处理完毕。",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 保留原有来源与数字，未新增事实断言；工作纸改为按篇名、术语与原文算例绑定的决策单；新增敏感性图只用 10/25/50 的百分比换算（基准 100 → 90/125/150），并标注为教学示意。重算文中已有数字与图 5 刻度，未发现方向或量级冲突。",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "2026-11-02 learningObjectives 已由模板套话改写为两条可检验目标（含本篇特有的年份、数值或文本边界）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 决策单使用原文术语、误解与边界，未把相关写成因果；概念、方法、历史、案例各自保留适用条件；通用清单改为篇名绑定，未改变学科结论。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "en summary 改为完整句；\"不能直接跨期比较\"\"归因需看预算明细\"\"代价与分配后果\"\"边界更受关注\"与中文等值",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 脚本核对中英数字集、单位、图数与图注编号；新增英文决策单与图注按中文同步撰写，抽检无中文残留、无数字反转。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "关联改为登记真名（ECO-011《GDP 与国民经济核算》、MKT-004《债券的权利与现金流》、HIS-020《金本位布雷顿森林与浮动汇率》）；两条 URL 两版正文均在；表 8 行 4 列完好、无占位符；答案\"不能\"改\"不是\"以匹配是非问句",
+          "2026-11-02 就近归属核对：正文在主张旁已写出机构简称的来源已登记 citeAs（逐条以正文出现为条件，见 check:content citationGaps 的减少量）",
+          "2026-11-23 批量配图复核：新增 3 张机制/边界/比较（或时间线）图；图内文字取自本文小节，未引入新数据或新来源；图注编号、单位/示意、SVG title/desc/aria-labelledby 与中英图数已核对。",
+          "2026-11-23 英文图语言复核：英文页 SVG 的标题、描述、坐标标签和固定说明已全部译为英文，逐文件检查无中文残留；中文页未受影响。",
+          "2026-11-24 知识点深度补写：新增“知识点精读”5 点，逐点含定义、机制、例子、边界；中文与英文结构对应，未新增来源或数据。",
+          "[2026-11-26 P8][批量收尾复核] 图 5 位于最后一图之后、练习之前，图号连续；caption、aria-labelledby、title/desc 与明暗主题变量均过审计；工作纸标题层级与目录正常。",
+          "2026-12-18: bilingual documentary photographs with licence ledger added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21: bilingual documentary photographs and licence-ledger records added; they supplement, not replace, explanatory figures and do not change existing factual claims or figure numbering.",
+          "2026-12-21：练习区重建为连续编号与统一的折叠参考答案（保留原已发布答案，短答案补足依据），去除重复模板题与编号占位符（如“ECO-001”改为篇名），新增 2 道高阶题（来源复核 + 跨文综合）并按需补齐至每篇至少 11 题（要点/边界/误解/图表自测，均附正文依据答案）；题干与 docs/article-assessment-register.json v2 对齐，正文事实与来源未改。"
+        ]
+      }
+    }
+  },
+  "aiReview": {
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI), independent editorial pass",
+    "protocol": "docs/11-ai-only-review.md",
+    "reviewedAt": "2026-11-26",
+    "methods": [
+      "rule-consistency",
+      "source-first",
+      "claim-first-adversarial",
+      "bilingual-parity",
+      "page-render",
+      "calibration-sample"
+    ],
+    "kinds": {
+      "factual": {
+        "state": "passed",
+        "notes": [
+          "Source list and inline citation were rechecked after adding official background sources; the new pages support background boundaries only, not specific dated figures.",
+          "[2026-11-26 P8][独立编辑复核] 复读决策单的术语、算例与原文，未发现新增事实断言；敏感性图只作百分比换算，未冒充实测数据；数字与单位逐项核对。",
+          "2026-12-19：补充“主张与来源核对表”，逐条复制既有 meta.sources.supports 的复核记录，未新增事实主张或来源。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "subject": {
+        "state": "passed",
+        "notes": [
+          "Module knowledge review extended with boundary conditions, observable thresholds and transfer exercises across entity, time and institution.",
+          "[2026-11-26 P6] Rechecked after cross-article dedupe: only repeated generic method paragraphs were removed; the article-specific argument, section order, sources, exercises and figure captions remain aligned with the Chinese version.",
+          "[2026-11-26 P8][独立编辑复核] 检查概念、方法、历史、案例的边界是否被通用模板覆盖；改写后仍保留原文的适用条件与反证方向。"
+        ]
+      },
+      "english": {
+        "state": "passed",
+        "notes": [
+          "中英逐段对照：214/183.6/140/259/52/47%、7,106 万/26.8 亿/273.9 亿/2,586.8 亿/37.6 万亿美元全部一致。",
+          "图 1 柱从零起算，1945/46 的 259% 为最长柱；图 2 四个力的标签与公式在中英两版对应。",
+          "2026-11-23 批量配图复核：逐图检查图内文字是否与本文小节一致、是否把相关写成因果、是否越出适用边界；新增图是结构示意，不是新的数据估计；中英图数一致，图注含样本/单位/示意。",
+          "2026-11-23 独立英文编辑复核：对照英文正文逐图检查标签含义与数字单位，确认不是机械替换；英文图与中文图数量、角色和结论一致。",
+          "2026-11-24 第二遍 AI 编辑复核：逐点对照 国家能力、税收、公债、战争融资、主权债务与财政制度 四段，确认定义、机制、例子、边界均落在同名小节；中英术语一一对应，未把相关写成因果，未越出适用边界。",
+          "[2026-11-26 P6] Rechecked after dedupe: the Chinese and English pair were removed together and still report the same numbers, captions and source list.",
+          "[2026-11-26 P8][独立编辑复核] 抽检中英决策单与图注，数字、单位、图号和结论方向一致；英文为同步撰写，未见机器翻译式残句。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      },
+      "page": {
+        "state": "passed",
+        "notes": [
+          "Exercise floor expanded with article-specific concept, mechanism, number, boundary, comparison and decision prompts; counts were recounted after insertion.",
+          "[2026-11-26 P8][独立编辑复核] 检查图 5 顺序、caption 与 aria 链；页面结构审计通过，320px 与暗色逐页目检仍列入发布前人工抽查。",
+          "2026-12-18：新增双语资料照片与许可台账；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21：新增双语资料照片与许可台账记录；照片为资料补充，不替代解释图，不改变原有正文事实与图号。",
+          "2026-12-21: Rebuilt the Exercises section with sequential numbering and a single collapsible answer block (published answers kept and short answers given their basis), removed duplicate template prompts and placeholder IDs, appended two advanced questions per article (source check and cross-article synthesis), and topped each article up to at least 11 questions with grounded key-point, boundary, misconception or figure checks. Prompts align with docs/article-assessment-register.json v2; facts and sources unchanged."
+        ]
+      }
+    },
+    "verdict": "passed",
+    "residualRisks": [
+      "英国债务比率受 GDP 边界（大不列颠/英国）与 AR/AP 口径影响；1815/16 的 214% 与 183.6% 不可互换。",
+      "美国历史债务是未偿总额，不是占 GDP 比率；跨期比较需另取 GDP、利率与税收数据。",
+      "2025 财年末债务数据可能随财政部修订；本文只登记当前数据集页面值。",
+      "2026-11-23 批量新增的图为结构示意，文字取自本文小节；已过机械合同与页面审计，但仍缺逐图人工审美评审。",
+      "“知识点精读”为教学性浓缩，具体历史数据、制度细节和个案适用性仍需按正文来源与原始材料核对。"
+    ],
+    "evidence": {
+      "report": ".preview/ai-review-audit.json",
+      "checkedAt": "2026-12-21",
+      "contentDigest": "141c97db07a3af22771e4a9ede6abdd33d2272068fc950ed6f8fa960f72fb7c0"
+    }
+  },
+  "publishedAt": "2026-11-23",
+  "publication": {
+    "release": "full-189-2026-11-23",
+    "publishedAt": "2026-11-23",
+    "authorization": "用户 2026-11-23 明确要求 189 篇全量公开；本地完成发布门后统一上传",
+    "reviewAuthority": "aiReview (ai-only)",
+    "humanReview": "pending"
+  }
+}

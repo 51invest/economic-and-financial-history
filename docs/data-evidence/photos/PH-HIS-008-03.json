@@ -1,0 +1,17 @@
+{
+  "photoId": "PH-HIS-008-03",
+  "checkedAt": "2026-12-19",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Classroom_of_BHS.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Classroom_of_BHS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Classroom of BHS.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Hypothetical Painter",
+  "credit": "CC0",
+  "dateCreated": "2021-11-26 13:08:03",
+  "licenseName": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\" (Category:CC-Zero)",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-19)",
+  "sha256Original": "67fbdc7e819ba00e99d42d58a8c32343741294f1be204de068cceb21a17c5ec4",
+  "note": "CC0 replacement applied 2026-12-19 to lift Tier A share to >=60%; captions updated to the replacement image theme."
+}

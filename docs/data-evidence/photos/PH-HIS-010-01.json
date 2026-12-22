@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-010-01",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Defrance,_Visiting_a_nail_factory_(18th_c).jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Defrance%2C_Visiting_a_nail_factory_%2818th_c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:Defrance, Visiting a nail factory (18th c).jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Léonard Defrance",
+  "credit": "Le siècle des Lumières dans la principauté de Liège , museumcatalogus, Musée de l'Art wallon, Luik, 1980, p.71",
+  "dateCreated": "",
+  "description": "Visiting a nail factory , painted by Léonard Defrance (1735-1805).",
+  "licenseName": "Public domain",
+  "licenseUrl": "",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"Public domain\"; UsageTerms = \"Public domain\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "70401a63a5f4480e5b0359d3c4b2f3389494f3af2cc49afde8268725193f5ee4"
+}

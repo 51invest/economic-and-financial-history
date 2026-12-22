@@ -1,0 +1,24 @@
+{
+  "photoId": "PH-HIS-007-03",
+  "checkedAt": "2026-12-18",
+  "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:A_photo_of_an_19th_century_former_university_building_natural_sciences_in_Amsterdam;_high_resolution_image_by_FotoDutch_in_June_2013.jpg",
+  "sourceFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/A_photo_of_an_19th_century_former_university_building_natural_sciences_in_Amsterdam%3B_high_resolution_image_by_FotoDutch_in_June_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "pageTitle": "File:A photo of an 19th century former university building natural sciences in Amsterdam; high resolution image by FotoDutch in June 2013.jpg",
+  "institution": "Wikimedia Commons",
+  "author": "Fons Heijnsbroek",
+  "credit": "Own work",
+  "dateCreated": "2013-06-09 17:04:46",
+  "description": "A photo of an 19th century former university building of natural sciences on the Plantage Muidergracht in Amsterdam, with an urban tree behind the fence; free photo in high resolution by Fons Heijnsbroek, June 2013.",
+  "licenseName": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "evidenceQuote": "Wikimedia Commons API extmetadata LicenseShortName = \"CC0\"; UsageTerms = \"Creative Commons Zero, Public Domain Dedication\"",
+  "evidenceSource": "Wikimedia Commons MediaWiki API imageinfo extmetadata (retrieved 2026-12-18)",
+  "commercialUse": "allowed",
+  "adaptations": "allowed",
+  "attributionRequired": false,
+  "shareAlike": false,
+  "rightsNotes": [
+    "No restriction flag in Commons extmetadata; title/description screened for logos, maps, diagrams and artwork."
+  ],
+  "sha256Original": "996c276eb630181dfae2d596f386a2e066c2d8089f295861725d8da511eba087"
+}
