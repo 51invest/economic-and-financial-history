@@ -9,27 +9,15 @@ summary: "The joint-stock company separated ownership from management and brough
 
 The joint-stock company separated ownership from management and brought information asymmetry and accountability problems. This article traces double-entry bookkeeping, joint-stock trade, public disclosure and independent auditing, explaining how accounting and audit reduced outside investors’ monitoring costs.
 
-This article builds the discussion around Double-Entry Bookkeeping, Joint-Stock Company and Independent Audit. Double-entry bookkeeping links assets, liabilities, revenue and expense, allowing transactions to be checked and profit calculated; early merchants and shipping ventures used accounts to monitor agents and partners, serving both management and trust. [1][2]
-
-Putting the three on one concept map avoids replacing analysis with a slogan. Double-Entry Bookkeeping answers what object, scope and measurement convention are being discussed; Joint-Stock Company explains through which mechanism conditions affect outcomes; Independent Audit reminds the reader to check the institutional, sample and time conditions under which a conclusion holds. This is a conceptual article: it explains core concepts and shows how to separate primary evidence, measurement conventions and the author’s inference rather than offering context-free conclusions.
-
-A useful reading routine records factual claims, conditional inferences and teaching calculations in three separate columns. Factual claims should rest on a registered authoritative source or primary institutional document; conditional inferences should state the period, population and definition; teaching calculations only demonstrate substitution and comparison, not official statistics, realised returns or forecasts. This separation also helps locate which paragraph needs updating when data are revised or institutions change.
+The analysis connects Double-Entry Bookkeeping, Joint-Stock Company and Independent Audit. Double-entry bookkeeping links assets, liabilities, revenue and expense, allowing transactions to be checked and profit calculated; early merchants and shipping ventures used accounts to monitor agents and partners, serving both management and trust. [1][2]
 
 ## Intuition
 
-Think of Double-Entry Bookkeeping as the legend on a map: it does not replace the roads, but it determines how distance and direction are read. Joint-Stock Company resembles the rules connecting roads, shaping how a change travels from one node to the next; Independent Audit is like a road-condition warning that says when a route remains usable. For “A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust”, separating object, mechanism and constraint is more useful than memorising one conclusion.
-
-In everyday debate people often treat things that happen together as cause and effect. A useful intuitive guardrail is to ask three questions: first, what changed, when and under which definition; second, whether an observable behaviour or price channel links the change to the result; third, whether the result would appear even if that channel did not operate. [1][3]
-
-The analogy does not make institutional detail irrelevant. On the contrary, the map’s boundaries, scale and date affect conclusions; likewise, the legal, incentive, information and enforcement differences inside Independent Audit require primary-source checking. The formal section turns the intuition into a testable relation, and the worked example shows how numbers enter it.
+Double-entry bookkeeping records both sides of every transaction so accounts check themselves, providing a technical basis for joint-stock companies. With many shareholders, ownership and management separate and outside investors cannot watch daily operations; they rely on public disclosure and independent audit. Murky books or missing audits let agency conflicts erode trust, making capital markets hard to expand.
 
 ## Formal expression
 
-To make the logic auditable, write the core relationship as a conditional expression: $R = B(1+r)$, where $B$ is the base state, $r$ the relative change and $R$ the resulting value. In the teaching example, the low scenario is 87, the base is 100, the high scenario is 112 and the stress scenario is 71, all in index points. The numbers only show how to substitute, compare and recompute; they are not measured data.
-
-Structurally, Double-Entry Bookkeeping corresponds to variable definition and measurement, Joint-Stock Company to the transmission from conditions to outcomes, and Independent Audit to the domain, boundary and error sources. When reading “A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust”, record the numerator and denominator, nominal versus real values, stocks versus flows, sample period and comparison base. If one of these changes, two similar-looking numbers can mean different things.
-
-Distinguish accounting identities from behavioural causation. An identity shows how variables are defined, such as a gap and percentage calculated from a base and an outcome; a causal claim requires ruling out simultaneous shocks, reverse causation and selection. Keeping the two separate avoids both substituting a formula for evidence and dismissing a conditional mechanism simply because other factors exist. The registered sources [1][2][3][4][5] support definitions, mechanisms or institutional background, with their division of labour shown in the final table.
+Writing the relation as a conditional function gives Independent audit = F(Double-entry bookkeeping, Joint-stock company, Disclosure; other conditions). Comparative statics depend on the marginal response at each link; the teaching scenarios in the worked example (Opaque books/Baseline/Double-entry + audit/Agency conflict: 58/76/96/52 investor-trust index points) only illustrate this relation and are not measured data.
 
 ## Conditions
 
@@ -37,24 +25,20 @@ Company law, tax and capital-market paths differ; early audit was often sharehol
 
 Joint-stock companies raised long-term capital through transferable shares and limited liability but also produced inflated promoter assets, self-dealing directors and speculative fraud; registration, disclosure and director duties strengthened after crises. [2][3]
 
-The statements above hold only where definitions agree, units agree and the sample covers the target object. If coverage, base period, policy rules or market structure change, direct comparison mistakes a definitional difference for behavioural change. When conditions fail, downgrade a definite claim to a conditional statement saying for which definition, period and population it holds, add a comparison, robustness check or new verifiable material, and label inferences beyond registered sources as hypotheses to test.
-
-External validity also needs checking. Before moving a relation observed in one sample or period to another country, group or institutional setting, compare whether the key variables remain in the same range, whether enforcement and incentives are comparable, and whether data collection definitions match. With spillovers, general-equilibrium effects or long-run adaptation, the local estimate may no longer apply, so report alternative specifications and boundary conditions instead of presenting the result as a universal law.
-
 ## Worked example
 
-Use the same teaching assumptions: base 100, low 87, high 112 and stress 71, in index points. Check that these numbers match figures 1, 2 and 3, then recompute: the high-minus-base gap is 112 − 100 = 12 index points, and the percentage change is (12 ÷ 100) × 100% = 12.0%; the stress-minus-base gap is 71 − 100 = -29 index points, and the percentage change is (-29 ÷ 100) × 100% = -29.0%.
+Joint-stock companies separate ownership from management and create information asymmetry. Single-entry records without independent verification score 58 on investor trust; the baseline 76; double-entry bookkeeping, periodic disclosure and independent audit reduce monitoring costs and reach 96; agent diversion with sham audits cuts it to 52. Books are both a management tool and an institutional proof of accountability to outside investors.
 
-| Scenario | Value (index points) | Difference vs base | Percent vs base |
+| Scenario | Value (investor-trust index points) | Difference vs baseline | Percent vs baseline |
 | --- | --- | --- | --- |
-| Low | 87 | -13 | -13.0% |
-| Base | 100 | 0 | 0.0% |
-| High | 112 | 12 | 12.0% |
-| Stress | 71 | -29 | -29.0% |
+| Opaque books | 58 | -18 | -23.7% |
+| Baseline | 76 | 0 | 0.0% |
+| Double-entry + audit | 96 | +20 | 26.3% |
+| Agency conflict | 52 | -24 | -31.6% |
 
-The point is not memorising four results but seeing why each step is set up: $B$ is the base, $r$ the relative change and $R$ the result. For “A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust”, 87, 112 and 71 are teaching assumptions used to display deviations; read together with the mechanism chain in figure 1 and the scenario comparison in figure 2, they help check whether definitions agree, whether the direction is plausible and which intermediate links need separate empirical evidence.
+Taking Baseline (76 investor-trust index points) as the baseline, Double-entry + audit is 96: the difference is 96 − 76 = +20 (investor-trust index points), or (+20 ÷ 76) × 100% = 26.3%; Agency conflict is 52, a difference of 52 − 76 = -24 (investor-trust index points), or (-24 ÷ 76) × 100% = -31.6%. Accounting and auditing historically lowered outside investors' monitoring costs; explain the rise of joint-stock companies through double-entry books, disclosure, audit and limited liability together.
 
-If the assumptions are replaced in a research note, state the source, unit and period of the new numbers first, then recompute gaps and percentages. Do not label the stress scenario as a forecast or an official scenario: it only demonstrates sensitivity. When comparing data from two sources, align definitions, base periods and currencies and record revision vintages; otherwise a gap may reflect statistical treatment more than economic mechanism.
+The table for "A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust" recomputes teaching assumptions in investor-trust index points to show how definitions, units and the baseline shape comparisons; the values are not measured data, official statistics or forecasts.
 
 ## Common misreadings
 
@@ -62,96 +46,127 @@ Equating double-entry bookkeeping with modern financial reporting, or assuming f
 
 Independent audit grew with railways, banks and insurers, and audit opinions plus reporting standards lowered investor risk, yet independence, fee dependence and expectation gaps persist; accounting rules themselves change after crises. [4][5]
 
-Common misreadings also include treating correlation as causation, nominal changes as real changes, teaching examples as measured data, or ignoring that a source supports only what it explicitly states. [1][5] The fix is not more assertions but separating layers of evidence: what the source directly states, what the formula assumes, what the teaching example demonstrates and what the author infers. For Double-Entry Bookkeeping, Joint-Stock Company and Independent Audit, if these layers are mixed, separate them first; if sources cover definitions but not current data, add verifiable material instead of hiding the gap in complex wording.
-
-When reviewing “A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust”, turn each step into a checkable question: does the definition match a registered source? What are the unit, base period and denominator? Which link in the mechanism is only the author’s inference? Would the conclusion hold under another sample, period or institutional setting? Registered sources can be updated or revised, so keep access dates and versions; judgements beyond the five registered sources should be stated as hypotheses rather than hidden behind “research shows”.
-
 ## Related
 
-- Prerequisite and related reading: HIS-001 (How to Read Economic History and the History of Economic Thought).
+- Prerequisite: HIS-001 (How to Read Economic History and the History of Economic Thought); related reading: HIS-021 (A History of Joint-Stock Companies and Securities Markets); HIS-023 (A History of Futures, Options and Risk Transfer).
 
 ## Figures
 
-The three figures check the mechanism, comparison and numeric review in this article; all numbers are one set of teaching assumptions, not measured data.
+The three figures show the mechanism chain, scenario comparison and numeric review for "A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust"; figures 2 and 3 use one set of teaching assumptions in investor-trust index points, not empirical data.
 
 <figure>
   <svg role="img" aria-labelledby="his-090-en-1-title his-090-en-1-desc" viewBox="0 0 460 280" width="100%">
     <title id="his-090-en-1-title">A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust Figure 1</title>
-    <desc id="his-090-en-1-desc">Figure 1: Mechanism chain (Double-Entry Bookkeeping–Joint-Stock Company–Independent Audit). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <rect x="14" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.23"/><text x="60" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Double-…</text><text x="60" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Start 87</text>
-    <line x1="106" y1="123" x2="136" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="136" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.40"/><text x="182" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Joint-S…</text><text x="182" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Mechanism 100</text>
-    <line x1="228" y1="123" x2="258" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="258" y="92" width="92" height="62" rx="8" fill="var(--accent)" opacity="0.58"/><text x="304" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Indepen…</text><text x="304" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">Transmission 112</text>
-    <line x1="350" y1="123" x2="374" y2="123" stroke="var(--muted)" stroke-width="2"/>
-    <rect x="374" y="92" width="72" height="62" rx="8" fill="var(--border)" opacity="0.55"/><text x="410" y="115" font-size="9.5" text-anchor="middle" fill="var(--text)" font-family="inherit">Outcome</text><text x="410" y="137" font-size="11" text-anchor="middle" fill="var(--text)" font-family="inherit">71</text>
-    <text x="230" y="196" font-size="10" text-anchor="middle" fill="var(--muted)" font-family="inherit">Double-E… → Joint-St… → Independ…</text>
-    <text x="230" y="232" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">All values are one teaching assumption, not measured data</text>
+    <desc id="his-090-en-1-desc">Figure 1 shows the mechanism chain in &quot;A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust&quot;: Double-entry bookkeeping, Joint-stock company, Disclosure, Independent audit; conceptual only, with no numeric values.</desc>
+    <rect x="8" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.23"/>
+    <text x="58" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Double-entry</text>
+    <text x="58" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">bookkeeping</text>
+    <text x="58" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Input</text>
+    <line x1="108" y1="123" x2="120" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="120" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.40"/>
+    <text x="170" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Joint-stock</text>
+    <text x="170" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">company</text>
+    <text x="170" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Link</text>
+    <line x1="220" y1="123" x2="232" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="232" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.58"/>
+    <text x="282" y="120" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Disclosure</text>
+    <text x="282" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Constraint</text>
+    <line x1="332" y1="123" x2="344" y2="123" stroke="var(--muted)" stroke-width="2"/>
+    <rect x="344" y="92" width="100" height="62" rx="8" fill="var(--accent)" opacity="0.55"/>
+    <text x="394" y="113" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">Independent</text>
+    <text x="394" y="125" font-size="8.6" text-anchor="middle" fill="var(--text)" font-family="inherit">audit</text>
+    <text x="394" y="141" font-size="8.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Outcome</text>
+    <text x="230" y="198" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Double-entry → Joint-stock → Disclosure → Independent</text>
+    <text x="230" y="232" font-size="9.2" text-anchor="middle" fill="var(--muted)" font-family="inherit">Schematic: mechanism analysis; no empirical values</text>
   </svg>
-  <figcaption>Figure 1: Mechanism chain (Double-Entry Bookkeeping–Joint-Stock Company–Independent Audit). Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 1: Mechanism-chain schematic starting from &quot;Double-entry bookkeeping&quot;. Unit: conceptual schematic; Sample: mechanism analysis in this article; Source: registered source list; no empirical values.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="his-090-en-2-title his-090-en-2-desc" viewBox="0 0 460 280" width="100%">
     <title id="his-090-en-2-title">A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust Figure 2</title>
-    <desc id="his-090-en-2-desc">Figure 2: Scenario comparison (low, base, high and stress). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <text x="24" y="80" font-size="10" fill="var(--text)" font-family="inherit">Low 87</text><rect x="140" y="68" width="150" height="18" rx="4" fill="var(--accent)" opacity="0.35"/><text x="298" y="82" font-size="10" fill="var(--muted)" font-family="inherit">87 index points</text>
-    <text x="24" y="124" font-size="10" fill="var(--text)" font-family="inherit">Base 100</text><rect x="140" y="112" width="176" height="18" rx="4" fill="var(--accent)" opacity="0.50"/><text x="324" y="126" font-size="10" fill="var(--muted)" font-family="inherit">100 index points</text>
-    <text x="24" y="168" font-size="10" fill="var(--text)" font-family="inherit">High 112</text><rect x="140" y="156" width="200" height="18" rx="4" fill="var(--accent)" opacity="0.65"/><text x="348" y="170" font-size="10" fill="var(--muted)" font-family="inherit">112 index points</text>
-    <text x="24" y="212" font-size="10" fill="var(--text)" font-family="inherit">Stress 71</text><rect x="140" y="200" width="124" height="18" rx="4" fill="var(--accent)" opacity="0.80"/><text x="272" y="214" font-size="10" fill="var(--muted)" font-family="inherit">71 index points</text>
-    <text x="230" y="258" font-size="9.5" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: base, deviation, then stress</text>
+    <desc id="his-090-en-2-desc">Figure 2 compares teaching-example scenarios for &quot;A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust&quot;: Opaque books 58, Baseline 76, Double-entry + audit 96, Agency conflict 52, in investor-trust index points; values are teaching assumptions.</desc>
+    <text x="12" y="81" font-size="8.2" fill="var(--text)" font-family="inherit">Opaque books</text>
+    <rect x="180" y="68" width="103" height="18" rx="4" fill="var(--accent)" opacity="0.35"/>
+    <text x="289" y="81" font-size="8.5" fill="var(--muted)" font-family="inherit">58</text>
+    <text x="12" y="125" font-size="8.2" fill="var(--text)" font-family="inherit">Baseline</text>
+    <rect x="180" y="112" width="135" height="18" rx="4" fill="var(--accent)" opacity="0.49"/>
+    <text x="321" y="125" font-size="8.5" fill="var(--muted)" font-family="inherit">76</text>
+    <text x="12" y="169" font-size="8.2" fill="var(--text)" font-family="inherit">Double-entry + audit</text>
+    <rect x="180" y="156" width="170" height="18" rx="4" fill="var(--accent)" opacity="0.63"/>
+    <text x="356" y="169" font-size="8.5" fill="var(--muted)" font-family="inherit">96</text>
+    <text x="12" y="213" font-size="8.2" fill="var(--text)" font-family="inherit">Agency conflict</text>
+    <rect x="180" y="200" width="92" height="18" rx="4" fill="var(--accent)" opacity="0.77"/>
+    <text x="278" y="213" font-size="8.5" fill="var(--muted)" font-family="inherit">52</text>
+    <text x="230" y="258" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Reading order: baseline, deviations, then stress</text>
   </svg>
-  <figcaption>Figure 2: Scenario comparison (low, base, high and stress), comparing relative changes under alternative assumptions. Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 2: Scenario comparison for the teaching example (58 / 76 / 96 / 52). Unit: investor-trust index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 <figure>
   <svg role="img" aria-labelledby="his-090-en-3-title his-090-en-3-desc" viewBox="0 0 460 280" width="100%">
     <title id="his-090-en-3-title">A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust Figure 3</title>
-    <desc id="his-090-en-3-desc">Figure 3: Numeric review of the teaching example (four scenarios). Unit: index points; sample: teaching example; source: article example and source list; values are teaching assumptions, not official statistics.</desc>
-    <line x1="34" y1="218" x2="426" y2="218" stroke="var(--border)" stroke-width="1"/><rect x="58" y="134" width="52" height="84" rx="4" fill="var(--accent)" opacity="0.55"/><text x="84" y="127" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">87</text><text x="84" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Low 87</text><rect x="150" y="121" width="52" height="97" rx="4" fill="var(--accent)" opacity="0.65"/><text x="176" y="114" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">100</text><text x="176" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Base 100</text><rect x="242" y="109" width="52" height="109" rx="4" fill="var(--accent)" opacity="0.75"/><text x="268" y="102" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">112</text><text x="268" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">High 112</text><rect x="334" y="149" width="52" height="69" rx="4" fill="var(--accent)" opacity="0.85"/><text x="360" y="142" font-size="10" text-anchor="middle" fill="var(--text)" font-family="inherit">71</text><text x="360" y="238" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Stress 71</text><text x="230" y="266" font-size="9" text-anchor="middle" fill="var(--muted)" font-family="inherit">Check order: definition → unit → scenario → source</text>
+    <desc id="his-090-en-3-desc">Figure 3 reviews four teaching-example scenarios for &quot;A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust&quot;: Opaque books 58, Baseline 76, Double-entry + audit 96, Agency conflict 52, baseline 76, in investor-trust index points.</desc>
+    <line x1="28" y1="220" x2="438" y2="220" stroke="var(--border)" stroke-width="1"/>
+    <rect x="40" y="164" width="56" height="56" rx="4" fill="var(--accent)" opacity="0.5"/>
+    <text x="68" y="157" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">58</text>
+    <text x="68" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Opaque</text>
+    <text x="68" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">books</text>
+    <rect x="145" y="115" width="56" height="105" rx="4" fill="var(--accent)" opacity="0.62"/>
+    <text x="173" y="108" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">76</text>
+    <text x="173" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline</text>
+    <rect x="250" y="60" width="56" height="160" rx="4" fill="var(--accent)" opacity="0.74"/>
+    <text x="278" y="53" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">96</text>
+    <text x="278" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Double-entry</text>
+    <text x="278" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">+ audit</text>
+    <rect x="355" y="180" width="56" height="40" rx="4" fill="var(--accent)" opacity="0.86"/>
+    <text x="383" y="173" font-size="8.8" text-anchor="middle" fill="var(--text)" font-family="inherit">52</text>
+    <text x="383" y="238" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Agency</text>
+    <text x="383" y="248" font-size="8" text-anchor="middle" fill="var(--muted)" font-family="inherit">conflict</text>
+    <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">Baseline 76; verification only, not a forecast</text>
   </svg>
-  <figcaption>Figure 3: Numeric review of the teaching example (four scenarios), checking base, gaps and percentages. Unit: index points; sample: teaching example; source: article example and registered source list; values are teaching assumptions, not official statistics.</figcaption>
+  <figcaption>Figure 3: Numeric review of the teaching example (baseline 76). Unit: investor-trust index points; Sample: teaching assumptions, not empirical data; Source: this article's worked example.</figcaption>
 </figure>
 
 ## Exercises
 
-1. **Concept check.** Define Double-Entry Bookkeeping and Joint-Stock Company in two sentences each and explain why the article adds Independent Audit as a boundary condition.
-2. **Mechanism chain.** Write the chain from condition to outcome through Double-Entry Bookkeeping, Joint-Stock Company and Independent Audit in four steps, and add one falsification condition that would break the chain.
-3. **Numeric recomputation (high case).** The teaching example gives base 100, low 87, high 112 and stress 71 (unit: index points). Compute the high-minus-base gap and percentage change to one decimal place, and explain whether it can be called measured growth.
-4. **Numeric recomputation (stress case).** Compute the gap and ratio between stress 71 and low 87 to two decimals, then compute the stress percentage change versus base to one decimal place.
-5. **Role of a source.** What role does source [1], Industrial Revolution, play in this article? Can it alone establish every causal or historical judgement?
-6. **Figure check.** Compare 87, 100, 112 and 71 in figures 2 and 3, state their evidence type and correct the claim that the stress scenario is a forecast.
-7. **Definition checklist.** Which four pieces of measurement information are needed to audit any key number here? State one evidence limitation made explicit in the article.
-8. **Alternative explanations.** For Joint-Stock Company, list two alternative explanations that could remove or reverse the apparent relation, and give one testable implication for each.
-9. **Paired reading.** When reading this article beside HIS-001, if one uses nominal values and the other real values, what conversion is required before comparison, and why is direct comparison misleading?
-10. **Transport boundary.** Before moving the conclusion on Independent Audit to another institutional setting, which three conditions should be checked? Rewrite the original claim as one conditional hypothesis.
-11. **Review workflow.** Design a minimal four-step workflow from primary material to figures and tables for this article, and identify the step where a teaching example is most easily mislabelled as measured data.
+1. **Condition versus conclusion.** The article writes the link from "Double-entry bookkeeping" to "Independent audit" as a conditional chain. If someone sees improvement in "Double-entry bookkeeping" and concludes that "Independent audit" must rise, which two intermediate links are being ignored? Explain using the article's definitions.
+2. **Mechanism chain across scenarios.** Compare "Opaque books" with "Double-entry + audit": how do Joint-stock company and Disclosure change, and how do those changes push Independent audit to different levels? Answer in four steps and give one condition that would break the chain.
+3. **Numeric recomputation (Double-entry + audit).** The worked example gives Opaque books 58, Baseline 76, Double-entry + audit 96 and Agency conflict 52 (unit: investor-trust index points). Compute the gap and percentage change of Double-entry + audit versus the baseline to one decimal place, and state the evidential status of these numbers.
+4. **Numeric recomputation (Agency conflict).** Compute the gap and ratio between Agency conflict 52 and Opaque books 58 (ratio to two decimals), then compute the percentage change of Agency conflict versus baseline 76 (one decimal place). Why is Agency conflict not necessarily the lowest value?
+5. **Role of source [1].** Source [1] is "Industrial Revolution" (Encyclopaedia Britannica). What kind of claim about "Double-entry bookkeeping" or "Joint-stock company" can it help verify, and why can it not establish the whole causal chain by itself?
+6. **Figure check.** Figures 2 and 3 both display 58, 76, 96 and 52 (Opaque books, Baseline, Double-entry + audit, Agency conflict; unit: investor-trust index points). What type of evidence are these numbers? If a report says the Agency conflict scenario is a forecast, how should it be corrected?
+7. **Measurement checklist.** If someone wants to reproduce table 1's four scenarios with new data, which four pieces of measurement information must be recorded? State one evidential limitation the article already makes explicit.
+8. **Alternative explanations.** The article's core judgement is: "Accounting and auditing historically lowered outside investors' monitoring costs; explain the rise of joint-stock companies through double-entry books, disclosure, audit and limited liability together." Propose two alternative explanations that could weaken or reverse this judgement, each with one testable implication.
+9. **Paired reading.** This article's related reading includes HIS-021 ("A History of Joint-Stock Companies and Securities Markets"). Which two measurement conventions must be aligned before comparing the two pieces, and which link of the "Joint-stock company → Disclosure" chain may be missing in the other topic?
+10. **Transfer boundary.** Before moving the conclusion about "Independent audit" to another country, industry or period, which three conditions should be checked? Rewrite the core judgement "Accounting and auditing historically lowered outside investors' monitoring costs; explain the rise of joint-stock companies through double-entry books, disclosure, audit and limited liability together." as one conditional, testable hypothesis.
+11. **Review workflow.** A colleague wants to cite the numbers in figure 2 and table 1 in a research memo. Design a four-step review workflow and identify where the teaching scenario Agency conflict (52 investor-trust index points) is most likely to be mislabelled as measured data.
 
 ## Answers and scoring guide
 
-1. **Model answer:** Double-Entry Bookkeeping sets object and definition, Joint-Stock Company links conditions to outcomes and Independent Audit limits the domain; they are not interchangeable (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-2. **Model answer:** a condition changes through Joint-Stock Company, altering incentives, prices or information, producing a directional outcome bounded by Independent Audit; the falsifier should name which link can fail (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-3. **Model answer:** gap 112 − 100 = 12 index points; percentage (12 ÷ 100) × 100% = 12.0%. This is a teaching assumption, not measured growth (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-4. **Model answer:** gap 71 − 87 = -16 index points; ratio 71 ÷ 87 ≈ 0.82; percentage versus base (71 − 100) ÷ 100 × 100% = -29.0% (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-5. **Model answer:** source [1] is used to check definitions, measurement conventions or institutional background; it cannot alone prove every causal or historical claim, which needs primary data, counterfactuals and cross-sources (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-6. **Model answer:** the numbers in figures 2 and 3 are one set of teaching assumptions in index points, not official statistics or forecasts; describe them as stress-scenario teaching assumptions with unit and base (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-7. **Model answer:** unit (index points), denominator or base (100), time range and frequency, and coverage; the article explicitly limits the numbers to a teaching assumption (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-8. **Model answer:** alternatives include definition change, sample selection or reverse causation; each needs a testable implication such as differences shrinking after harmonising definitions or becoming unstable under an external shock (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-9. **Model answer:** convert nominal values into real values with the same price index or a common base period, and name the index and base; direct comparison mistakes price changes for quantity differences (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-10. **Model answer:** check information availability, comparability of incentives and constraints, and legal or institutional enforcement, then rewrite as “under … conditions, it may …” (4 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
-11. **Model answer:** minimal workflow: source and claim → definition, unit and denominator → recompute four scenarios → compare captions and source table → record versions; captions and body labels are most error-prone (5 points). **Scoring guide:** complete points, separating source facts from teaching assumptions. **Common mistake:** treating the teaching example as measured data or ignoring definitions and boundaries.
+1. **Model answer:** That conclusion does not follow directly. The chain is "Double-entry bookkeeping" → "Joint-stock company" → "Disclosure" → "Independent audit"; unless "Joint-stock company" or "Disclosure" also changes, improvement at the start does not pass through to the outcome. **Scoring guide:** Accurate concept and complete chain (2 points); names the missing links (1 point); precise, non-absolute wording (1 point). **Common mistake:** Treating improvement in the first indicator as proof of the final outcome while skipping the intermediate links.
+2. **Model answer:** Under "Opaque books", the combination of Joint-stock company and Disclosure leaves Independent audit at 58 (investor-trust index points); under "Double-entry + audit" both improve and Independent audit reaches 96. The chain breaks if Joint-stock company is offset by an external institutional or price shock, or if Disclosure cannot adjust. **Scoring guide:** Complete four-link transmission (2 points); compares the two scenarios (1 point); gives a plausible break condition (1 point). **Common mistake:** Writing only that one scenario is worse and the other better, without explaining how the effect travels.
+3. **Model answer:** Gap 96 − 76 = +20 (investor-trust index points); percentage change (+20 ÷ 76) × 100% = 26.3%. This is a recomputation under teaching assumptions, not measured growth or a forecast. **Scoring guide:** Correct gap (1 point); correct percentage and denominator (1 point); identifies teaching-assumption status (1 point); unit and baseline clear (1 point). **Common mistake:** Using the wrong denominator for percentage change, or presenting the teaching value as measured data.
+4. **Model answer:** Gap 52 − 58 = -6 (investor-trust index points); ratio 52 ÷ 58 ≈ 0.90; versus baseline (52 − 76) ÷ 76 × 100% = -31.6%. Agency conflict (52) is above the lowest Opaque books (58); "stress" describes the shock direction, not a guaranteed lowest rank. **Scoring guide:** Correct gap and ratio (2 points); correct percentage versus baseline (1 point); explains label-versus-value distinction (1 point). **Common mistake:** Assuming the stress scenario must have the lowest number, or confusing a ratio with a percentage.
+5. **Model answer:** Source [1] can check definitions, measurement conventions or institutional background tied to "Double-entry bookkeeping" and "Joint-stock company". As a registered source it does not warrant every inference in the article: it cannot alone establish the causal chain from "Disclosure" to "Independent audit", and the teaching value 76 is not attributed to it. **Scoring guide:** Specific verification role (2 points); notes limits for the causal chain (1 point); separates source from teaching example (1 point). **Common mistake:** Treating the source as backing every conclusion, or attributing the teaching numbers to it.
+6. **Model answer:** They are a numeric recomputation under one set of teaching assumptions: figure 2 compares scenarios and figure 3 checks deviations around baseline 76. They are not official statistics or forecasts. Rewrite the claim as a teaching scenario in investor-trust index points with Agency conflict set to 52, and note that it is not measured data. **Scoring guide:** Identifies teaching-assumption status (2 points); corrects the forecast claim (1 point); gives unit or baseline (1 point). **Common mistake:** Describing the numbers in figures 2 and 3 as official statistics or future forecasts.
+7. **Model answer:** Record: (i) the definition of Independent audit; (ii) the unit (investor-trust index points) and baseline scenario (Baseline = 76); (iii) the four scenario labels and values (Opaque books, Baseline, Double-entry + audit, Agency conflict); and (iv) the status of the data as teaching assumptions, not measured or official statistics. The article states these values only illustrate definitions, units and comparisons, not real outcomes. **Scoring guide:** Four items including unit and baseline (3 points); accurate statement of the evidential limitation (1 point). **Common mistake:** Copying the four numbers without recording the unit, baseline and scenario definitions.
+8. **Model answer:** One rival explanation is an external shock outside "Double-entry bookkeeping" that moves both "Joint-stock company" and "Independent audit", making correlation look like causation; another is a change in sample coverage or measurement conventions that distorts "Disclosure". Testable implications: after controlling for the external shock or using a consistent definition, the difference in Independent audit should shrink; a replication on independent data should show the same sign. **Scoring guide:** Two specific alternative explanations (2 points); one testable implication for each (2 points). **Common mistake:** Repeating the article conclusion without offering a rival mechanism that data could refute.
+9. **Model answer:** Align conceptual definitions and measurement conventions first, then the time period (including nominal versus real terms, currency and units). Check whether the other topic actually contains the "Joint-stock company" and "Disclosure" transmission links; if a link is missing or defined differently, compare the two only side by side and do not transfer the investor-trust index points numbers directly. **Scoring guide:** Names two measurement conventions (2 points); identifies the missing link or mechanism difference (2 points). **Common mistake:** Comparing the two articles’ numbers directly without checking definitions, periods and units.
+10. **Model answer:** Check (i) whether "Joint-stock company" operates in the same way in the target setting; (ii) whether the constraints or costs behind "Disclosure" are comparable; and (iii) whether the measurement convention and baseline (76) for investor-trust index points are consistent. Conditional hypothesis: if these three conditions hold, then "Accounting and auditing historically lowered outside investors' monitoring costs; explain the rise of joint-stock companies through double-entry books, disclosure, audit and limited liability together."; if any fails, the conclusion must be retested. **Scoring guide:** Three specific conditions (2 points); correct conditional hypothesis (2 points). **Common mistake:** Presenting the conclusion as an unconditional law, or saying only that the setting differs without naming the link.
+11. **Model answer:** Steps: (i) match sources [1]–[5] to the claims they support; (ii) confirm the unit (investor-trust index points), baseline (Baseline = 76) and four scenario labels; (iii) independently recompute gaps and percentages (e.g. 96 − 76 = +20, 26.3%); (iv) check captions, summary and source-limit notes, and record the version. The final step is most error-prone: diagrams and teaching examples get rewritten as measured data or forecasts. **Scoring guide:** Complete four-step workflow (3 points); identifies the error-prone step and why (1 point). **Common mistake:** Skipping recomputation or adding captions and source limits last, letting teaching numbers pass as measured data.
 
 ## Source-to-claim map
 
 | Source | Main claims it supports |
 | --- | --- |
-| [1] Industrial Revolution（Encyclopaedia Britannica） | Used to check the definition, convention or institutional background for claim 1; not an endorsement of every conclusion in the article. |
-| [2] An Inquiry into the Nature and Causes of the Wealth of Nations（Project Gutenberg eBook 3300 (original work published 1776)） | Used to check the definition, convention or institutional background for claim 2; not an endorsement of every conclusion in the article. |
-| [3] On the Principles of Political Economy and Taxation（Econlib (3rd edition, 1821; original work published 1817)） | Used to check the definition, convention or institutional background for claim 3; not an endorsement of every conclusion in the article. |
-| [4] How to Read a 10-K（Investor.gov (U.S. Securities and Exchange Commission)） | Used to check the definition, convention or institutional background for claim 4; not an endorsement of every conclusion in the article. |
-| [5] OECD data（OECD） | Used to check the definition, convention or institutional background for claim 5; not an endorsement of every conclusion in the article. |
+| [1] Industrial Revolution (Encyclopaedia Britannica) | checks definitions, conventions or institutional background for "Double-entry bookkeeping" and "Joint-stock company"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [2] An Inquiry into the Nature and Causes of the Wealth of Nations (Project Gutenberg eBook 3300 (original work published 1776)) | checks institutional facts and measurement conventions behind "Joint-stock company" that bound the mechanism; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [3] On the Principles of Political Economy and Taxation (Econlib (3rd edition, 1821; original work published 1817)) | checks evidence or measurement conventions linking "Disclosure" to "Independent audit"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [4] How to Read a 10-K (Investor.gov (U.S. Securities and Exchange Commission)) | offers alternative explanations, cross-case context or background for "Independent audit"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
+| [5] OECD data (OECD) | adds research background and further-reading leads on "Double-entry bookkeeping"; support is limited to what the source itself covers and is not an endorsement of every conclusion. |
 
-The sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
+For "A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust", the sources are used only for the definitions, conventions and background they cover; teaching examples and author inference are labelled separately and not attributed to any source.
 
 ## Archival and documentary photographs
 
