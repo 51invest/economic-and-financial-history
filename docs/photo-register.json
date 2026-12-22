@@ -505,7 +505,8 @@
       "id": "PH-HIS-004-03",
       "status": "verified",
       "articleIds": [
-        "HIS-004"
+        "HIS-004",
+        "HIS-082"
       ],
       "topicIds": [],
       "role": "archival",
@@ -781,7 +782,8 @@
       "id": "PH-HIS-006-03",
       "status": "verified",
       "articleIds": [
-        "HIS-006"
+        "HIS-006",
+        "HIS-088"
       ],
       "topicIds": [],
       "role": "archival",
@@ -1224,7 +1226,8 @@
       "id": "PH-HIS-009-02",
       "status": "verified",
       "articleIds": [
-        "HIS-009"
+        "HIS-009",
+        "HIS-086"
       ],
       "topicIds": [],
       "role": "archival",
@@ -1279,7 +1282,8 @@
       "id": "PH-HIS-009-03",
       "status": "verified",
       "articleIds": [
-        "HIS-009"
+        "HIS-009",
+        "HIS-090"
       ],
       "topicIds": [],
       "role": "archival",
@@ -2049,10 +2053,12 @@
       "id": "PH-HIS-017-01",
       "status": "verified",
       "articleIds": [
-        "HIS-017"
+        "HIS-017",
+        "HIS-081"
       ],
       "topicIds": [
-        "TOPIC-GOLD-PRECIOUS-METALS"
+        "TOPIC-GOLD-PRECIOUS-METALS",
+        "TOPIC-X02-BOOM-BUST-POLICY-ORDER"
       ],
       "role": "archival",
       "assetBase": "/photos/PH-HIS-017-01/",
@@ -2106,7 +2112,8 @@
       "id": "PH-HIS-017-02",
       "status": "verified",
       "articleIds": [
-        "HIS-017"
+        "HIS-017",
+        "HIS-087"
       ],
       "topicIds": [
         "TOPIC-GOLD-PRECIOUS-METALS"
@@ -2391,7 +2398,8 @@
       "id": "PH-HIS-019-01",
       "status": "verified",
       "articleIds": [
-        "HIS-019"
+        "HIS-019",
+        "HIS-084"
       ],
       "topicIds": [],
       "role": "archival",
@@ -3001,7 +3009,8 @@
       "id": "PH-HIS-024-01",
       "status": "verified",
       "articleIds": [
-        "HIS-024"
+        "HIS-024",
+        "HIS-089"
       ],
       "topicIds": [],
       "role": "archival",
@@ -7955,7 +7964,8 @@
       "id": "PH-HIS-041-03",
       "status": "verified",
       "articleIds": [
-        "HIS-041"
+        "HIS-041",
+        "HIS-083"
       ],
       "topicIds": [],
       "role": "archival",
@@ -8011,7 +8021,8 @@
       "id": "PH-HIS-033-03",
       "status": "verified",
       "articleIds": [
-        "HIS-033"
+        "HIS-033",
+        "HIS-085"
       ],
       "topicIds": [],
       "role": "archival",
