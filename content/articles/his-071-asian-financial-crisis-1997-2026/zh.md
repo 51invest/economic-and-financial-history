@@ -188,6 +188,8 @@ summary: "复盘泰铢贬值与危机扩散，分析资本账户开放、短期�
 
 <div data-photo="PH-HIS-017-03"></div>
 
+<div data-photo="PH-HIS-071-02"></div>
+
 ## 来源
 
 1. Federal Reserve History. *The Asian Financial Crisis*. Federal Reserve History. <https://www.federalreservehistory.org/essays/asian-financial-crisis>（访问日期：2026-12-22）

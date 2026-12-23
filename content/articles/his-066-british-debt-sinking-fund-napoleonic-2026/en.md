@@ -201,6 +201,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-HIS-018-03"></div>
 
+<div data-photo="PH-HIS-066-02"></div>
+
 ## Sources
 
 1. Bank of England. *The Bank of England: history*. Bank of England. <https://www.bankofengland.co.uk/about/history> (accessed 2026-12-22)

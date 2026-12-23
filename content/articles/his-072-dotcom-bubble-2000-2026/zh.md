@@ -190,6 +190,8 @@ IPO 首日涨幅、承销商与分析师推荐、媒体报道共同放大需求�
 
 <div data-photo="PH-HIS-018-01"></div>
 
+<div data-photo="PH-HIS-072-02"></div>
+
 ## 来源
 
 1. P. Scott Corbett; Volker Janssen; John M. Lund; et al.. *U.S. History*. OpenStax, Rice University. <https://openstax.org/books/us-history/pages/1-introduction>（访问日期：2026-12-22）

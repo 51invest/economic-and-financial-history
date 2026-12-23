@@ -190,6 +190,8 @@ summary: "分析希腊等南欧国家的财政、银行与主权债务互动，�
 
 <div data-photo="PH-HIS-020-01"></div>
 
+<div data-photo="PH-HIS-074-02"></div>
+
 ## 来源
 
 1. Federal Reserve History. *The European Sovereign Debt Crisis*. Federal Reserve History. <https://www.federalreservehistory.org/essays/european-debt-crisis>（访问日期：2026-12-22）

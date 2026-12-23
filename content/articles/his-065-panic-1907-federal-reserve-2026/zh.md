@@ -189,6 +189,8 @@ summary: "复盘 1907 年恐慌的触发、信托公司挤兑、摩根协调与�
 
 <div data-photo="PH-HIS-018-01"></div>
 
+<div data-photo="PH-HIS-065-02"></div>
+
 ## 来源
 
 1. Board of Governors of the Federal Reserve System. *History of the Federal Reserve System*. Federal Reserve Board. <https://www.federalreserve.gov/aboutthefed/history.htm>（访问日期：2026-12-22）

@@ -191,6 +191,8 @@ summary: "复盘魏玛德国恶性通胀的财政、赔款与货币机制，比�
 
 <div data-photo="PH-HIS-017-03"></div>
 
+<div data-photo="PH-HIS-078-02"></div>
+
 ## 来源
 
 1. Bank of England. *The Bank of England: history*. Bank of England. <https://www.bankofengland.co.uk/about/history>（访问日期：2026-12-22）

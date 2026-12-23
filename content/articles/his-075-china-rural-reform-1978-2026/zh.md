@@ -192,6 +192,8 @@ summary: "梳理家庭联产承包责任制、农产品提价与统购统销调�
 
 <div data-photo="PH-HIS-020-02"></div>
 
+<div data-photo="PH-HIS-075-02"></div>
+
 ## 来源
 
 1. National Bureau of Statistics of China. *National Bureau of Statistics of China*. NBS. <https://www.stats.gov.cn/>（访问日期：2026-12-22）

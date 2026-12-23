@@ -201,6 +201,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-HIS-017-03"></div>
 
+<div data-photo="PH-HIS-064-02"></div>
+
 ## Sources
 
 1. Federal Reserve History. *Creation of the Bretton Woods System*. Federal Reserve History. <https://www.federalreservehistory.org/essays/bretton-woods> (accessed 2026-12-22)

@@ -191,6 +191,8 @@ summary: "梳理拉美国家 1970 年代举债、1982 年墨西哥偿债困难�
 
 <div data-photo="PH-HIS-017-02"></div>
 
+<div data-photo="PH-HIS-070-02"></div>
+
 ## 来源
 
 1. International Monetary Fund. *About the IMF*. IMF. <https://www.imf.org/en/About>（访问日期：2026-12-22）

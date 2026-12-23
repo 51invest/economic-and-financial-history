@@ -201,6 +201,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-HIS-018-01"></div>
 
+<div data-photo="PH-HIS-072-02"></div>
+
 ## Sources
 
 1. P. Scott Corbett; Volker Janssen; John M. Lund; et al.. *U.S. History*. OpenStax, Rice University. <https://openstax.org/books/us-history/pages/1-introduction> (accessed 2026-12-22)

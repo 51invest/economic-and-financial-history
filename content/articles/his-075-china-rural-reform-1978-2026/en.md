@@ -201,6 +201,8 @@ These photographs supplement the objects, institutions or historical background 
 
 <div data-photo="PH-HIS-020-02"></div>
 
+<div data-photo="PH-HIS-075-02"></div>
+
 ## Sources
 
 1. National Bureau of Statistics of China. *National Bureau of Statistics of China*. NBS. <https://www.stats.gov.cn/> (accessed 2026-12-22)

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-23",
   "note": "Photo ledger. Every record points to a local license-evidence file in docs/data-evidence/photos/; only licenses permitting commercial use and adaptation are included.（本文件为 history 内容源子集，本地构建时由 sync-content-repos 合并为全站 photo-register）",
   "scope": "history",
   "photos": [
@@ -8845,6 +8845,611 @@
         "source": "161ae97f996a8b8337f0f0c88b1e0e7ddbe96daea693c4602292a5434ac21a5a"
       },
       "verifiedBy": "AI editorial pass 2026-12-21"
+    },
+    {
+      "id": "PH-HIS-064-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-064"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-HIS-064-02/",
+      "files": {
+        "640": "PH-HIS-064-02-640.webp",
+        "1024": "PH-HIS-064-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "rickpilot_2000 from Hooksett, USA",
+        "title": "File:Mt. Washington Hotel.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mt._Washington_Hotel.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Mt._Washington_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2011-05-29 14:22",
+        "location": "",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-064-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：rickpilot_2000 from Hooksett, USA；来源：Wikimedia Commons；许可：CC BY 2.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: rickpilot_2000 from Hooksett, USA; source: Wikimedia Commons; licence: CC BY 2.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "美国新罕布什尔州华盛顿山酒店——1944 年布雷顿森林会议举办地；资料照片，用于说明固定汇率体系与美元荒的历史场景，具体年代以原始来源页为准。",
+        "en": "The Mount Washington Hotel in New Hampshire, site of the 1944 Bretton Woods Conference; a documentary photograph illustrating the setting of the fixed-exchange-rate system and dollar shortage; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "新罕布什尔州华盛顿山酒店外观（资料照片）",
+        "en": "Exterior of the Mount Washington Hotel in New Hampshire (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "b0b12a321eb5505fcea15f60544324dc88550fd2125dad25928d36ed5caab801",
+        "1024": "730dd51b08f07f8d68eb464c5b0988c3771cbcaaac7a7354511c360f3ad55637",
+        "source": "90f25532197dbebcc39562c5e44c5576b805bbbd6d0a7148cfc1832364cc37de"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-065-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-065"
+      ],
+      "topicIds": [],
+      "role": "archive",
+      "assetBase": "/photos/PH-HIS-065-02/",
+      "files": {
+        "640": "PH-HIS-065-02-640.webp",
+        "1024": "PH-HIS-065-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 862,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Soerfm",
+        "title": "File:1907 Panic crop.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1907_Panic_crop.png",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/1907_Panic_crop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "Taken in October 1907",
+        "location": "",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-065-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Soerfm；来源：Wikimedia Commons；许可：CC BY-SA 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Soerfm; source: Wikimedia Commons; licence: CC BY-SA 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "1907 年银行恐慌时期的历史照片（局部修整图）；资料照片，用于说明清算所、私人救助与美联储创建前的银行体系压力，具体日期以原始来源页为准。",
+        "en": "Historical photograph from the Panic of 1907 (cropped retouched version); a documentary photograph illustrating clearing-house responses, private rescues and banking stress before the Federal Reserve was created; see the original source page for the exact date."
+      },
+      "alt": {
+        "zh": "1907 年银行恐慌期间街头人群历史照片（资料照片）",
+        "en": "Historic street crowd during the Panic of 1907 (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "d1884befd673ba8b29bdda59a246f7c926a3f2d7b96779f7cc6825c492c99f1d",
+        "1024": "13a922246529626cbed5b67814a6a29cb268d8fec855fb26c9d860cb6719ac7b",
+        "source": "759ed0ce4b2998e07f8ed200a6c9599eeecf26ca46e67b6eea1fc7b01ef13d3f"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-066-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-066"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-HIS-066-02/",
+      "files": {
+        "640": "PH-HIS-066-02-640.webp",
+        "1024": "PH-HIS-066-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 801,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "acediscovery",
+        "title": "File:Bank-of-England.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bank-of-England.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bank-of-England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2022-07-23 11:03:19",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-066-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：acediscovery；来源：Wikimedia Commons；许可：CC BY 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: acediscovery; source: Wikimedia Commons; licence: CC BY 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "伦敦英格兰银行大楼外观；资料照片，用于说明英国国债管理、战争融资与央行制度的历史延续，具体年代以原始来源页为准。",
+        "en": "Exterior of the Bank of England in London; a documentary photograph illustrating British debt management, war finance and the institutional continuity of central banking; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "伦敦英格兰银行大楼的石砌立面（资料照片）",
+        "en": "Stone façade of the Bank of England in London (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "6465c6be4fc60045b15abc45e65dfabcfe9f4a0f8dd1c7f5399f617cce181b47",
+        "1024": "6b5bde4cf042bac02231fa0515e687a1896c5cbe41822dc031842c9ee423f625",
+        "source": "5130e6c5d1d4720126b52ca648621f6164e4d378d7527fbe01c78cff65e31fbc"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-069-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-069"
+      ],
+      "topicIds": [],
+      "role": "archive",
+      "assetBase": "/photos/PH-HIS-069-02/",
+      "files": {
+        "640": "PH-HIS-069-02-640.webp",
+        "1024": "PH-HIS-069-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 683,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Nao Shiki",
+        "title": "File:Tomioka Silk Mill (187921725).jpeg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tomioka_Silk_Mill_(187921725).jpeg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tomioka_Silk_Mill_%28187921725%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "11 December 2016, 16:39:42 (UTC)",
+        "location": "",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": false,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-069-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Nao Shiki；来源：Wikimedia Commons；许可：CC0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Nao Shiki; source: Wikimedia Commons; licence: CC0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "日本富冈制丝厂缫丝车间（明治时期工业化遗产）；资料照片，用于说明明治日本殖产兴业与近代工厂制度，具体年代以原始来源页为准。",
+        "en": "The silk-reeling workshop of the Tomioka Silk Mill in Japan, a Meiji-era industrial heritage site; a documentary photograph illustrating Meiji industrial promotion and the modern factory system; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "日本富冈制丝厂木结构缫丝车间内部（资料照片）",
+        "en": "Interior of the wooden silk-reeling workshop at the Tomioka Silk Mill (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "9dcc696f8ddc074c464a40972d190d516dd62bf221b4f1da5743acd88db54bab",
+        "1024": "69816f16f4f333f7ba281e027eecd7633cf3aa711c81fb840bc9e790f9f69e56",
+        "source": "6ad42badf281bf059da19f05cb873b3b74acd7e6132c9037f36a7eb64efd1c2c"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-070-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-070"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-HIS-070-02/",
+      "files": {
+        "640": "PH-HIS-070-02-640.webp",
+        "1024": "PH-HIS-070-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 641,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Tony Webster",
+        "title": "File:International Monetary Fund (IMF) Building - 700 19th St NW - Washington D.C..jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_(IMF)_Building_-_700_19th_St_NW_-_Washington_D.C..jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/International_Monetary_Fund_%28IMF%29_Building_-_700_19th_St_NW_-_Washington_D.C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2024-05-31 19:26",
+        "location": "",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-070-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Tony Webster；来源：Wikimedia Commons；许可：CC BY 2.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Tony Webster; source: Wikimedia Commons; licence: CC BY 2.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "位于华盛顿的国际货币基金组织（IMF）总部大楼；资料照片，用于说明拉美债务危机中的多边救助、调整方案与条件性贷款，具体年代以原始来源页为准。",
+        "en": "The International Monetary Fund (IMF) headquarters building in Washington, D.C.; a documentary photograph illustrating multilateral rescue, adjustment programmes and conditional lending in the Latin American debt crisis; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "国际货币基金组织华盛顿总部大楼外观（资料照片）",
+        "en": "Exterior of the IMF headquarters building in Washington, D.C. (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "0ecd048e2d011a078810927baa07a479fb956c77269d8f67a035ed29afbbf088",
+        "1024": "626957542bda9cac3341b0cdad164155dabb42d6996730cd5f955042c18db2ef",
+        "source": "387f1cf3244b8f251282eb4b09a6da788a9b2e9078d78fb148d8104070038f7b"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-071-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-071"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-HIS-071-02/",
+      "files": {
+        "640": "PH-HIS-071-02-640.webp",
+        "1024": "PH-HIS-071-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Reversemos.sapanaht",
+        "title": "File:ศูนย์การเรียนรู้ธนาคารแห่งประเทศไทย Bank of Thailand (2019) 01.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%98%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2_Bank_of_Thailand_(2019)_01.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%98%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2_Bank_of_Thailand_%282019%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2022-11-18 10:51:53",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-071-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Reversemos.sapanaht；来源：Wikimedia Commons；许可：CC BY 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Reversemos.sapanaht; source: Wikimedia Commons; licence: CC BY 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "泰国银行学习中心建筑（曼谷）；资料照片，用于说明 1997 年亚洲金融危机中的央行、资本流动与汇率制度背景，具体年代以原始来源页为准。",
+        "en": "The Bank of Thailand Learning Center building in Bangkok; a documentary photograph illustrating the central bank, capital flows and exchange-rate regime in the 1997 Asian financial crisis; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "曼谷泰国银行学习中心建筑外观（资料照片）",
+        "en": "Exterior of the Bank of Thailand Learning Center in Bangkok (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "4e6dbebe586a954ba70c3c01e5ccfd5a63ee25e59f6492a415162c7a02983dc2",
+        "1024": "9eb8ec61878070607979c9111a3c7b44c425e36b3757826d1a32cc4bbacc8064",
+        "source": "4c39b031fd9ea7e4ad136e6001d4b70093ffbd4108cadd49fc6be9ec14b30c94"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-072-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-072"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-HIS-072-02/",
+      "files": {
+        "640": "PH-HIS-072-02-640.webp",
+        "1024": "PH-HIS-072-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 1536,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Nielsoncaetanosalmeron",
+        "title": "File:Nasdaq Tower May 2026.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nasdaq_Tower_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "Taken on 12 May 2026, 12:46:45",
+        "location": "",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-072-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Nielsoncaetanosalmeron；来源：Wikimedia Commons；许可：CC BY 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Nielsoncaetanosalmeron; source: Wikimedia Commons; licence: CC BY 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "纽约时代广场纳斯达克塔楼与电子屏（2026 年 5 月）；资料照片，用于说明互联网泡沫时期的资本市场叙事与交易场所，具体时间以原始来源页为准。",
+        "en": "Nasdaq Tower and its electronic displays in Times Square, New York (May 2026); a documentary photograph illustrating capital-market narratives and trading venues around the dot-com bubble; see the original source page for the date."
+      },
+      "alt": {
+        "zh": "纽约时代广场纳斯达克塔楼及外墙电子显示屏（资料照片）",
+        "en": "Nasdaq Tower and electronic billboards in Times Square (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "ede636a4ff40a112691dbecde3f62ef53960be10f5b8a5a47c90e6c0bcb3527d",
+        "1024": "95e568ae0af3b8a643d09030c2ed5e5c0af15b3bf5ac231746e6b9c4d606a24e",
+        "source": "5b0747274a717ba4d6950501de7b904a8b7be2f85684fb810d43d8726e5b3577"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-074-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-074"
+      ],
+      "topicIds": [],
+      "role": "institution",
+      "assetBase": "/photos/PH-HIS-074-02/",
+      "files": {
+        "640": "PH-HIS-074-02-640.webp",
+        "1024": "PH-HIS-074-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 538,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "DXR",
+        "title": "File:Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2015-04-22",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-074-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：DXR；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: DXR; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "德国法兰克福的欧洲中央银行总部与城市天际线（黎明）；资料照片，用于说明欧元区货币联盟与主权债务危机中的央行角色，具体年代以原始来源页为准。",
+        "en": "The European Central Bank headquarters and Frankfurt skyline at dawn; a documentary photograph illustrating the central bank's role in the euro-area monetary union and sovereign debt crisis; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "法兰克福欧洲中央银行总部大楼与城市天际线（资料照片）",
+        "en": "European Central Bank headquarters and Frankfurt skyline at dawn (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "9c71c6c38c41a9fcb00519b39dd53889ad03be960291d8f74aa5355c76527abc",
+        "1024": "226f6e1f729f433e38480a6c05a1e3ccd33993b5575d6489d12d3dd62a4c8c21",
+        "source": "38d06e0f0caec416d22f8cf5c6c9335c0518867c96471eae3d996c66d1a91445"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-075-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-075"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-HIS-075-02/",
+      "files": {
+        "640": "PH-HIS-075-02-640.webp",
+        "1024": "PH-HIS-075-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 768,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "luchangjiang~鲁昌江",
+        "title": "File:凤阳县－小岗村景色 - panoramio.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E9%98%B3%E5%8E%BF%EF%BC%8D%E5%B0%8F%E5%B2%97%E6%9D%91%E6%99%AF%E8%89%B2_-_panoramio.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E5%87%A4%E9%98%B3%E5%8E%BF%EF%BC%8D%E5%B0%8F%E5%B2%97%E6%9D%91%E6%99%AF%E8%89%B2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "Taken on 13 July 2006",
+        "location": "",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-075-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：luchangjiang~鲁昌江；来源：Wikimedia Commons；许可：CC BY-SA 3.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: luchangjiang~鲁昌江; source: Wikimedia Commons; licence: CC BY-SA 3.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "安徽凤阳小岗村景色；资料照片，用于说明中国农村改革中家庭联产承包责任制的发生地与乡村背景，具体年代以原始来源页为准。",
+        "en": "View of Xiaogang village in Fengyang, Anhui; a documentary photograph illustrating the rural setting of the household responsibility system in China's rural reform; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "安徽凤阳小岗村的村舍与田地景色（资料照片）",
+        "en": "Houses and fields in Xiaogang village, Fengyang, Anhui (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "448b2c60cc3c532173e60caf4387225eac8fdfc5fffb6b2373bab19646ae7daf",
+        "1024": "35c772a2a34c93e737d7b45ce0876dd9733e54390d764160ba3b30013f307f8e",
+        "source": "b5ae5a35084846548ebdc50aacd0c2e64410b627f0cd75500660b39ea75ee953"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-076-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-076"
+      ],
+      "topicIds": [],
+      "role": "scene",
+      "assetBase": "/photos/PH-HIS-076-02/",
+      "files": {
+        "640": "PH-HIS-076-02-640.webp",
+        "1024": "PH-HIS-076-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 344,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Charlie fong",
+        "title": "File:The west panorama of Shenzhen2021.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:The_west_panorama_of_Shenzhen2021.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/The_west_panorama_of_Shenzhen2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "2021-02-14 09:06:19",
+        "location": "",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": true,
+        "shareAlike": true,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-076-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Charlie fong；来源：Wikimedia Commons；许可：CC BY-SA 4.0；已裁切、缩放并转为 WebP。",
+        "en": "Author: Charlie fong; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "深圳西部城市天际线全景；资料照片，用于说明分税制与国企改革时期沿海城市增长与产业转型，具体年代以原始来源页为准。",
+        "en": "Panorama of western Shenzhen's urban skyline; a documentary photograph illustrating coastal city growth and industrial transition during the fiscal-federalism and SOE reform era; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "深圳西部现代高层建筑天际线全景（资料照片）",
+        "en": "Panoramic skyline of western Shenzhen (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "3b06f177007cec87d85bc8cd1b7c086013be90cf3d1b27055170e02a9bc66e3d",
+        "1024": "568a5242c136dd3b09b6d79ce415a14f0cfd0010347686088a949ddb977106c2",
+        "source": "4acc6dfc509f0fcf45195f2f353ae81819bb7ff1b737133a4b11ada8688649e9"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
+    },
+    {
+      "id": "PH-HIS-078-02",
+      "status": "verified",
+      "articleIds": [
+        "HIS-078"
+      ],
+      "topicIds": [],
+      "role": "object",
+      "assetBase": "/photos/PH-HIS-078-02/",
+      "files": {
+        "640": "PH-HIS-078-02-640.webp",
+        "1024": "PH-HIS-078-02-1024.webp"
+      },
+      "width": 1024,
+      "height": 449,
+      "source": {
+        "institution": "Wikimedia Commons",
+        "author": "Issued by the Reichsbank in Berlin , reproduced by Palauenc05 from an original banknote.",
+        "title": "File:50 Millionen Reichsbank Berlin.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:50_Millionen_Reichsbank_Berlin.jpg",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/50_Millionen_Reichsbank_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "dateCreated": "1923-07-25",
+        "location": "",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "commercialUse": "allowed",
+        "adaptations": "allowed",
+        "attributionRequired": false,
+        "shareAlike": false,
+        "evidencePath": "docs/data-evidence/photos/PH-HIS-078-02.json",
+        "checkedAt": "2026-12-23"
+      },
+      "credit": {
+        "zh": "作者：Issued by the Reichsbank in Berlin , reproduced by Palauenc05 from an original banknote.；来源：Wikimedia Commons；许可：Public domain；已裁切、缩放并转为 WebP。",
+        "en": "Author: Issued by the Reichsbank in Berlin , reproduced by Palauenc05 from an original banknote.; source: Wikimedia Commons; licence: Public domain; cropped, resized and converted to WebP."
+      },
+      "caption": {
+        "zh": "德国帝国银行 5,000 万马克纸币（魏玛恶性通胀时期）；资料照片，用于说明战争赔款、货币发行与恶性通胀的历史物件，具体年代以原始来源页为准。",
+        "en": "A 50-million-mark Reichsbank note from the Weimar hyperinflation; a documentary photograph illustrating war reparations, money issuance and the historical experience of hyperinflation; see the original source page for date and location."
+      },
+      "alt": {
+        "zh": "魏玛时期德国帝国银行发行的 5,000 万马克纸币（资料照片）",
+        "en": "50-million-mark Reichsbank banknote from Weimar Germany (documentary photograph)"
+      },
+      "changes": "Resized and converted to WebP (640/1024); original aspect ratio preserved.",
+      "rightsNotes": [
+        "Commons extmetadata Restrictions is empty; used for documentary or institutional context; no endorsement implied."
+      ],
+      "sha256": {
+        "640": "051088b342d8de370c72355c96ace3ae131a48cc310679f4310392ccf5ac1705",
+        "1024": "081139333b4ad7179f0bbe13f9fc1fda5bbcbc84e5a3c1433af77ea08a8cf916",
+        "source": "782b98267179bcdf5d63b47726fc71fb6525ba1ba2e09923b9e03c699c2783e1"
+      },
+      "verifiedBy": "AI editorial pass 2026-12-23"
     }
   ]
 }

@@ -187,6 +187,8 @@ summary: "分析 1994 年分税制改革、地方财政激励与国企改革、�
 
 <div data-photo="PH-HIS-017-01"></div>
 
+<div data-photo="PH-HIS-076-02"></div>
+
 ## 来源
 
 1. National Bureau of Statistics of China. *National Bureau of Statistics of China*. NBS. <https://www.stats.gov.cn/>（访问日期：2026-12-22）

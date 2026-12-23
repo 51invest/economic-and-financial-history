@@ -185,7 +185,8 @@
       "page": {
         "state": "passed",
         "notes": [
-          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 在正文与来源表出现；页面无占位或待办内容。"
+          "三张 SVG 图含 title、desc、aria-labelledby、viewBox 与双语图注；图序 1—3；无外链图片；来源 URL 在正文与来源表出现；页面无占位或待办内容。",
+          "增补照片 PH-HIS-066-02（CC BY 4.0，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     }
@@ -195,8 +196,8 @@
   ],
   "maintainer": "51invest AI 编辑部",
   "created": "2026-12-22",
-  "updated": "2026-12-22",
-  "notes": "2026-12-23 第四十八轮出版级重写：清理通用史学套话并重写专属时间线/情景/习题；AI 编写并经两遍 AI-only 复核；教学算例不是实测数据。",
+  "updated": "2026-12-23",
+  "notes": "2026-12-23 第四十八轮出版级重写：清理通用史学套话并重写专属时间线/情景/习题；AI 编写并经两遍 AI-only 复核；教学算例不是实测数据。 2026-12-23 经本地 7890 代理增补 1 张 Wikimedia Commons 开放许可照片（PH-HIS-066-02，CC BY 4.0），许可证据与 WebP 衍生文件已登记并复核。",
   "aiReview": {
     "mode": "ai-only",
     "reviewer": "Doubao (AI), independent editorial pass",
@@ -231,7 +232,8 @@
       "page": {
         "state": "passed",
         "notes": [
-          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无模板化重复段落或占位内容。"
+          "核对三张 SVG 图无障碍属性、图序、双语图注、资料照片引用与来源 URL 完整性；页面无模板化重复段落或占位内容。",
+          "增补照片 PH-HIS-066-02（CC BY 4.0，Wikimedia Commons），双语图注/署名/证据与文件哈希已核对。"
         ]
       }
     },
@@ -243,7 +245,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-23",
-      "contentDigest": "9bf8391c93cc15de775991321b4a2924e99bcda28bf15c2da9304fc5027bde87"
+      "contentDigest": "cadee800b28d459ac2b6201685cdd3aab8ff37d61bb8c9c5a2229362fcb94f7d"
     }
   },
   "title": "拿破仑战争后的英国国债：偿债基金、税收与战后紧缩",
