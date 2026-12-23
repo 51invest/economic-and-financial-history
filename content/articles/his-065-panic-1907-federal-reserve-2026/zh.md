@@ -43,7 +43,7 @@ summary: "复盘 1907 年恐慌的触发、信托公司挤兑、摩根协调与�
 
 ## 图解
 
-下面三幅图依次给出《1907 年银行恐慌与美联储创建：清算所、私人救助与制度转折》的事件时间线、教学情景对照与数值复核；情景数值是与正文配套的教学假设，不是历史统计，具体史实与日期以登记来源为准。
+下面四幅图依次给出《1907 年银行恐慌与美联储创建：清算所、私人救助与制度转折》的事件时间线、教学情景对照、数值复核与适用边界；情景数值是与正文配套的教学假设，不是历史统计，具体史实与日期以登记来源为准。
 
 <figure>
   <svg role="img" aria-labelledby="his-065-zh-1-title his-065-zh-1-desc" viewBox="0 0 460 280" width="100%">
@@ -119,6 +119,28 @@ summary: "复盘 1907 年恐慌的触发、信托公司挤兑、摩根协调与�
     <text x="230" y="270" font-size="8.8" text-anchor="middle" fill="var(--muted)" font-family="inherit">基准 100；仅用于复核，不是预测</text>
   </svg>
   <figcaption>图 3：教学算例数值复核（基准 100）。单位：银行体系信心指数点；样本：教学假设，非实测数据；来源：本文算例。</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="his-065-zh-4-title his-065-zh-4-desc" viewBox="0 0 460 280" width="100%">
+    <title id="his-065-zh-4-title">1907 年银行恐慌与美联储创建：清算所、私人救助与制度转折 图 4</title>
+    <desc id="his-065-zh-4-desc">图 4 以两栏列出《1907 年银行恐慌与美联储创建：清算所、私人救助与制度转折》的适用条件与失效边界：左栏为「信托公司扩张」「清算所与准备金池」「1907年挤兑」及核心判断成立的条件，右栏为口径改变、外部冲击与误把教学情景当实测的情形。</desc>
+    <rect x="18" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.10" stroke="var(--border)" stroke-width="1"/>
+    <rect x="238" y="20" width="204" height="238" rx="10" fill="var(--accent)" opacity="0.04" stroke="var(--border)" stroke-width="1"/>
+    <text x="120" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">在这些条件下成立</text>
+    <text x="340" y="44" font-size="10.5" text-anchor="middle" fill="var(--text)" font-family="inherit">这些情形下需重检</text>
+    <text x="28" y="70" font-size="8.4" fill="var(--text)" font-family="inherit">①「信托公司扩张」口径一致、可观察</text>
+    <text x="28" y="132" font-size="8.4" fill="var(--text)" font-family="inherit">②「清算所与准备金池」到「1907年挤</text>
+    <text x="28" y="143" font-size="8.4" fill="var(--text)" font-family="inherit">兑」的传递未被阻断</text>
+    <text x="28" y="194" font-size="8.4" fill="var(--text)" font-family="inherit">③1907</text>
+    <text x="28" y="205" font-size="8.4" fill="var(--text)" font-family="inherit">年恐慌显示私人清算所救助有效但有限，缺乏最后贷款人和统一清算过程会把局部挤兑变成系统性危机</text>
+    <text x="248" y="70" font-size="8.4" fill="var(--muted)" font-family="inherit">①「美联储创建」的度量口径或样本改变</text>
+    <text x="248" y="132" font-size="8.4" fill="var(--muted)" font-family="inherit">②「清算所与准备金池」被外部冲击替代，</text>
+    <text x="248" y="143" font-size="8.4" fill="var(--muted)" font-family="inherit">观察不到「1907年挤兑」</text>
+    <text x="248" y="194" font-size="8.4" fill="var(--muted)" font-family="inherit">③把教学情景当作实测数据或预测</text>
+
+  </svg>
+  <figcaption>图 4：适用条件与失效边界（「信托公司扩张」→「美联储创建」）。单位：概念示意；样本：本文机制分析；来源：登记来源清单；不含实测数值。</figcaption>
 </figure>
 
 ## 练习
