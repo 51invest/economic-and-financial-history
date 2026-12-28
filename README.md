@@ -1,6 +1,6 @@
 # 51invest · 经济与金融史知识内容源
 
-> 对应 GitHub 仓库：`51invest/economic-and-financial-history`。本地目录与 `site-core` 同级。
+> 对应 GitHub 仓库：`51invest/economic-and-financial-history`。本地目录为工作区 `content/economic-and-financial-history/`（2026-12-28 起；核心/UI 仓在 `core/`）。
 > 许可证：CC BY 4.0（可免费商用，必须署名来源 51Invest 并注明修改）；第三方图片与数据遵循各仓台账登记的原始许可。本仓已公开。
 
 本仓承载独立分站 `history.51invest.com` 的内容源。
@@ -12,7 +12,7 @@
 - 共享内容登记表（文章练习、来源报告等）暂由 `51invest/economics-finance-and-investing` 统一托管，本地构建时合并
 - 关联部署仓：`51invest/history`
 
-编辑正文后由本地 `site-core` 的 `npm run sync:content` 汇总构建；不要直接编辑构建暂存目录。
+编辑正文后由本地 `core` 的 `npm run sync:content` 汇总构建；不要直接编辑构建暂存目录。
 
 ## 许可证
 
