@@ -35,7 +35,9 @@
     "HIS-011",
     "HIS-004",
     "ECO-005",
-    "RES-006"
+    "RES-006",
+    "HIS-086",
+    "HIS-088"
   ],
   "topics": [
     {
@@ -419,7 +421,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "247e00378b48df9f067a3c62efe397082f484d2af7c64d6f4e2c497b08baf867"
+      "contentDigest": "0404effc9905c883dbab03a03cfaa904cf25584e33d042d9677cac21d6d8a230"
     }
   },
   "publishedAt": "2026-11-23",

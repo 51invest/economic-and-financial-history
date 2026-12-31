@@ -121,6 +121,7 @@ All numbers are teaching assumptions, not mill accounts.
 
 ## Related
 
+- Continue with: The Atlantic Plantation Economy and the Industrial Revolution: Raw Materials, Markets and Institutional Debates (HIS-077), Tariff History and Trade Conflict: Institutions, Fiscal Needs and Political Economy (HIS-082), Industrialization, Railways and Catch-up Growth: Capital, Technology and Institutions (HIS-083).
 - Required prerequisite: Agriculture, Commerce and Early Markets (HIS-010).
 - Related reading: Agriculture, Commerce and Early Markets (HIS-010), Classical Political Economy (HIS-005), Production and Cost (ECO-008).
 - See also: Globalization, Trade and Divergence (HIS-012), Indexing, Logarithms and Growth Rates (RES-006).

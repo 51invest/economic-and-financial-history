@@ -218,6 +218,7 @@ The boundary is edition, currency, regional prices and employment structure; num
 
 ## Related
 
+- Continue with: Practical practice of historical data criticism: Reconstructing a 19th century price sequence (HIS-044), 1840s railway data: reconstructing an investment series (HIS-053), Historical National Accounts and Long-Run Growth Estimates: Maddison Data, Benchmark Years and Estimation Limits (HIS-080).
 - Related reading (this article sets no required prerequisites): Historical Analogies and Hindsight Bias (HIS-002), Classical Political Economy (HIS-005), Data Units and Statistical Definitions (RES-001).
 - Background entry points: [6][7]; for finding official data and rules on the topic, not a substitute for evidence in the body.
 

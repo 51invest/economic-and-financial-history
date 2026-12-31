@@ -34,7 +34,8 @@
   "recommendedReading": [
     "HIS-004",
     "ECO-005",
-    "HIS-002"
+    "HIS-002",
+    "HIS-058"
   ],
   "topics": [
     {
@@ -485,7 +486,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "1cf54e4540e785c741fb130c527f4efefa6792cc9daf8e4e8b9c782bd07ed6f7"
+      "contentDigest": "1a362a79b5c50b8b0ef18fed829b605856e2d3a73f57f6d4e3d1745367838f19"
     }
   },
   "publishedAt": "2026-11-23",

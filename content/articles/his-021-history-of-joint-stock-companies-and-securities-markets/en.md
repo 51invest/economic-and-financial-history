@@ -178,6 +178,7 @@ This module registers 7 knowledge points: joint-stock companies; exchanges; gove
 
 ## Related
 
+- Continue with: Railroad Mania’s Project Financing: Underwriting, Authorization and Bankruptcy Chains (HIS-047), The South Sea Bubble of 1720: Debt Conversion, Charters and Political Rent-Seeking (HIS-067), John Law and the Mississippi Scheme 1716–1720: Paper Money, Company Merger and Debt Monetisation (HIS-068).
 - Required prerequisite: How to Read Economic History and the History of Economic Thought (HIS-001).
 - Related reading: How to Read Economic History and the History of Economic Thought (HIS-001), A History of Funds, Indices and Investment Thought (HIS-022), A History of Futures, Options and Risk Transfer (HIS-023), The Law of One Price and No-Arbitrage (FIN-014).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

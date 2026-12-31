@@ -202,6 +202,7 @@ Bank safety also depends on asset quality and funding stability. High liquidity 
 
 ## Related
 
+- Continue with: Central Banks, the Lender of Last Resort and the Rise of Financial Regulation (HIS-085).
 - Relationship to **HIS-018 A History of Banking and Central Banks**:The parent article gives the module's overall frame; this article isolates “how payment, risk pooling and lender-of-last-resort became institutions” and turns it into a worked example and explicit conditions.
 - Relationship to **HIS-019 Public Debt and Fiscal History**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how payment, risk pooling and lender-of-last-resort became institutions”.
 - Relationship to **HIS-013 Economic Institutions and Commerce in Imperial China**:An adjacent topic in the same station provides background or contrast; this article does not repeat its focus and concentrates on “how payment, risk pooling and lender-of-last-resort became institutions”.

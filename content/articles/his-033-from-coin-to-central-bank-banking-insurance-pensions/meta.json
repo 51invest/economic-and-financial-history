@@ -36,7 +36,8 @@
   "recommendedReading": [
     "HIS-018",
     "HIS-019",
-    "HIS-013"
+    "HIS-013",
+    "HIS-085"
   ],
   "topics": [
     {
@@ -419,7 +420,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "b1f74386c2bebbc118cd5cbf2d16c7331b70e231abad1c7d3439c624fc914e2c"
+      "contentDigest": "765d2b589c831cc83334f2d72cce3dc3c5c86f723a746631ad72233b628b9a70"
     }
   },
   "title": "从铸币到央行：银行、保险与支付的历史",

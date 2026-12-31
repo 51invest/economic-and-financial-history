@@ -316,6 +316,7 @@ This section does not repeat the definition, but turns "HIS-024" into a judgment
 
 ## Related
 
+- Continue with: Tulips in 1637: a source critique of the price data (HIS-052), The Asian Financial Crisis of 1997–98: Capital Accounts, Maturity Mismatch and Currency Depreciation (HIS-071), The Dot-Com Bubble of 2000–02: Valuation Narratives, IPO Supply and Analyst Expectations (HIS-072).
 - Reading methods: How to Read Economic History and the History of Economic Thought (HIS-001), Historical analogies and hindsight bias (HIS-002).
 - Data definitions: Data units and statistical definitions (RES-001).
 - Other bubbles and crises can be added later using the same comparison framework.

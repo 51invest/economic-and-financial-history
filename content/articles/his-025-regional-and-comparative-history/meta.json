@@ -34,7 +34,8 @@
   "recommendedReading": [
     "HIS-011",
     "HIS-012",
-    "HIS-024"
+    "HIS-024",
+    "HIS-070"
   ],
   "topics": [
     {
@@ -438,7 +439,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "212424e4d2beb2a3465a614c0ca722e3d45878a1cfadedc9bad88b242e73e254"
+      "contentDigest": "483a560783f5e1cd26cc2765775c60e25a93f6830daf698caa2745d5118c9e34"
     }
   },
   "publishedAt": "2026-11-23",

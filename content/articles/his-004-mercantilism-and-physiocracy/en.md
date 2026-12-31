@@ -157,6 +157,7 @@ This module registers 5 knowledge points: mercantilism and physiocracy; Adam Smi
 
 ## Related
 
+- Continue with: Mercantilism and Physiocracy: Case Study on "Mercantilism and Physiocracy" and "Adam Smith" (HIS-057).
 - Required prerequisite: Early Economic Thought (HIS-003).
 - Related reading: How to Read Economic History and the History of Economic Thought (HIS-001), Historical Analogies and Hindsight Bias (HIS-002).
 - See also: Supply, Demand and Equilibrium (ECO-005).

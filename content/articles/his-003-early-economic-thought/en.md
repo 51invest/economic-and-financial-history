@@ -155,6 +155,7 @@ This module registers 5 knowledge points: ancient China; ancient Greece; medieva
 
 ## Related
 
+- Continue with: Silk, Silver and Tribute: Money and Governance in Eurasian Trade Networks (HIS-036), Early Economic Thought: Case Study on "Ancient China" and "Ancient Greece" (HIS-056).
 - Required prerequisite: How to Read Economic History and the History of Economic Thought (HIS-001).
 - Related reading: Mercantilism and Physiocracy (HIS-004), Historical Analogies and Hindsight Bias (HIS-002).
 - See also: Supply, Demand and Equilibrium (ECO-005), The Time Value of Money (FIN-009).

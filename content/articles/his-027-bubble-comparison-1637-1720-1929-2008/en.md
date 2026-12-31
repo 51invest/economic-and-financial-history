@@ -72,6 +72,7 @@ HIS-027: How to use the source: see the full citation at the end of the article.
 
 ## Related
 
+- Continue with: The 2008 Global Financial Crisis: Shadow Banking, Repo Markets and the Bear Stearns–Lehman Chain (HIS-073), The Eurozone Sovereign Debt Crisis of 2010–12: Monetary Union, the Bank–Sovereign Loop and Adjustment (HIS-074), Monetary and Banking Crises in Comparative History (HIS-081).
 - HIS-024 Reading Bubbles and Crises Comparatively: adjacent main article; read it before this supplement.
 - HIS-001 How to Read Economic History and the History of Economic Thought: adjacent main article; read it before this supplement.
 - HIS-002 Historical Analogies and Hindsight Bias: adjacent main article; read it before this supplement.

@@ -210,6 +210,7 @@ This module registers 5 knowledge points: state capacity; taxation; public debt;
 
 ## Related
 
+- Continue with: British National Debt after the Napoleonic Wars: Sinking Funds, Taxation and Postwar Austerity (HIS-066), Weimar Germany 1919–23: Reparations, Note Issuance and Hyperinflation (HIS-078), Fiscal States: Tax Capacity, Public Debt and War Finance (HIS-084).
 - Required prerequisite: A History of Banking and Central Banks (HIS-018).
 - Related reading: A History of Banking and Central Banks (HIS-018), GDP and National Accounts (ECO-011), Bond Rights and Cash Flows (MKT-004), Central Bank Balance Sheets (FIN-005).
 - See also: Gold Standard, Bretton Woods and Floating Rates (HIS-020).

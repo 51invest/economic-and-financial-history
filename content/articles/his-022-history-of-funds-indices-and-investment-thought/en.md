@@ -174,6 +174,7 @@ This module registers 6 knowledge points: valuation history; value and growth in
 
 ## Related
 
+- Continue with: The 1975 index fund: how Vanguard's first product reached investors (HIS-048), Index funds as an institution: products, channels and governance after 1975 (HIS-051).
 - Required prerequisite: A History of Joint-Stock Companies and Securities Markets (HIS-021).
 - Related reading: A History of Joint-Stock Companies and Securities Markets (HIS-021), Indexing, Logarithms and Growth Rates (RES-006), Diversification and Common Risk (INV-017), Assets and Instruments (MKT-001).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

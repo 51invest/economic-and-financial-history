@@ -162,6 +162,7 @@ This module registers 4 knowledge points: William Stanley Jevons; Carl Menger; L
 
 ## Related
 
+- Continue with: From Marginal Utility to Welfare Economics: Pareto, Pigou and Arrow (HIS-039), The Marginal Revolution and Neoclassical Economics: Case Study on "Jevons" and "Menger" (HIS-059).
 - Required prerequisite: Classical Political Economy (HIS-005).
 - Related reading: Classical Political Economy (HIS-005), The Keynesian Revolution and Postwar Debates (HIS-008), Margin and Incentives (ECO-004).
 - See also: Institutional, Behavioral and Pluralist Traditions (HIS-009), Supply, Demand and Equilibrium (ECO-005).

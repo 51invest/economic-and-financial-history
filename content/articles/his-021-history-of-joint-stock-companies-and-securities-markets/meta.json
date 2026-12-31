@@ -35,7 +35,10 @@
     "HIS-001",
     "HIS-022",
     "HIS-023",
-    "FIN-014"
+    "FIN-014",
+    "HIS-047",
+    "HIS-067",
+    "HIS-068"
   ],
   "topics": [
     {
@@ -457,7 +460,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "f4a3a79a66d6e228eb0db82dea86c044fd57d8bc763624b1a6ce8f690a3fd181"
+      "contentDigest": "48d5f83a15bd4381983f6ca5a1c564d0feea96d92af0b7cfe6293eea5497ecae"
     }
   },
   "numericParityReview": {

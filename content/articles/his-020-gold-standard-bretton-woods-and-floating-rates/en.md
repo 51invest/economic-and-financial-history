@@ -161,6 +161,7 @@ All numbers are teaching assumptions, not historical quotes.
 
 ## Related
 
+- Continue with: The Periphery of the Classical Gold Standard: Silver Countries, Capital Flows and Asymmetric Adjustment (HIS-063), The Bretton Woods Dollar Shortage and the Triffin Dilemma: The Liquidity Paradox under Fixed Exchange Rates (HIS-064), A History of Inflation: Price Indices, Monetary Regimes and Social Experience (HIS-087).
 - Required prerequisite: The Evolution of Monetary Systems (HIS-017).
 - Related reading: The Evolution of Monetary Systems (HIS-017), A History of Banking and Central Banks (HIS-018), Public Debt and Fiscal History (HIS-019), Price Indices and Inflation (ECO-013).
 - See also: Exchange-Rate Regimes and the Open Economy (ECO-022), The Law of One Price and No-Arbitrage (FIN-014), FX Quotes and Trading Instruments (MKT-017).

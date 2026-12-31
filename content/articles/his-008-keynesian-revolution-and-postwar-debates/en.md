@@ -181,6 +181,7 @@ This module registers 6 knowledge points: John Maynard Keynes; postwar neoclassi
 
 ## Related
 
+- Continue with: 1970s The Stagflation Debate: How the Evidence Rewrote Schools (HIS-045), The Keynesian Revolution and Postwar Debates: Advanced Topic on "Keynes" and "Postwar Synthesis" (HIS-060).
 - Required prerequisite: The Marginal Revolution and Neoclassical Economics (HIS-007).
 - Related reading: The Marginal Revolution and Neoclassical Economics (HIS-007), Institutional, Behavioral and Pluralist Traditions (HIS-009), Functions of Money (FIN-001).
 - See also: Credit Relationships (FIN-002), Supply, Demand and Equilibrium (ECO-005).

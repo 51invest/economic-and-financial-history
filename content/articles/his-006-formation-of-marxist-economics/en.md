@@ -154,6 +154,7 @@ This module registers 4 knowledge points: background of Marxist economics; major
 
 ## Related
 
+- Continue with: The Formation of Marxist Economics: Case Study on "Historical Background" and "Representative Works" (HIS-058).
 - Required prerequisite: Classical Political Economy (HIS-005).
 - Related reading: Mercantilism and Physiocracy (HIS-004), Supply, Demand and Equilibrium (ECO-005).
 - See also: Historical Analogies and Hindsight Bias (HIS-002).

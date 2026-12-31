@@ -35,7 +35,8 @@
   },
   "recommendedReading": [
     "HIS-024",
-    "HIS-027"
+    "HIS-027",
+    "HIS-089"
   ],
   "topics": [
     {
@@ -405,7 +406,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "a19030a4f3a98b95c73b331005e733905c253a7f6642fff27323e925793e7862"
+      "contentDigest": "00960f1cd1c285ba28fcd1d43ef2babb37229bd1dec7186ae52af65349bbc4e2"
     }
   },
   "title": "泡沫史料的可检验性：价格、叙事与幸存者偏差",

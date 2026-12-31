@@ -123,6 +123,7 @@ Hedge accounting and physical management also change what “protection” means
 
 ## Related
 
+- Continue with: A History of Accounting, Auditing and the Joint-Stock Company: Institutionalising Trust (HIS-090).
 - Required prerequisite: A History of Joint-Stock Companies and Securities Markets (HIS-021).
 - Related reading: A History of Joint-Stock Companies and Securities Markets (HIS-021), Futures Contracts and Margin (MKT-018), Options: Rights, Obligations and Payoffs (MKT-019), Swaps and Structured Products (MKT-020).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

@@ -109,6 +109,7 @@ All numbers are teaching assumptions, not historical data.
 
 ## Related
 
+- Continue with: Globalisation and Deglobalisation: Firms, Migration and Trade Networks (HIS-086), Agricultural Revolution, Enclosure and Rural Finance: How Land Institutions Shaped Growth (HIS-088).
 - Required prerequisite: The Industrial Revolution and Long-Run Growth (HIS-011).
 - Related reading: The Industrial Revolution and Long-Run Growth (HIS-011), Mercantilism and Physiocracy (HIS-004), Supply, Demand and Equilibrium (ECO-005).
 - See also: Indexing, Logarithms and Growth Rates (RES-006).

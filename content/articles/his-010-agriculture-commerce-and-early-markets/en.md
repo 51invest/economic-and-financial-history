@@ -180,6 +180,7 @@ This module registers 7 knowledge points: agriculture and cities; trade and comm
 
 ## Related
 
+- Continue with: Pandemic Economic History: Labor, Fiscal and Institutional Bills (HIS-055), Steamships, Railways and the Telegraph: Market Integration in the Nineteenth-Century Transport and Communication Revolution (HIS-062), Meiji Japan’s Industrialisation: Land Tax Reform, Promoting Industry and Railways (HIS-069).
 - Required prerequisite: How to Read Economic History and the History of Economic Thought (HIS-001).
 - Related reading: How to Read Economic History and the History of Economic Thought (HIS-001), Mercantilism and Physiocracy (HIS-004), The Industrial Revolution and Long-Run Growth (HIS-011).
 - Background entry points: [9][10]; for finding official data and rules on the topic, not a substitute for evidence in the body.

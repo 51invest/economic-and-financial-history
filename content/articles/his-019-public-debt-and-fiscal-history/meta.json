@@ -36,7 +36,10 @@
     "ECO-011",
     "MKT-004",
     "FIN-005",
-    "HIS-020"
+    "HIS-020",
+    "HIS-066",
+    "HIS-078",
+    "HIS-084"
   ],
   "topics": [
     {
@@ -431,7 +434,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "141c97db07a3af22771e4a9ede6abdd33d2272068fc950ed6f8fa960f72fb7c0"
+      "contentDigest": "d7b31b455df46a67424952fa2228c6418961e1f7a2e44616cc10f341da9d302f"
     }
   },
   "publishedAt": "2026-11-23",

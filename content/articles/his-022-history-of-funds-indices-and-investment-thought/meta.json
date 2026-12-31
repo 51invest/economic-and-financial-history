@@ -35,7 +35,9 @@
     "HIS-021",
     "RES-006",
     "INV-017",
-    "MKT-001"
+    "MKT-001",
+    "HIS-048",
+    "HIS-051"
   ],
   "topics": [
     {
@@ -430,7 +432,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "af9130f2ca700c268b7e2149c771f7762a42fd25f9382a1141f67647bb58e73f"
+      "contentDigest": "f246ed358d22bf097865905e253e26330a9969e5102b703951047d83fc1e6eb7"
     }
   },
   "publishedAt": "2026-11-23",

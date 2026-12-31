@@ -147,6 +147,7 @@ The boundary is that comparison dimensions must be harmonised: start, institutio
 
 ## Related
 
+- Continue with: The Latin American Debt Crisis of the 1980s: Oil Shocks, Floating Rates and Capital Flight (HIS-070).
 | Knowledge ID | Title | Relation |
 | --- | --- | --- |
 | HIS-001 | How to Read Economic History and the History of Economic Thought | Prerequisite |

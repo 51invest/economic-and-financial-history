@@ -265,6 +265,7 @@ This module registers 7 knowledge points: historical school; Austrian school; ol
 
 ## Related
 
+- Continue with: Comparing public resource governance: Alps, Japanese fishing villages and digital commons (HIS-046), Institutional, Behavioral and Pluralist Traditions: Advanced Topic on "History" and "Austrian School" (HIS-061).
 - Required prerequisite: The Marginal Revolution and Neoclassical Economics (HIS-007).
 - Related reading: The Marginal Revolution and Neoclassical Economics (HIS-007), The Keynesian Revolution and Postwar Debates (HIS-008), Margin and Incentives (ECO-004).
 - See also: Covariance and Correlation (RES-010), Historical Analogies and Hindsight Bias (HIS-002), Behavioral Biases and an Investment Journal (INV-023).

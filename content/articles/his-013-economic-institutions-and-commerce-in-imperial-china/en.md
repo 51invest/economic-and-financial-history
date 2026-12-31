@@ -161,6 +161,7 @@ This module registers 5 knowledge points: ancient land, finance and commerce; mo
 
 ## Related
 
+- Continue with: China’s Rural Reform of 1978–84: Household Contracting, Procurement Reform and Agricultural Growth (HIS-075), China’s 1994 Tax-Sharing System and SOE Reform 1994–2000: Fiscal Federalism, Employment Restructuring and Growth (HIS-076).
 - Required prerequisite: How to Read Economic History and the History of Economic Thought (HIS-001).
 - Related reading: How to Read Economic History and the History of Economic Thought (HIS-001), Agriculture, Commerce and Early Markets (HIS-010), China's Modern Economic Transition (HIS-014).
 - Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.

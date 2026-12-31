@@ -35,7 +35,8 @@
     "HIS-021",
     "MKT-018",
     "MKT-019",
-    "MKT-020"
+    "MKT-020",
+    "HIS-090"
   ],
   "topics": [
     {
@@ -445,7 +446,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "02c50f878fa33184ce8e0c6b2a211882f36eb7a80b90e5664c65096634bfa31b"
+      "contentDigest": "4b591868aa9c7dfa4643edbe3b60c1c8bbe4e381aae5312e6a649326c835153d"
     }
   },
   "publishedAt": "2026-11-23",

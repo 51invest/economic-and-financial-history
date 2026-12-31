@@ -193,6 +193,7 @@ This module registers 4 knowledge points: merchant banking and central banking; 
 
 ## Related
 
+- Continue with: The Origins of Insurance: Marine Insurance, Mutual Aid and Actuarial Science (HIS-042), The Panic of 1907 and the Creation of the Federal Reserve: Clearing Houses, Private Rescue and Institutional Turning Point (HIS-065), U.S. Banking Reform of 1933–35: Bank Holiday, the FDIC and the Glass–Steagall Act (HIS-079).
 - Required prerequisite: The Evolution of Monetary Systems (HIS-017).
 - Related reading: The Evolution of Monetary Systems (HIS-017), Bank Balance Sheets (FIN-003), Deposits, Lending and Credit Creation (FIN-004), Central Bank Balance Sheets (FIN-005).
 - See also: Reserves and Liquidity (FIN-006), Public Debt and Fiscal History (HIS-019).

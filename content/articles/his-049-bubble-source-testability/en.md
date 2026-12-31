@@ -119,6 +119,7 @@ Write the interfaces into your notes; they are more useful than memorising a con
 
 ## Related
 
+- Continue with: Financial Bubbles in History: Comparing Tulips, the South Sea, 1929 and the Internet Era (HIS-089).
 - Suggested reading: HIS-024, HIS-027.
 
 ## Figures

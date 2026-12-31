@@ -42,7 +42,10 @@
   "recommendedReading": [
     "HIS-001",
     "HIS-002",
-    "RES-001"
+    "RES-001",
+    "HIS-052",
+    "HIS-071",
+    "HIS-072"
   ],
   "topics": [
     {
@@ -432,7 +435,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "ba164810700229d53c45d2bb2fb1c1d7e1a63d70eacbb5109f64a6f57d58497d"
+      "contentDigest": "897ff33ccf0607512accb96add7c1f6c324cdb06a1c44b26f4c9c1ff0ce6d4b0"
     }
   },
   "numericParityReview": {

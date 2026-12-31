@@ -38,7 +38,10 @@
     "ECO-013",
     "ECO-022",
     "FIN-014",
-    "MKT-017"
+    "MKT-017",
+    "HIS-063",
+    "HIS-064",
+    "HIS-087"
   ],
   "topics": [
     {
@@ -528,7 +531,7 @@
     "evidence": {
       "report": ".preview/ai-review-audit.json",
       "checkedAt": "2026-12-21",
-      "contentDigest": "5cacba02d1f48f0f515eb62ab92ef67882e74b1109507d9a25fd80cdbbbedaf2"
+      "contentDigest": "3259e9792f11fc4dd7dc4178a8e179bcee4668a3a86510b947a831d3c0dc6155"
     }
   },
   "numericParityReview": {
